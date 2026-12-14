@@ -1,6 +1,6 @@
 {
   "site_title": "Tunnel Incident Monitor",
-  "site_url": "",
+  "site_url": "https://entrapfeed-collab.github.io/tunnel-incident-monitor/",
   "lookback_days": 3,
   "group_window_days": 7,
   "display_days": 30,
