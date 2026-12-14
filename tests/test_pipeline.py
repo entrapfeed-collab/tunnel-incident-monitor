@@ -35,6 +35,32 @@ class Parsers(unittest.TestCase):
         self.assertTrue(classify.assess(items[0]["title"], items[0]["summary"], "en")["relevant"])
         self.assertFalse(classify.assess(items[1]["title"], items[1]["summary"], "en")["relevant"])
 
+    def test_bing_news_rss(self):
+        items = sources.parse_rss(open(os.path.join(FIX, "bing_news_sample.xml"), "rb").read(),
+                                  lang="de", feed="bing:de-CH", edition_country="CH")
+        self.assertEqual(items[0]["url"], "https://www.example.ch/gotthard-lkw-brand")
+        self.assertEqual(items[0]["source_name"], "Beispiel Zeitung")
+        self.assertEqual(items[0]["source_domain"], "example.ch")
+        self.assertEqual(items[0]["published"], "2026-12-13T18:05:00Z")
+        self.assertTrue(classify.assess(items[0]["title"], items[0]["summary"], "de")["relevant"])
+        self.assertFalse(classify.assess(items[1]["title"], items[1]["summary"], "de")["relevant"])
+        url = sources.bing_news_url("Tunnel Brand", "de-CH", "de")
+        self.assertTrue(url.startswith("https://www.bing.com/news/search?") and "format=rss" in url)
+
+    def test_gdelt_retries_when_busy(self):
+        calls, waits = [], []
+        real = sources.http_get
+        answers = [b"Please limit requests to one every 5 seconds",
+                   open(os.path.join(FIX, "gdelt_sample.json"), "rb").read()]
+        sources.http_get = lambda url, timeout=30: (calls.append(url), answers[len(calls) - 1])[1]
+        try:
+            items = sources.fetch_gdelt({"gdelt_queries": ["tunnel fire"]}, log=lambda *a: None, sleep=waits.append)
+        finally:
+            sources.http_get = real
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(waits, [20])
+        self.assertTrue(items)
+
     def test_gdelt(self):
         items = sources.parse_gdelt(open(os.path.join(FIX, "gdelt_sample.json"), encoding="utf-8").read())
         self.assertEqual(items[0]["lang"], "es")

@@ -80,7 +80,9 @@ def run(args, cfg):
     else:
         log("fetching ...")
         raw = []
-        if cfg.get("use_google_news", True):
+        if cfg.get("use_bing_news", True):
+            raw += sources.fetch_bing_news(cfg, log)
+        if cfg.get("use_google_news", False):
             raw += sources.fetch_google_news(cfg, log)
         if cfg.get("use_gdelt", True):
             raw += sources.fetch_gdelt(cfg, log)

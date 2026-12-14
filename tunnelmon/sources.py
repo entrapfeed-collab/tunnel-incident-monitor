@@ -1,7 +1,9 @@
 """News sources. Only public RSS feeds and open APIs are used; article pages are never scraped.
 
-  * Google News RSS search (one query per language per edition)
-  * GDELT DOC 2.0 API (worldwide, 65 languages)
+  * Bing News RSS search (one query per language per market); robots.txt allows /news/search
+  * GDELT DOC 2.0 API (worldwide, 65 languages), with back-off when it is busy
+  * Google News RSS search: OFF by default, because news.google.com/robots.txt disallows it for all
+    automated clients (the code honours that and would skip it anyway)
   * any extra RSS/Atom feed listed in config.json (e.g. a tunnel operator or highway agency feed)
 """
 import json
@@ -9,6 +11,7 @@ import re
 import time
 import html
 import urllib.parse
+import urllib.error
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
@@ -90,8 +93,11 @@ def parse_rss(xml_bytes: bytes, *, lang: str | None, feed: str, edition_country:
                 except ValueError:
                     published = None
         src_el = it.find("source")
+        if src_el is None:  # Bing puts the outlet in a namespaced <News:Source> element
+            src_el = next((c for c in it if c.tag.rsplit("}", 1)[-1].lower() == "source"), None)
         source_name = (src_el.text or "").strip() if src_el is not None and src_el.text else ""
-        source_url = src_el.get("url") if src_el is not None else ""
+        source_url = (src_el.get("url") or "") if src_el is not None else ""
+        link = unwrap_link(link)
         if source_name and title.endswith(" - " + source_name):
             title = title[: -len(" - " + source_name)].strip()
         if summary.startswith(title):          # Google News repeats the headline as the summary
@@ -102,6 +108,53 @@ def parse_rss(xml_bytes: bytes, *, lang: str | None, feed: str, edition_country:
             "lang": lang, "feed": feed, "edition_country": edition_country,
         })
     return items
+
+
+def unwrap_link(link: str) -> str:
+    """Bing News RSS links go through bing.com/news/apiclick.aspx?...&url=<article>; return the article URL."""
+    parts = urllib.parse.urlsplit(link or "")
+    if parts.netloc.lower().endswith("bing.com"):
+        target = urllib.parse.parse_qs(parts.query).get("url", [""])[0]
+        if target.startswith(("http://", "https://")):
+            return target
+    return link
+
+
+def bing_news_url(query: str, mkt: str, lang: str) -> str:
+    return "https://www.bing.com/news/search?" + urllib.parse.urlencode(
+        {"q": query, "format": "rss", "mkt": mkt, "setlang": lang, "count": "50"})
+
+
+def bing_markets(code: str, spec: dict):
+    """One Bing market per edition listed for the language, e.g. ('de', 'AT') -> 'de-AT'."""
+    seen = []
+    for _hl, gl, _ceid in spec["editions"]:
+        mkt = f"{code}-{gl}"
+        if mkt not in seen:
+            seen.append(mkt)
+    return seen
+
+
+def fetch_bing_news(cfg: dict, log=print):
+    out = []
+    langs = cfg.get("languages") or list(LANGS)
+    pause = float(cfg.get("bing_news_pause_seconds", 2))
+    for code in langs:
+        spec = LANGS[code]
+        for mkt in bing_markets(code, spec):
+            gl = mkt.split("-", 1)[1]
+            if cfg.get("editions") and gl not in cfg["editions"]:
+                continue
+            for q in spec["queries"]:
+                url = bing_news_url(q, mkt, code)
+                try:
+                    items = parse_rss(http_get(url), lang=code, feed=f"bing:{mkt}", edition_country=gl)
+                    out.extend(items)
+                    log(f"  bing news {mkt} '{q}': {len(items)}")
+                except Exception as e:
+                    log(f"  bing news {mkt} '{q}': ERROR {e}")
+                time.sleep(pause)
+    return out
 
 
 def google_news_url(query: str, hl: str, gl: str, ceid: str, days: int) -> str:
@@ -155,20 +208,50 @@ def parse_gdelt(payload: bytes | str):
     return items
 
 
-def fetch_gdelt(cfg: dict, log=print):
+class GdeltBusy(Exception):
+    pass
+
+
+def _gdelt_once(url: str):
+    try:
+        body = http_get(url, timeout=60)
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            raise GdeltBusy("HTTP 429") from e
+        raise
+    if body.lstrip()[:1] not in (b"{", b""):
+        # GDELT answers a busy client with a plain-text "Please limit requests..." note and status 200
+        raise GdeltBusy(body[:80].decode("utf-8", "replace"))
+    return parse_gdelt(body)
+
+
+def fetch_gdelt(cfg: dict, log=print, sleep=time.sleep):
+    """GDELT allows one request every 5 seconds per IP. Shared GitHub runners often trip that limit,
+    so a busy answer is retried after 20, 60 and 120 seconds before the query is given up for this run."""
     out = []
     days = int(cfg.get("lookback_days", 3))
-    for q in cfg.get("gdelt_queries", []):
+    waits = cfg.get("gdelt_retry_waits", [20, 60, 120])
+    for i, q in enumerate(cfg.get("gdelt_queries", [])):
+        if i:
+            sleep(10)
         params = {"query": q, "mode": "ArtList", "format": "json", "maxrecords": "250",
                   "timespan": f"{days * 24}h", "sort": "DateDesc"}
         url = GDELT_API + "?" + urllib.parse.urlencode(params)
-        try:
-            items = parse_gdelt(http_get(url, timeout=60))
-            out.extend(items)
-            log(f"  gdelt '{q}': {len(items)}")
-        except Exception as e:
-            log(f"  gdelt '{q}': ERROR {e}")
-        time.sleep(6)  # GDELT asks for no more than one request every 5 seconds
+        for attempt in range(len(waits) + 1):
+            try:
+                items = _gdelt_once(url)
+                out.extend(items)
+                log(f"  gdelt '{q}': {len(items)}")
+                break
+            except GdeltBusy as e:
+                if attempt == len(waits):
+                    log(f"  gdelt '{q}': busy, gave up for this run ({e})")
+                    break
+                log(f"  gdelt '{q}': busy ({e}), retrying in {waits[attempt]} s")
+                sleep(waits[attempt])
+            except Exception as e:
+                log(f"  gdelt '{q}': ERROR {e}")
+                break
     return out
 
 

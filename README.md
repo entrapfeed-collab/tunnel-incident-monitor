@@ -12,8 +12,9 @@ Pure Python standard library. No packages to install, no paid APIs, no accounts 
 
 | Source | What it gives | Notes |
 |---|---|---|
-| Google News RSS search | Headlines from 42 country editions in 19 languages | 2 searches per edition, `when:3d`. Public RSS only; article pages are never downloaded. |
-| GDELT DOC 2.0 API | Worldwide news in 65 languages | Free, open. The app waits 6 s between calls as GDELT asks. |
+| Bing News RSS search | Headlines from about 40 country markets in 19 languages | 2 to 3 searches per market. Public RSS only; article pages are never downloaded. Bing's robots.txt allows `/news/search`. |
+| GDELT DOC 2.0 API | Worldwide news in 65 languages | Free, open. GDELT allows one request every 5 s; when it answers "busy" (common on shared GitHub runners) the app retries after 20, 60 and 120 s. |
+| Google News RSS search | Off by default | `news.google.com/robots.txt` disallows all automated clients, so the app leaves it off and would skip it even if switched on. |
 | Extra RSS/Atom feeds | Any tunnel operator, highway agency or fire service feed you add | Add to `extra_rss_feeds` in `config.json`. |
 
 Every request checks the site's `robots.txt` first and is skipped if disallowed.
@@ -38,7 +39,7 @@ open docs/index.html              # macOS; on Windows: start docs\index.html
 python3 -m tunnelmon stats        # counts in the database
 ```
 
-Needs Python 3.10 or newer. A full run makes about 90 Google News requests (paced 1.5 s apart) and 2 GDELT requests, so it takes about 3 minutes.
+Needs Python 3.10 or newer. A full run makes about 90 Bing News requests (paced 2 s apart) and 2 GDELT requests, so it takes 3 to 8 minutes depending on how busy GDELT is.
 
 ## Running on a schedule
 
@@ -63,7 +64,7 @@ Needs Python 3.10 or newer. A full run makes about 90 Google News requests (pace
 | `group_window_days` | 7 | How long an incident stays open for new reports to join it. |
 | `display_days` | 30 | How many days of incidents the page and exports show. |
 | `languages` | 19 languages | Which language vocabularies/searches to run (codes in `tunnelmon/lang.py`). |
-| `editions` | all | Limit Google News to country codes, e.g. `["US","GB","DE","FR","IT","CH","AT","JP","CN"]`. |
+| `editions` | all | Limit Bing News to country codes, e.g. `["US","GB","DE","FR","IT","CH","AT","JP","CN"]`. |
 | `translator` | `mymemory` | `mymemory`, `libretranslate`, `deepl` or `none`. |
 | `gdelt_queries` | 2 queries | GDELT search strings. |
 | `extra_rss_feeds` | `[]` | e.g. `[{"name": "My agency", "url": "https://…/rss", "lang": "en", "country_code": "US"}]` |
@@ -99,7 +100,7 @@ The tests run the whole pipeline offline on `tests/fixtures/sample_items.json`: 
 ## Limits
 
 - Classification uses headlines (and the RSS summary when present), not full articles, so a vague headline such as "Highway closed after incident" will be missed.
-- Google News and GDELT can change their formats or rate-limit busy IP addresses; failed searches are logged and the run continues.
+- Bing News and GDELT can change their formats or rate-limit busy IP addresses; failed searches are logged and the run continues.
 - Locations are best effort. "Location not identified" is shown rather than a guess when nothing in the text pins it down.
 - This is a news monitor, not an official incident record. Verify before acting on anything it shows.
 
@@ -107,9 +108,9 @@ The tests run the whole pipeline offline on `tests/fixtures/sample_items.json`: 
 
 ```
 tunnelmon/
-  lang.py        per-language tunnel/incident words, searches, Google News editions, exclusions
+  lang.py        per-language tunnel/incident words, searches, news editions/markets, exclusions
   gazetteer.py   countries (multilingual), places, ~100 known tunnels
-  sources.py     Google News RSS, GDELT, extra feeds, robots.txt check
+  sources.py     Bing News RSS, GDELT (with back-off), extra feeds, robots.txt check
   classify.py    relevance filter, incident types, tunnel names, casualties
   translate.py   MyMemory / DeepL / LibreTranslate with cache
   dedup.py       grouping articles into incidents
