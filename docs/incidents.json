@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:48:34Z",
+ "generated": "2026-12-14T22:37:33Z",
  "incidents": [
   {
    "id": 24,
@@ -986,7 +986,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-14T04:52:42Z",
+   "last_update": "2026-12-14T10:41:00Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -999,9 +999,10 @@
    "headline": "Major fire hits Nevada tunnel on I-80",
    "headline_original": "Major fire hits Nevada tunnel on I-80",
    "translated": false,
-   "source_count": 13,
+   "source_count": 14,
    "languages": [
     "en",
+    "es",
     "fr"
    ],
    "sources": [
@@ -1116,6 +1117,14 @@
      "outlet": "11Alive on MSN",
      "lang": "en",
      "published": "2026-12-14T04:52:42Z"
+    },
+    {
+     "title": "Al menos 15 vehículos involucrados en incendio dentro de túnel de la I-80 en Nevada",
+     "title_en": null,
+     "url": "https://www.telemundoutah.com/noticias/local/reabren-i-80-incendio-tunel-nevada-cruz-roja-refugio-conductores-afectados/2429713/",
+     "outlet": "Telemundo Utah",
+     "lang": "es",
+     "published": "2026-12-14T10:41:00Z"
     }
    ]
   },
