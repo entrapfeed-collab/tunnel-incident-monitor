@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:00:43Z",
+ "generated": "2026-12-14T19:48:34Z",
  "incidents": [
   {
    "id": 24,
@@ -532,18 +532,18 @@
   {
    "id": 20,
    "date": "2026-12-13T15:25:47Z",
-   "last_update": "2026-12-13T15:25:47Z",
+   "last_update": "2026-12-14T10:15:00Z",
    "country": "United States",
-   "tunnel": null,
+   "tunnel": "Green River Tunnel",
    "types": [
     "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "Colorado truck driver charged with causing deaths in Wyoming tunnel pileup",
-   "headline_original": "Colorado truck driver charged with causing deaths in Wyoming tunnel pileup",
+   "headline": "Truck Driver Faces Homicide Charges After Deadly Wyoming Tunnel Pileup",
+   "headline_original": "Truck Driver Faces Homicide Charges After Deadly Wyoming Tunnel Pileup",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "en"
    ],
@@ -555,6 +555,14 @@
      "outlet": "CBS News on MSN",
      "lang": "en",
      "published": "2026-12-13T15:25:47Z"
+    },
+    {
+     "title": "Truck Driver Faces Homicide Charges After Deadly Wyoming Tunnel Pileup",
+     "title_en": null,
+     "url": "https://www.yahoo.com/news/us/articles/truck-driver-faces-homicide-charges-181543679.html",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-14T10:15:00Z"
     }
    ]
   },
@@ -659,35 +667,6 @@
      "outlet": "दैनिक जागरण",
      "lang": "hi",
      "published": "2026-12-13T09:27:00Z"
-    }
-   ]
-  },
-  {
-   "id": 28,
-   "date": "2026-12-13T08:15:00Z",
-   "last_update": "2026-12-13T08:15:00Z",
-   "country": "India",
-   "tunnel": "I-80 Carlin Tunnel",
-   "types": [
-    "crash"
-   ],
-   "dead": null,
-   "injured": null,
-   "headline": "Westbound I-80 Carlin Tunnel remains closed after crash involving at least 15 vehicles",
-   "headline_original": "Westbound I-80 Carlin Tunnel remains closed after crash involving at least 15 vehicles",
-   "translated": false,
-   "source_count": 1,
-   "languages": [
-    "en"
-   ],
-   "sources": [
-    {
-     "title": "Westbound I-80 Carlin Tunnel remains closed after crash involving at least 15 vehicles",
-     "title_en": null,
-     "url": "https://news3lv.com/news/local/westbound-i-80-carlin-tunnel-remains-closed-after-crash-involving-at-least-15-vehicles",
-     "outlet": "KSNV News 3 Las Vegas",
-     "lang": "en",
-     "published": "2026-12-13T08:15:00Z"
     }
    ]
   },
@@ -965,8 +944,48 @@
    ]
   },
   {
+   "id": 28,
+   "date": "2026-12-12T14:28:00Z",
+   "last_update": "2026-12-13T08:15:00Z",
+   "country": "India",
+   "tunnel": "I-80 Carlin Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "collapse"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Westbound I-80 Carlin Tunnel remains closed after crash involving at least 15 vehicles",
+   "headline_original": "Westbound I-80 Carlin Tunnel remains closed after crash involving at least 15 vehicles",
+   "translated": false,
+   "source_count": 2,
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "I-80 Carlin Tunnels Partially Collapse After Fiery 14-Vehicle Crash Near Elko",
+     "title_en": "I-80 Carlin Tunnels Partially Collapse After Fiery 14-Vehicle Crash Near Elko",
+     "url": "https://hoodline.com/2026/12/i-80-carlin-tunnels-partially-collapse-after-fiery-14-vehicle-crash-near-elko/",
+     "outlet": "Hoodline",
+     "lang": "fr",
+     "published": "2026-12-12T14:28:00Z"
+    },
+    {
+     "title": "Westbound I-80 Carlin Tunnel remains closed after crash involving at least 15 vehicles",
+     "title_en": null,
+     "url": "https://news3lv.com/news/local/westbound-i-80-carlin-tunnel-remains-closed-after-crash-involving-at-least-15-vehicles",
+     "outlet": "KSNV News 3 Las Vegas",
+     "lang": "en",
+     "published": "2026-12-13T08:15:00Z"
+    }
+   ]
+  },
+  {
    "id": 21,
-   "date": "2026-12-12T15:13:00Z",
+   "date": "2026-12-12T09:13:00Z",
    "last_update": "2026-12-14T04:52:42Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
@@ -980,11 +999,20 @@
    "headline": "Major fire hits Nevada tunnel on I-80",
    "headline_original": "Major fire hits Nevada tunnel on I-80",
    "translated": false,
-   "source_count": 11,
+   "source_count": 13,
    "languages": [
-    "en"
+    "en",
+    "fr"
    ],
    "sources": [
+    {
+     "title": "14-car crash causes massive fire in Carlin Tunnel in Northern Nevada, 9 patients transported",
+     "title_en": null,
+     "url": "https://www.8newsnow.com/news/local-news/14-car-crash-causes-massive-fire-in-carlin-tunnel-near-reno-9-patients-transported/",
+     "outlet": "8NewsNow.com",
+     "lang": "en",
+     "published": "2026-12-12T09:13:00Z"
+    },
     {
      "title": "Governor Lombardo Declares State of Emergency in Elko County Following Partial Collapse of Carlin Tunnel",
      "title_en": null,
@@ -1064,6 +1092,14 @@
      "outlet": "KYMA",
      "lang": "en",
      "published": "2026-12-13T23:44:00Z"
+    },
+    {
+     "title": "Nevada Highway Patrol confirms at least 15 vehicles involved in crash, fire that closed Carlin Tunnels",
+     "title_en": "The Nevada Highway Patrol confirms that at least 15 vehicles were involved in a crash and fire that closed the Carlin Tunnels",
+     "url": "https://www.abc4.com/news/nevada/nevada-tunnels-crash-fire-update/",
+     "outlet": "ABC4 Utah",
+     "lang": "fr",
+     "published": "2026-12-14T02:09:00Z"
     },
     {
      "title": "Drivers flee Nevada's I-80 tunnel as flames spread — propane truck and 12,000 gallons of diesel trapped inside",
