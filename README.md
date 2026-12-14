@@ -37,6 +37,7 @@ cd tunnel-incident-monitor
 python3 -m tunnelmon run          # fetch, filter, translate, group, write docs/
 open docs/index.html              # macOS; on Windows: start docs\index.html
 python3 -m tunnelmon stats        # counts in the database
+python3 -m tunnelmon reprocess    # re-filter and regroup stored articles after editing word lists
 ```
 
 Needs Python 3.10 or newer. A full run makes about 90 Bing News requests (paced 2 s apart) and 2 GDELT requests, so it takes 3 to 8 minutes depending on how busy GDELT is.

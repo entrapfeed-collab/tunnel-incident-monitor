@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T13:39:26Z",
+ "generated": "2026-12-14T13:41:01Z",
  "incidents": [
   {
-   "id": 2,
+   "id": 13,
    "date": "2026-12-14T00:46:00Z",
    "last_update": "2026-12-14T01:00:00Z",
    "country": "Switzerland",
@@ -39,10 +39,10 @@
    ]
   },
   {
-   "id": 6,
+   "id": 11,
    "date": "2026-12-13T22:09:00Z",
    "last_update": "2026-12-13T22:09:00Z",
-   "country": "Taiwan",
+   "country": "China",
    "tunnel": "Ningde Tunnel",
    "types": [
     "fire"
@@ -68,7 +68,7 @@
    ]
   },
   {
-   "id": 5,
+   "id": 15,
    "date": "2026-12-13T13:42:00Z",
    "last_update": "2026-12-14T01:15:00Z",
    "country": "South Korea",
@@ -113,10 +113,39 @@
    ]
   },
   {
-   "id": 4,
+   "id": 18,
+   "date": "2026-12-13T10:50:00Z",
+   "last_update": "2026-12-13T10:50:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Bestuurder naar het ziekenhuis na een klap tegen de vangrail in de tunnel van de Bevrijdingslaan",
+   "headline_original": "Bestuurder naar het ziekenhuis na een klap tegen de vangrail in de tunnel van de Bevrijdingslaan",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Bestuurder naar het ziekenhuis na een klap tegen de vangrail in de tunnel van de Bevrijdingslaan",
+     "title_en": null,
+     "url": "https://www.lokaalnieuws.online/2026/12/13/brugge-sint-andries-ongeval-tunnel-bevrijdingslaan-vangrail/",
+     "outlet": "lokaalnieuws",
+     "lang": "nl",
+     "published": "2026-12-13T10:50:00Z"
+    }
+   ]
+  },
+  {
+   "id": 10,
    "date": "2026-12-13T04:29:00Z",
    "last_update": "2026-12-13T04:29:00Z",
-   "country": "Netherlands",
+   "country": "Belgium",
    "tunnel": null,
    "types": [
     "crash"
@@ -142,36 +171,7 @@
    ]
   },
   {
-   "id": 9,
-   "date": "2026-12-13T04:29:00Z",
-   "last_update": "2026-12-13T04:29:00Z",
-   "country": "Taiwan",
-   "tunnel": null,
-   "types": [
-    "crash"
-   ],
-   "dead": null,
-   "injured": null,
-   "headline": "What should you do in the event of an accident in a high-speed tunnel? Here's a clear explanation → | Two Announcements and One Reminder",
-   "headline_original": "高速隧道突发事故怎么办，一篇说清楚→ | 两公布一提示",
-   "translated": true,
-   "source_count": 1,
-   "languages": [
-    "zh"
-   ],
-   "sources": [
-    {
-     "title": "高速隧道突发事故怎么办，一篇说清楚→ | 两公布一提示",
-     "title_en": "What should you do in the event of an accident in a high-speed tunnel? Here's a clear explanation → | Two Announcements and One Reminder",
-     "url": "https://news.qq.com/rain/a/20261213A08F6Y00",
-     "outlet": "腾讯网",
-     "lang": "zh",
-     "published": "2026-12-13T04:29:00Z"
-    }
-   ]
-  },
-  {
-   "id": 1,
+   "id": 12,
    "date": "2026-12-13T04:03:00Z",
    "last_update": "2026-12-13T04:03:00Z",
    "country": "Czech Republic",
@@ -200,7 +200,7 @@
    ]
   },
   {
-   "id": 3,
+   "id": 14,
    "date": "2026-12-12T08:36:00Z",
    "last_update": "2026-12-12T08:36:00Z",
    "country": "South Korea",
@@ -229,7 +229,7 @@
    ]
   },
   {
-   "id": 8,
+   "id": 17,
    "date": "2026-12-12T06:20:00Z",
    "last_update": "2026-12-12T06:20:00Z",
    "country": "Portugal",
@@ -258,7 +258,7 @@
    ]
   },
   {
-   "id": 7,
+   "id": 16,
    "date": "2026-12-11T18:13:00Z",
    "last_update": "2026-12-11T18:13:00Z",
    "country": "Japan",

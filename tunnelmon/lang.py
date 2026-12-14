@@ -69,7 +69,7 @@ LANGS = {
     "nl": {
         "name": "Dutch",
         "tunnel": r"tunnel",
-        "incident": r"brand|vuur|rook|ongeval|ongeluk|botsing|aanrijding|kettingbotsing|explosie|"
+        "incident": r"brand|vuur|rook|ongeval|ongeluk|botsing|botst|bots[te]n|aanrijding|kettingbotsing|explosie|"
                     r"geëvacueerd|evacu|dode|gewond|ontspoor",
         "queries": ["tunnel brand", "tunnel ongeval"],
         "editions": [("nl", "NL", "NL:nl"), ("nl-BE", "BE", "BE:nl")],
@@ -116,7 +116,7 @@ EXCLUDE = [
     r"carpal tunnel", r"tunnel vision", r"end of the tunnel", r"wind tunnel", r"tunnel to towers",
     r"tunnel of love", r"smuggling tunnel", r"\bhamas\b", r"hezbollah", r"\bidf\b", r"\bgaza\b",
     r"cross[- ]border tunnel", r"\btunnel ?(?:rat|book)", r"galleria d'arte", r"galleria commerciale",
-    r"art gallery", r"karpaltunnel", r"syndrome du canal carpien", r"\bwhat to do\b", r"\bhow to\b",
+    r"art gallery", r"karpaltunnel", r"syndrome du canal carpien", r"\bwhat to do\b", r"\bhow to\b", r"怎么办", r"怎麼辦", r"一篇说清楚", r"一篇說清楚", r"どうすれば", r"대처법", r"요령",
     r"was (?:zu )?tun(?: ist)?,? wenn", r"verhalten bei", r"tips for", r"\bque faire\b", r"qué hacer",
 ]
 

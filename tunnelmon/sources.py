@@ -122,7 +122,8 @@ def unwrap_link(link: str) -> str:
 
 def bing_news_url(query: str, mkt: str, lang: str) -> str:
     return "https://www.bing.com/news/search?" + urllib.parse.urlencode(
-        {"q": query, "format": "rss", "mkt": mkt, "setlang": lang, "count": "50"})
+        {"q": query, "format": "rss", "mkt": mkt, "setlang": lang, "count": "50",
+         "qft": 'sortbydate="1"'})  # newest first
 
 
 def bing_markets(code: str, spec: dict):

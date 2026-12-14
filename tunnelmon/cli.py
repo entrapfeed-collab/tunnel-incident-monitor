@@ -123,9 +123,40 @@ def run(args, cfg):
     return store
 
 
+def reprocess(args, cfg):
+    """Re-run the filter, extraction and grouping over every stored article (no fetching, cached
+    translations only). Use after changing the word lists or gazetteer so old mistakes are corrected."""
+    log = print if not args.quiet else (lambda *a, **k: None)
+    store = Store(os.path.join(ROOT, cfg.get("database", "data/tunnelmon.db")))
+    rows = [dict(r) for r in store.db.execute("SELECT * FROM articles WHERE reason <> 'older than window'")]
+    kept = []
+    for row in rows:
+        known = row.get("title_en")
+        item = {k: row.get(k) for k in ("url", "title", "summary", "published", "lang", "edition_country")}
+        item = enrich(item, lambda text, lang: known or store.cached_translation(text))
+        item["anchors"] = sorted(item.get("anchors") or [])
+        store.db.execute(
+            "UPDATE articles SET relevant=?, reason=?, score=?, title_en=COALESCE(?, title_en), types=?, tunnel=?,"
+            " country=?, country_evidence=?, dead=?, hurt=?, anchors=?, incident_id=NULL WHERE url=?",
+            (item["relevant"], item["reason"], item["score"], item.get("title_en"), json.dumps(item.get("types") or []),
+             item.get("tunnel"), item.get("country"), item.get("country_evidence"), item.get("dead"), item.get("hurt"),
+             json.dumps(item["anchors"]), item["url"]))
+        if item["relevant"]:
+            kept.append(store._art(store.db.execute("SELECT * FROM articles WHERE url=?", (item["url"],)).fetchone()))
+    store.db.execute("DELETE FROM incidents")
+    touched = dedup.assign(store, kept, [])
+    store.commit()
+    log(f"reprocessed {len(rows)} articles: kept {len(kept)}, incidents {len(touched)}")
+    now = datetime.now(timezone.utc)
+    show_since = (now - timedelta(days=int(cfg.get("display_days", 30)))).strftime("%Y-%m-%dT%H:%M:%SZ")
+    recs = render.write_all(store, os.path.join(ROOT, cfg.get("output_dir", "docs")), show_since,
+                            cfg.get("site_title", "Tunnel Incident Monitor"), cfg.get("site_url", ""))
+    log(f"wrote {len(recs)} incidents to {cfg.get('output_dir', 'docs')}/")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="tunnelmon")
-    ap.add_argument("command", choices=["run", "render", "stats"])
+    ap.add_argument("command", choices=["run", "reprocess", "render", "stats"])
     ap.add_argument("--config", default=os.path.join(ROOT, "config.json"))
     ap.add_argument("--fixture", help="JSON file of items to process instead of fetching")
     ap.add_argument("--now", help="pretend the current time is this ISO time (testing)")
@@ -135,6 +166,8 @@ def main(argv=None):
     cfg = load_config(args.config)
     if args.command == "run":
         run(args, cfg)
+    elif args.command == "reprocess":
+        reprocess(args, cfg)
     elif args.command == "render":
         store = Store(os.path.join(ROOT, cfg.get("database", "data/tunnelmon.db")))
         render.write_all(store, os.path.join(ROOT, cfg.get("output_dir", "docs")), None,
