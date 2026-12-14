@@ -1,0 +1,38 @@
+name: Tunnel incident monitor
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"     # every 3 hours (UTC)
+  workflow_dispatch: {}         # "Run workflow" button for a manual run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tunnel-monitor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch, filter, group, render
+        env:
+          # Optional. Leave unset to use the free MyMemory service.
+          TUNNELMON_TRANSLATOR: ${{ vars.TUNNELMON_TRANSLATOR }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          LIBRETRANSLATE_URL: ${{ vars.LIBRETRANSLATE_URL }}
+          LIBRETRANSLATE_API_KEY: ${{ secrets.LIBRETRANSLATE_API_KEY }}
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+        run: python -m tunnelmon run
+      - name: Save results
+        run: |
+          git config user.name "tunnel-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/tunnelmon.db docs
+          git diff --cached --quiet || git commit -m "Update tunnel incident feed"
+          git push

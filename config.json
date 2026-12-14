@@ -1,0 +1,20 @@
+{
+  "site_title": "Tunnel Incident Monitor",
+  "site_url": "",
+  "lookback_days": 3,
+  "group_window_days": 7,
+  "display_days": 30,
+  "database": "data/tunnelmon.db",
+  "output_dir": "docs",
+  "translator": "mymemory",
+  "use_google_news": true,
+  "google_news_pause_seconds": 1.5,
+  "languages": ["en", "de", "fr", "it", "es", "pt", "nl", "sv", "no", "pl", "cs", "el", "tr", "ru", "ja", "ko", "zh", "hi", "ar"],
+  "editions": [],
+  "use_gdelt": true,
+  "gdelt_queries": [
+    "(tunnel OR tunnels) (fire OR blaze OR flames OR smoke OR explosion)",
+    "(tunnel OR tunnels) (crash OR collision OR accident OR overturned OR derailed OR hazmat)"
+  ],
+  "extra_rss_feeds": []
+}

@@ -1,0 +1,631 @@
+{
+ "generated": "2026-12-14T02:51:32Z",
+ "incidents": [
+  {
+   "id": 2,
+   "date": null,
+   "last_update": null,
+   "country": "Switzerland",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": 1,
+   "injured": null,
+   "headline": "Car crashes into maintenance room at tunnel entrance on A2, one person dies",
+   "headline_original": "Car crashes into maintenance room at tunnel entrance on A2, one person dies",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Car crashes into maintenance room at tunnel entrance on A2, one person dies",
+     "title_en": null,
+     "url": "https://www.bluewin.ch/en/news/switzerland/car-crashes-into-maintenance-room-at-tunnel-entrance-on-a2-one-person-dies-li.3562935",
+     "outlet": "bluewin.ch",
+     "lang": "en",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "date": null,
+   "last_update": null,
+   "country": "Chile",
+   "tunnel": "Lo Prado Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Incendio dentro de túnel Lo Prado provoca congestión en la Ruta 68",
+   "headline_original": "Incendio dentro de túnel Lo Prado provoca congestión en la Ruta 68",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Incendio dentro de túnel Lo Prado provoca congestión en la Ruta 68",
+     "title_en": null,
+     "url": "https://www.latercera.com/nacional/noticia/incendio-dentro-de-tunel-lo-prado-provoca-congestion-en-la-ruta-68/2KNGWH52SJAOTIRRXJZCL24RUM/",
+     "outlet": "latercera.com",
+     "lang": "es",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "date": null,
+   "last_update": null,
+   "country": "Germany",
+   "tunnel": "Engelberg Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Lkw-Anhänger brennt, A81 voll gesperrt: Wieder ein Brand im Engelbergtunnel",
+   "headline_original": "Lkw-Anhänger brennt, A81 voll gesperrt: Wieder ein Brand im Engelbergtunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Lkw-Anhänger brennt, A81 voll gesperrt: Wieder ein Brand im Engelbergtunnel",
+     "title_en": null,
+     "url": "https://www.auto-motor-und-sport.de/verkehr/lkw-anhaenger-brennt-a81-voll-gesperrt-wieder-eine-brand-im-engelbergtunnel/",
+     "outlet": "auto-motor-und-sport.de",
+     "lang": "de",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "date": null,
+   "last_update": null,
+   "country": "Italy",
+   "tunnel": "Galleria Cozzo Battaglia",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Auto in fiamme nella galleria Cozzo Battaglia, chiusa l'autostrada Siracusa-Catania",
+   "headline_original": "Auto in fiamme nella galleria Cozzo Battaglia, chiusa l'autostrada Siracusa-Catania",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Auto in fiamme nella galleria Cozzo Battaglia, chiusa l'autostrada Siracusa-Catania",
+     "title_en": null,
+     "url": "https://www.lasicilia.it/video/cronaca/3058300/auto-in-fiamme-nella-galleria-cozzo-battaglia-chiusa-l-autostrada-siracusa-catania-il-video.html",
+     "outlet": "lasicilia.it",
+     "lang": "it",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "date": null,
+   "last_update": null,
+   "country": "India",
+   "tunnel": "Mumbai Coastal Road Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Mumbai: Car Catches Fire Inside Coastal Road Tunnel, Stretch Temporarily Closed (Videos)",
+   "headline_original": "Mumbai: Car Catches Fire Inside Coastal Road Tunnel, Stretch Temporarily Closed (Videos)",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Mumbai: Car Catches Fire Inside Coastal Road Tunnel, Stretch Temporarily Closed (Videos)",
+     "title_en": null,
+     "url": "https://www.latestly.com/india/news/mumbai-car-catches-fire-inside-coastal-road-tunnel-stretch-temporarily-closed-videos-7517517.html/amp",
+     "outlet": "latestly.com",
+     "lang": "en",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "date": null,
+   "last_update": null,
+   "country": "United Kingdom",
+   "tunnel": "Medway Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Medway Tunnel closed after lorry crashes into lights",
+   "headline_original": "Medway Tunnel closed after lorry crashes into lights",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Medway Tunnel closed after lorry crashes into lights",
+     "title_en": null,
+     "url": "https://www.kentonline.co.uk/medway/news/amp/tunnel-closed-after-incident-with-lorry-248431/",
+     "outlet": "kentonline.co.uk",
+     "lang": "en",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "date": null,
+   "last_update": null,
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Officials hope to have northbound 110 Freeway in San Pedro open Wednesday morning following tunnel fire cleanup",
+   "headline_original": "Officials hope to have northbound 110 Freeway in San Pedro open Wednesday morning following tunnel fire cleanup",
+   "translated": false,
+   "source_count": 2,
+   "languages": [
+    "en",
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Officials hope to have northbound 110 Freeway in San Pedro open Wednesday morning following tunnel fire cleanup",
+     "title_en": null,
+     "url": "https://www.cbsnews.com/amp/losangeles/news/san-pedro-northbound-110-freeway-closure-may-5/",
+     "outlet": "cbsnews.com",
+     "lang": "en",
+     "published": null
+    },
+    {
+     "title": "Autopista 110 en dirección norte sigue cerrada en San Pedro tras incendio en un túnel",
+     "title_en": null,
+     "url": "https://abc7.com/post/autopista-110-en-direccion-norte-sigue-cerrada-en-san-pedro-tras-incendio-en-tunel/19051064/",
+     "outlet": "abc7.com",
+     "lang": "es",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "date": null,
+   "last_update": null,
+   "country": "Austria",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Lkw-Unfall auf Tauernautobahn sorgt für Chaos: Nach Brand im Tunnel bleibt die A10 gesperrt",
+   "headline_original": "Lkw-Unfall auf Tauernautobahn sorgt für Chaos: Nach Brand im Tunnel bleibt die A10 gesperrt",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Lkw-Unfall auf Tauernautobahn sorgt für Chaos: Nach Brand im Tunnel bleibt die A10 gesperrt",
+     "title_en": null,
+     "url": "https://www.auto-motor-und-sport.de/verkehr/lkw-unfall-auf-tauernautobahn-sorgt-fuer-chaos-nach-brand-im-tunnel-bleibt-die-a10-gesperrt/",
+     "outlet": "auto-motor-und-sport.de",
+     "lang": "de",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "date": null,
+   "last_update": null,
+   "country": "Italy",
+   "tunnel": "A1 Direttissima tunnels",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A1 Direttissima, camion a fuoco in galleria: danni alla struttura, tratto autostradale chiuso",
+   "headline_original": "A1 Direttissima, camion a fuoco in galleria: danni alla struttura, tratto autostradale chiuso",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "A1 Direttissima, camion a fuoco in galleria: danni alla struttura, tratto autostradale chiuso",
+     "title_en": null,
+     "url": "https://www.lanazione.it/cronaca/autostrada-incidente-oggi-fg5xphek",
+     "outlet": "lanazione.it",
+     "lang": "it",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "date": null,
+   "last_update": null,
+   "country": "Colombia",
+   "tunnel": "Túnel de Oriente",
+   "types": [
+    "crash",
+    "collapse"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "¡Colapso en el Túnel de Oriente! Choque entre camión y camioneta dejó un atrapado y vía cerrada",
+   "headline_original": "¡Colapso en el Túnel de Oriente! Choque entre camión y camioneta dejó un atrapado y vía cerrada",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "¡Colapso en el Túnel de Oriente! Choque entre camión y camioneta dejó un atrapado y vía cerrada",
+     "title_en": null,
+     "url": "https://www.minuto30.com/amp/cierre-tunel-oriente-accidente/1717891/",
+     "outlet": "minuto30.com",
+     "lang": "es",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "date": null,
+   "last_update": null,
+   "country": "United States",
+   "tunnel": "Lincoln Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Lincoln Tunnel closed for an hour as raging car fire snarls traffic in rush-hour nightmare",
+   "headline_original": "Lincoln Tunnel closed for an hour as raging car fire snarls traffic in rush-hour nightmare",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Lincoln Tunnel closed for an hour as raging car fire snarls traffic in rush-hour nightmare",
+     "title_en": null,
+     "url": "https://www.yahoo.com/news/lincoln-tunnel-closed-hour-raging-015210243.html",
+     "outlet": "yahoo.com",
+     "lang": "en",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "date": null,
+   "last_update": null,
+   "country": "Belgium",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car plunges off bridge into Brussels tunnel causing long delays",
+   "headline_original": "Car plunges off bridge into Brussels tunnel causing long delays",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Car plunges off bridge into Brussels tunnel causing long delays",
+     "title_en": null,
+     "url": "https://www.brusselstimes.com/belgium/2180732/car-plunges-off-bridge-into-brussels-tunnel-driver-injured",
+     "outlet": "brusselstimes.com",
+     "lang": "en",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "date": null,
+   "last_update": null,
+   "country": null,
+   "tunnel": null,
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Firefighters hold tunnel fire drill overnight at harbour crossing",
+   "headline_original": "Firefighters hold tunnel fire drill overnight at harbour crossing",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Firefighters hold tunnel fire drill overnight at harbour crossing",
+     "title_en": null,
+     "url": "https://example.com/synthetic-7",
+     "outlet": "example.com",
+     "lang": "en",
+     "published": null
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "date": "2026-12-05T10:00:00Z",
+   "last_update": "2026-12-07T10:00:00Z",
+   "country": "China",
+   "tunnel": "Jikeng Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": 26,
+   "injured": 10,
+   "headline": "Truck Fire in Jikeng Tunnel Kills 26",
+   "headline_original": "Truck Fire in Jikeng Tunnel Kills 26",
+   "translated": false,
+   "source_count": 19,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+     "title_en": null,
+     "url": "https://euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+     "outlet": "euronews.com",
+     "lang": "en",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Fire erupts in China's Fujian highway tunnel, 26 dead",
+     "title_en": null,
+     "url": "https://www.thenews.com.pk/latest/1426418-fire-erupts-in-chinas-fujian-highway-tunnel-26-dead",
+     "outlet": "thenews.com.pk",
+     "lang": "en",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "22 dead, 4 injured after truck catches fire inside tunnel in China's Fujian province",
+     "title_en": null,
+     "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+     "outlet": "scmp.com",
+     "lang": "en",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "State Council to oversee probe into deadly east China tunnel fire",
+     "title_en": null,
+     "url": "https://news.cgtn.com/news/2026-12-05/State-Council-to-oversee-probe-into-deadly-east-China-tunnel-fire-1SDleolrUAM/p.html",
+     "outlet": "news.cgtn.com",
+     "lang": "en",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Inferno in Fujian: Mindestens 26 Tote bei verheerendem Brand in Autobahntunnel in China",
+     "title_en": null,
+     "url": "https://www.stuttgarter-zeitung.de/panorama/inferno-in-fujianin-mindestens-26-tote-bei-verheerendem-brand-in-autobahntunnel-in-china-79823463.html",
+     "outlet": "stuttgarter-zeitung.de",
+     "lang": "de",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "26 Menschen verbrennen: Feuer in Tunnel in China",
+     "title_en": null,
+     "url": "https://de.euronews.com/2026/12/05/26-menschen-verbrennen-feuer-tunnel-china",
+     "outlet": "de.euronews.com",
+     "lang": "de",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian",
+     "title_en": null,
+     "url": "https://fr.euronews.com/2026/12/05/chine-au-moins-26-morts-dans-lincendie-dun-tunnel-autoroutier-dans-le-fujian",
+     "outlet": "fr.euronews.com",
+     "lang": "fr",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Chine: un incendie dans un tunnel autoroutier fait 26 morts",
+     "title_en": null,
+     "url": "https://fr.le360.ma/monde/chine-un-incendie-dans-un-tunnel-autoroutier-fait-26-morts_THVTRLLHSVDTXLQULWRMO4RVDI/",
+     "outlet": "fr.le360.ma",
+     "lang": "fr",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Chine : 26 morts dans l'incendie d'un tunnel autoroutier",
+     "title_en": null,
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/chine-26-morts-dans-lincendie-dun-tunnel-autoroutier-ZMVTTRII7ZG6RON4T54GF7OKRA/",
+     "outlet": "dhnet.be",
+     "lang": "fr",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "China investiga el incendio en un túnel que ha dejado 26 muertos",
+     "title_en": null,
+     "url": "https://es.euronews.com/2026/12/05/china-investiga-el-incendio-en-un-tunel-que-ha-dejado-26-muertos",
+     "outlet": "es.euronews.com",
+     "lang": "es",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Al menos 26 personas murieron tras incendio de camión en un túnel de China",
+     "title_en": null,
+     "url": "https://www.elpais.com.co/mundo/al-menos-26-personas-murieron-tras-incendio-de-camion-en-un-tunel-de-china-0814.html",
+     "outlet": "elpais.com.co",
+     "lang": "es",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Tragedia en China: incendio en túnel deja 26 muertos y 10 heridos este sábado",
+     "title_en": null,
+     "url": "https://www.publimetro.com.mx/noticias/2026/12/05/tragedia-en-china-incendio-en-tunel-deja-26-muertos-y-10-heridos-este-sabado/",
+     "outlet": "publimetro.com.mx",
+     "lang": "es",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Se registra incidente vehicular en túnel de China",
+     "title_en": null,
+     "url": "https://www.aztecajalisco.com/noticias-mexico-y-mundo/se-registra-incidente-vehicular-en-tunel-de-china/",
+     "outlet": "aztecajalisco.com",
+     "lang": "es",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Cina, incendio in galleria autostradale in Fujian: almeno 26 morti",
+     "title_en": null,
+     "url": "https://it.euronews.com/2026/12/05/cina-incendio-in-galleria-autostradale-in-fujian-almeno-26-morti",
+     "outlet": "it.euronews.com",
+     "lang": "it",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "福建高速公路隧道货车起火 26人遇难",
+     "title_en": null,
+     "url": "https://example.cn/synthetic-fujian",
+     "outlet": "synthetic",
+     "lang": "zh",
+     "published": "2026-12-05T10:00:00Z"
+    },
+    {
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+     "title_en": null,
+     "url": "https://www.nprillinois.org/2026-12-06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+     "outlet": "nprillinois.org",
+     "lang": "en",
+     "published": "2026-12-06T10:00:00Z"
+    },
+    {
+     "title": "Truck Fire in Jikeng Tunnel Kills 26",
+     "title_en": null,
+     "url": "https://www.archyde.com/truck-fire-in-jikeng-tunnel-kills-26/",
+     "outlet": "archyde.com",
+     "lang": "en",
+     "published": "2026-12-06T10:00:00Z"
+    },
+    {
+     "title": "Highway Tunnel Blaze in China Claims 26 Lives",
+     "title_en": null,
+     "url": "https://raillynews.com/2026/12/highway-tunnel-blaze-in-china-claims-26-lives/",
+     "outlet": "raillynews.com",
+     "lang": "en",
+     "published": "2026-12-06T10:00:00Z"
+    },
+    {
+     "title": "China highway tunnel fire kills 26, five people detained",
+     "title_en": null,
+     "url": "https://www.plataformamedia.com/en/2026/12/07/china-highway-tunnel-fire-kills-26-five-people-detained/",
+     "outlet": "plataformamedia.com",
+     "lang": "en",
+     "published": "2026-12-07T10:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "date": "2026-11-13T15:00:00Z",
+   "last_update": "2026-11-13T15:00:00Z",
+   "country": "United States",
+   "tunnel": "Vista Ridge Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 1,
+   "headline": "1 person hurt in crash near Vista Ridge Tunnel",
+   "headline_original": "1 person hurt in crash near Vista Ridge Tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "1 person hurt in crash near Vista Ridge Tunnel",
+     "title_en": null,
+     "url": "https://www.kptv.com/2026/11/13/1-person-hurt-crash-near-vista-ridge-tunnel/",
+     "outlet": "kptv.com",
+     "lang": "en",
+     "published": "2026-11-13T15:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "date": "2026-04-01T12:00:00Z",
+   "last_update": "2026-04-01T12:00:00Z",
+   "country": "Colombia",
+   "tunnel": "La Línea Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Cerrado el túnel de la vía a La Línea por un incendio: hasta el momento no se reportan heridos",
+   "headline_original": "Cerrado el túnel de la vía a La Línea por un incendio: hasta el momento no se reportan heridos",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Cerrado el túnel de la vía a La Línea por un incendio: hasta el momento no se reportan heridos",
+     "title_en": null,
+     "url": "https://www.infobae.com/colombia/2026/04/01/cerrado-el-tunel-de-la-via-a-la-linea-por-un-incendio-hasta-el-momento-no-se-reportan-heridos/",
+     "outlet": "infobae.com",
+     "lang": "es",
+     "published": "2026-04-01T12:00:00Z"
+    }
+   ]
+  }
+ ]
+}
