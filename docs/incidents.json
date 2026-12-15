@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-15T11:10:12Z",
+ "generated": "2026-12-15T14:07:10Z",
  "incidents": [
+  {
+   "id": 59,
+   "date": "2026-12-15T05:42:00Z",
+   "last_update": "2026-12-15T05:42:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Spirito Santo",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Reggio Calabria, accident inside the Spirito Santo tunnel: traffic disruptions and law enforcement officers on the scene | VIDEO",
+   "headline_original": "Reggio Calabria, incidente all’interno della galleria di Spirito Santo: disagi al traffico e forze dell’ordine sul posto | VIDEO",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Reggio Calabria, incidente all’interno della galleria di Spirito Santo: disagi al traffico e forze dell’ordine sul posto | VIDEO",
+     "title_en": "Reggio Calabria, accident inside the Spirito Santo tunnel: traffic disruptions and law enforcement officers on the scene | VIDEO",
+     "url": "https://www.strettoweb.com/2026/12/reggio-calabria-incidente-allinterno-della-galleria-di-spirito-santo-disagi-al-traffico-e-forze-dellordine-sul-posto-video/2195874/",
+     "outlet": "StrettoWeb",
+     "lang": "it",
+     "published": "2026-12-15T05:42:00Z"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "date": "2026-12-15T05:30:00Z",
+   "last_update": "2026-12-15T05:30:00Z",
+   "country": "United States",
+   "tunnel": "Collapsed Nevada’s I-80 Carlin Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "collapse"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A 14-Vehicle Pileup With Trucks Hauling Fuel Partly Collapsed Nevada’s I-80 Carlin Tunnel. Gov. Lombardo Has Declared an Emergency",
+   "headline_original": "A 14-Vehicle Pileup With Trucks Hauling Fuel Partly Collapsed Nevada’s I-80 Carlin Tunnel. Gov. Lombardo Has Declared an Emergency",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "A 14-Vehicle Pileup With Trucks Hauling Fuel Partly Collapsed Nevada’s I-80 Carlin Tunnel. Gov. Lombardo Has Declared an Emergency",
+     "title_en": null,
+     "url": "https://www.yahoo.com/news/us/articles/14-vehicle-pileup-trucks-hauling-133000139.html",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-15T05:30:00Z"
+    }
+   ]
+  },
   {
    "id": 57,
    "date": "2026-12-15T01:54:00Z",
@@ -61,7 +121,7 @@
   },
   {
    "id": 55,
-   "date": "2026-12-14T23:48:00Z",
+   "date": "2026-12-14T22:38:13Z",
    "last_update": "2026-12-14T23:48:00Z",
    "country": "France",
    "tunnel": "Toulon Tunnel",
@@ -73,11 +133,19 @@
    "headline": "An accident on the A57 caused the Toulon Tunnel to be closed on Tuesday morning",
    "headline_original": "Un accident sur l’A57 provoque la fermeture du tunnel de Toulon ce mardi matin",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "fr"
    ],
    "sources": [
+    {
+     "title": "Le tunnel de Toulon fermé en pleine heure de pointe ce mardi matin après un accident sur l’A57",
+     "title_en": "The Toulon Tunnel was closed during rush hour on Tuesday morning following an accident on the A57",
+     "url": "https://www.msn.com/fr-fr/actualite/other/le-tunnel-de-toulon-ferm%C3%A9-en-pleine-heure-de-pointe-ce-mardi-matin-apr%C3%A8s-un-accident-sur-l-a57/ar-AA2jzTT8",
+     "outlet": "Var Actu via MSN",
+     "lang": "fr",
+     "published": "2026-12-14T22:38:13Z"
+    },
     {
      "title": "Un accident sur l’A57 provoque la fermeture du tunnel de Toulon ce mardi matin",
      "title_en": "An accident on the A57 caused the Toulon Tunnel to be closed on Tuesday morning",
@@ -1273,7 +1341,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-14T16:21:00Z",
+   "last_update": "2026-12-14T16:54:00Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -1286,7 +1354,7 @@
    "headline": "Major fire hits Nevada tunnel on I-80",
    "headline_original": "Major fire hits Nevada tunnel on I-80",
    "translated": false,
-   "source_count": 16,
+   "source_count": 17,
    "languages": [
     "en",
     "es",
@@ -1444,6 +1512,14 @@
      "outlet": "2 News KTVN",
      "lang": "en",
      "published": "2026-12-14T16:21:00Z"
+    },
+    {
+     "title": "I-80 reopens after a fiery crash inside the Carlin Tunnel",
+     "title_en": null,
+     "url": "https://southtahoenow.com/12/15/2026/i-80-reopens-after-a-fiery-crash-inside-the-carlin-tunnel",
+     "outlet": "SouthTahoeNow.com",
+     "lang": "en",
+     "published": "2026-12-14T16:54:00Z"
     }
    ]
   },
@@ -1629,7 +1705,7 @@
   {
    "id": 19,
    "date": "2026-12-11T21:10:24Z",
-   "last_update": "2026-12-14T18:57:00Z",
+   "last_update": "2026-12-14T20:37:00Z",
    "country": "China",
    "tunnel": "Balijia Tunnel",
    "types": [
@@ -1642,7 +1718,7 @@
    "headline": "Driver avoids eight-car crash in Guangdong tunnel",
    "headline_original": "Driver avoids eight-car crash in Guangdong tunnel",
    "translated": false,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "en",
     "es",
@@ -1697,6 +1773,14 @@
      "outlet": "腾讯网",
      "lang": "zh",
      "published": "2026-12-14T18:57:00Z"
+    },
+    {
+     "title": "李某某驾驶客车在隧道口实线变道超车酿事故，警方通报：致2死6伤",
+     "title_en": "Police Report: Accident Caused by Bus Driver Li Changing Lanes and Overtaking Over Solid Lines at Tunnel Entrance, Resulting in 2 Deaths and 6 Injuries",
+     "url": "https://feng.ifeng.com/c/8ysiGzACGFn",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-14T20:37:00Z"
     }
    ]
   },
