@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-15T14:07:10Z",
+ "generated": "2026-12-15T17:01:41Z",
  "incidents": [
+  {
+   "id": 60,
+   "date": "2026-12-15T07:30:00Z",
+   "last_update": "2026-12-15T07:30:00Z",
+   "country": "United States",
+   "tunnel": "Driver From Burning Nevada Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Body Cam Shows Officers Rescue Trapped Truck Driver From Burning Nevada Tunnel",
+   "headline_original": "Body Cam Shows Officers Rescue Trapped Truck Driver From Burning Nevada Tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Body Cam Shows Officers Rescue Trapped Truck Driver From Burning Nevada Tunnel",
+     "title_en": null,
+     "url": "https://www.kwwl.com/video/body-cam-shows-officers-rescue-trapped-truck-driver-from-burning-nevada-tunnel/video_a4a5862f-1596-5a16-a12f-8b955748629b.html",
+     "outlet": "KWWL News 7",
+     "lang": "en",
+     "published": "2026-12-15T07:30:00Z"
+    }
+   ]
+  },
   {
    "id": 59,
    "date": "2026-12-15T05:42:00Z",
@@ -188,9 +217,9 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-14T16:01:00Z",
+   "last_update": "2026-12-15T01:06:00Z",
    "country": "Taiwan",
-   "tunnel": null,
+   "tunnel": "Fenghuangling Tunnel",
    "types": [
     "fire",
     "crash",
@@ -201,7 +230,7 @@
    "headline": "Live-action tunnel \"fire\" drill strengthens Lianzhou's highway safety defenses",
    "headline_original": "隧道“起火”实战练兵，连州筑牢高速通行安全防线",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "zh"
    ],
@@ -221,6 +250,22 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-14T16:01:00Z"
+    },
+    {
+     "title": "旅游大巴隧道逆行超车致2死6伤，警方通报：客车司机及1名乘客死亡 ...",
+     "title_en": "Two people killed and six injured in a tour bus overtaking in the wrong direction in a tunnel. Police report: The bus driver and one passenger died...",
+     "url": "https://www.sohu.com/a/1115283104_115635",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-14T22:34:00Z"
+    },
+    {
+     "title": "关于G1812沧榆高速凤凰岭隧道交通事故应急演练的通告",
+     "title_en": "Notice Regarding the Emergency Drill for Traffic Accidents in the Fenghuangling Tunnel of the G1812 Cangzhou–Yucheng Expressway",
+     "url": "https://news.qq.com/rain/a/20261215A0FX4600",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-15T01:06:00Z"
     }
    ]
   },
@@ -1341,7 +1386,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-14T16:54:00Z",
+   "last_update": "2026-12-15T07:09:08Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -1354,7 +1399,7 @@
    "headline": "Major fire hits Nevada tunnel on I-80",
    "headline_original": "Major fire hits Nevada tunnel on I-80",
    "translated": false,
-   "source_count": 17,
+   "source_count": 18,
    "languages": [
     "en",
     "es",
@@ -1520,6 +1565,22 @@
      "outlet": "SouthTahoeNow.com",
      "lang": "en",
      "published": "2026-12-14T16:54:00Z"
+    },
+    {
+     "title": "RAW: VERTICAL: TUNNEL FIRE RESCUE CAUGHT ON CAM",
+     "title_en": null,
+     "url": "https://www.local3news.com/regional-national/raw-vertical-tunnel-fire-rescue-caught-on-cam/video_bbc0c783-6e38-5c86-aaa1-47cd4e67f695.html",
+     "outlet": "Local 3 News",
+     "lang": "en",
+     "published": "2026-12-15T06:56:00Z"
+    },
+    {
+     "title": "Carlin Tunnel fire rescue caught on camera",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/video/other/carlin-tunnel-fire-rescue-caught-on-camera/vi-AA2jBlEA",
+     "outlet": "THV11 on MSN",
+     "lang": "en",
+     "published": "2026-12-15T07:09:08Z"
     }
    ]
   },
@@ -1705,7 +1766,7 @@
   {
    "id": 19,
    "date": "2026-12-11T21:10:24Z",
-   "last_update": "2026-12-14T20:37:00Z",
+   "last_update": "2026-12-15T00:07:00Z",
    "country": "China",
    "tunnel": "Balijia Tunnel",
    "types": [
@@ -1718,7 +1779,7 @@
    "headline": "Driver avoids eight-car crash in Guangdong tunnel",
    "headline_original": "Driver avoids eight-car crash in Guangdong tunnel",
    "translated": false,
-   "source_count": 5,
+   "source_count": 6,
    "languages": [
     "en",
     "es",
@@ -1781,6 +1842,14 @@
      "outlet": "feng.ifeng.com",
      "lang": "zh",
      "published": "2026-12-14T20:37:00Z"
+    },
+    {
+     "title": "旅游大巴隧道逆行超车，致2死6伤，涉事公司多次上黑名单",
+     "title_en": "Tourist bus drives against traffic in tunnel and overtakes, resulting in 2 deaths and 6 injuries; the company involved has been blacklisted multiple times",
+     "url": "https://news.sina.cn/sh/2026-12-15/detail-inkefnri2083217.d.html?vt=4",
+     "outlet": "新浪新闻",
+     "lang": "zh",
+     "published": "2026-12-15T00:07:00Z"
     }
    ]
   },
