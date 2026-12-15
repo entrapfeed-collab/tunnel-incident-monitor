@@ -1,6 +1,37 @@
 {
- "generated": "2026-12-15T17:01:41Z",
+ "generated": "2026-12-15T19:49:42Z",
  "incidents": [
+  {
+   "id": 62,
+   "date": "2026-12-15T08:10:00Z",
+   "last_update": "2026-12-15T08:10:00Z",
+   "country": "United States",
+   "tunnel": "Nevada’s Carlin Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "collapse"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "15-car crash causes parts of Nevada tunnel to collapse",
+   "headline_original": "15-car crash causes parts of Nevada tunnel to collapse",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "15-car crash causes parts of Nevada tunnel to collapse",
+     "title_en": null,
+     "url": "https://www.centraloregondaily.com/news/nation-world/15-car-crash-causes-parts-of-nevada-tunnel-to-collapse/video_d82f1918-23f6-510d-8bf4-d0bcaf76fa2f.html",
+     "outlet": "Central Oregon Daily",
+     "lang": "en",
+     "published": "2026-12-15T08:10:00Z"
+    }
+   ]
+  },
   {
    "id": 60,
    "date": "2026-12-15T07:30:00Z",
@@ -186,6 +217,64 @@
    ]
   },
   {
+   "id": 64,
+   "date": "2026-12-14T19:10:00Z",
+   "last_update": "2026-12-14T19:10:00Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Rescuers battle toxic fumes and navigate damaged tunnels to reach 54 trapped miners in Bengal",
+   "headline_original": "Rescuers battle toxic fumes, navigate damaged tunnels to reach 54 trapped miners in Bengal",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Rescuers battle toxic fumes, navigate damaged tunnels to reach 54 trapped miners in Bengal",
+     "title_en": "Rescuers battle toxic fumes and navigate damaged tunnels to reach 54 trapped miners in Bengal",
+     "url": "https://www.hindustantimes.com/india-news/rescuers-battle-toxic-fumes-in-race-to-reach-54-trapped-in-west-bengal-mine-101797295386458.html",
+     "outlet": "Hindustan Times",
+     "lang": "fr",
+     "published": "2026-12-14T19:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "date": "2026-12-14T16:00:00Z",
+   "last_update": "2026-12-14T16:00:00Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 13,
+   "headline": "Seven workers killed in India tunnel accident",
+   "headline_original": "Seven workers killed in India tunnel accident",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Seven workers killed in India tunnel accident",
+     "title_en": null,
+     "url": "https://www.bssnews.net/international/414506",
+     "outlet": "Bangladesh Sangbad Sangstha (BSS)",
+     "lang": "en",
+     "published": "2026-12-14T16:00:00Z"
+    }
+   ]
+  },
+  {
    "id": 53,
    "date": "2026-12-14T13:17:00Z",
    "last_update": "2026-12-14T13:17:00Z",
@@ -353,6 +442,35 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-14T10:38:00Z"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "date": "2026-12-14T09:42:00Z",
+   "last_update": "2026-12-14T09:42:00Z",
+   "country": "New Zealand",
+   "tunnel": "Terrace Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Road Blocked, SH1, Terrace Tunnel",
+   "headline_original": "Road Blocked, SH1, Terrace Tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Road Blocked, SH1, Terrace Tunnel",
+     "title_en": null,
+     "url": "https://www.scoop.co.nz/stories/AK2612/S00517/road-blocked-sh1-terrace-tunnel.htm",
+     "outlet": "Scoop",
+     "lang": "en",
+     "published": "2026-12-14T09:42:00Z"
     }
    ]
   },
@@ -1386,11 +1504,12 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-15T07:09:08Z",
+   "last_update": "2026-12-15T10:36:00Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
     "fire",
+    "hazmat",
     "crash",
     "collapse"
    ],
@@ -1581,6 +1700,22 @@
      "outlet": "THV11 on MSN",
      "lang": "en",
      "published": "2026-12-15T07:09:08Z"
+    },
+    {
+     "title": "Nevada Gold Mines responds as Elko residents weigh in on I-80 tunnel closure",
+     "title_en": null,
+     "url": "https://www.2news.com/news/local/nevada-gold-mines-responds-as-elko-residents-weigh-in-on-i-80-tunnel-closure/article_f603e62b-3861-45f4-b104-3ad1cee51524.html",
+     "outlet": "2 News KTVN",
+     "lang": "en",
+     "published": "2026-12-15T09:11:00Z"
+    },
+    {
+     "title": "Body camera footage shows aftermath of 15-vehicle crash inside Carlin Tunnel",
+     "title_en": null,
+     "url": "https://www.fox5vegas.com/2026/12/15/body-camera-footage-shows-aftermath-15-vehicle-crash-inside-carlin-tunnel/",
+     "outlet": "FOX5 Vegas",
+     "lang": "en",
+     "published": "2026-12-15T10:36:00Z"
     }
    ]
   },
@@ -1766,7 +1901,7 @@
   {
    "id": 19,
    "date": "2026-12-11T21:10:24Z",
-   "last_update": "2026-12-15T00:07:00Z",
+   "last_update": "2026-12-15T10:41:00Z",
    "country": "China",
    "tunnel": "Balijia Tunnel",
    "types": [
@@ -1775,7 +1910,7 @@
     "drill"
    ],
    "dead": 26,
-   "injured": null,
+   "injured": 6,
    "headline": "Driver avoids eight-car crash in Guangdong tunnel",
    "headline_original": "Driver avoids eight-car crash in Guangdong tunnel",
    "translated": false,
@@ -1850,6 +1985,14 @@
      "outlet": "新浪新闻",
      "lang": "zh",
      "published": "2026-12-15T00:07:00Z"
+    },
+    {
+     "title": "致2死6伤！警方通报“浙江衢州大巴车隧道逆行超车连撞两货车 ...",
+     "title_en": "2 dead and 6 injured! Police report: \"In Quzhou, Zhejiang, a bus driving in the wrong direction in a tunnel attempted to overtake and collided with two trucks...\"",
+     "url": "https://feng.ifeng.com/c/8ysiGzACGEp",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-15T10:41:00Z"
     }
    ]
   },
