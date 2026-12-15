@@ -1,6 +1,93 @@
 {
- "generated": "2026-12-14T22:37:33Z",
+ "generated": "2026-12-15T02:07:20Z",
  "incidents": [
+  {
+   "id": 49,
+   "date": "2026-12-14T11:33:00Z",
+   "last_update": "2026-12-14T11:33:00Z",
+   "country": "Spain",
+   "tunnel": "Las Américas Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Vehicle catches fire near the Las Américas Tunnel",
+   "headline_original": "Se incendia vehículo próximo al túnel de Las Américas",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Se incendia vehículo próximo al túnel de Las Américas",
+     "title_en": "Vehicle catches fire near the Las Américas Tunnel",
+     "url": "https://elnacional.com.do/nacionales/incendia-vehiculo-proximo-tunel-americas_588818.html",
+     "outlet": "El Nacional",
+     "lang": "es",
+     "published": "2026-12-14T11:33:00Z"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "date": "2026-12-14T11:22:00Z",
+   "last_update": "2026-12-14T11:22:00Z",
+   "country": "Taiwan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "If an accident occurs in a tunnel or on a bridge, do not rush to get out of the vehicle! These key points for assisting in rescue operations...",
+   "headline_original": "隧道里、桥面上出了事故，千万别急着下车！这些协助救援要点 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "隧道里、桥面上出了事故，千万别急着下车！这些协助救援要点 ...",
+     "title_en": "If an accident occurs in a tunnel or on a bridge, do not rush to get out of the vehicle! These key points for assisting in rescue operations...",
+     "url": "https://www.sohu.com/a/1114910609_121142095",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-14T11:22:00Z"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "date": "2026-12-14T10:38:00Z",
+   "last_update": "2026-12-14T10:38:00Z",
+   "country": "Taiwan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A Lesson in Life and Death | Driving in Tunnels Poses Many Hidden Dangers – Don't Neglect Safe Driving Practices",
+   "headline_original": "生死之鉴 | 隧道行车多隐患，安全驾驶莫疏忽",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "生死之鉴 | 隧道行车多隐患，安全驾驶莫疏忽",
+     "title_en": "A Lesson in Life and Death | Driving in Tunnels Poses Many Hidden Dangers – Don't Neglect Safe Driving Practices",
+     "url": "https://www.sohu.com/a/1114893085_121106902",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-14T10:38:00Z"
+    }
+   ]
+  },
   {
    "id": 24,
    "date": "2026-12-14T07:52:00Z",
@@ -569,7 +656,7 @@
   {
    "id": 15,
    "date": "2026-12-13T13:42:00Z",
-   "last_update": "2026-12-14T01:15:00Z",
+   "last_update": "2026-12-14T16:00:00Z",
    "country": "South Korea",
    "tunnel": null,
    "types": [
@@ -580,7 +667,7 @@
    "headline": "Korea Expressway Corporation ushers in an era of \"initial fire suppression within one minute\" in tunnels",
    "headline_original": "한국도로공사, 터널 화재 ‘1분내 초기 진압’ 시대 연다",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "ko"
    ],
@@ -608,6 +695,14 @@
      "outlet": "이투데이",
      "lang": "ko",
      "published": "2026-12-14T01:15:00Z"
+    },
+    {
+     "title": "터널 화재 초기 대응 15분→1분…도로공사, 원격설비 시범 운영",
+     "title_en": "Initial response to tunnel fires reduced from 15 minutes to 1 minute… Korea Expressway Corporation pilots remote monitoring system",
+     "url": "https://www.newspim.com/news/view/20261215000273",
+     "outlet": "뉴스핌",
+     "lang": "ko",
+     "published": "2026-12-14T16:00:00Z"
     }
    ]
   },
@@ -986,7 +1081,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-14T10:41:00Z",
+   "last_update": "2026-12-14T16:00:00Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -999,7 +1094,7 @@
    "headline": "Major fire hits Nevada tunnel on I-80",
    "headline_original": "Major fire hits Nevada tunnel on I-80",
    "translated": false,
-   "source_count": 14,
+   "source_count": 15,
    "languages": [
     "en",
     "es",
@@ -1125,6 +1220,14 @@
      "outlet": "Telemundo Utah",
      "lang": "es",
      "published": "2026-12-14T10:41:00Z"
+    },
+    {
+     "title": "Westbound Carlin Tunnel closure expected to be long term after multi-vehicle crash, fire on I-80",
+     "title_en": null,
+     "url": "https://www.kolotv.com/2026/12/15/westbound-carlin-tunnel-closure-expected-be-long-term-after-multi-vehicle-crash-fire-i-80/",
+     "outlet": "KOLO-TV",
+     "lang": "en",
+     "published": "2026-12-14T16:00:00Z"
     }
    ]
   },
@@ -1320,11 +1423,12 @@
    ],
    "dead": 26,
    "injured": null,
-   "headline": "Preventing Fires Before They Start! On-the-Spot Coverage of the Fire Emergency Drill at the Balijia Tunnel in Wuxue, Hubei",
-   "headline_original": "防患未“燃”！直击湖北武穴八里崖隧道火灾应急演练现场",
-   "translated": true,
+   "headline": "Driver avoids eight-car crash in Guangdong tunnel",
+   "headline_original": "Driver avoids eight-car crash in Guangdong tunnel",
+   "translated": false,
    "source_count": 3,
    "languages": [
+    "en",
     "es",
     "ja",
     "zh"
@@ -1353,6 +1457,14 @@
      "outlet": "aztecaciudadjuarez",
      "lang": "es",
      "published": "2026-12-13T15:29:00Z"
+    },
+    {
+     "title": "Driver avoids eight-car crash in Guangdong tunnel",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/autos/general/driver-avoids-eight-car-crash-in-guangdong-tunnel/vi-AA2jw6j2",
+     "outlet": "Amazon S3 on MSN",
+     "lang": "en",
+     "published": "2026-12-13T19:22:29Z"
     },
     {
      "title": "汲取事故教训 筑牢安全防线｜怀化交警聚焦隧道安全开展实战演练与 ...",
