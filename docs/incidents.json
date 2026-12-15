@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:49:42Z",
+ "generated": "2026-12-15T22:43:28Z",
  "incidents": [
   {
    "id": 62,
@@ -29,6 +29,36 @@
      "outlet": "Central Oregon Daily",
      "lang": "en",
      "published": "2026-12-15T08:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "date": "2026-12-15T07:38:00Z",
+   "last_update": "2026-12-15T07:38:00Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Dramatic bodycam captures moments before 15-vehicle pileup erupts in flames in Nevada tunnel",
+   "headline_original": "Dramatic bodycam captures moments before 15-vehicle pileup erupts in flames in Nevada tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Dramatic bodycam captures moments before 15-vehicle pileup erupts in flames in Nevada tunnel",
+     "title_en": null,
+     "url": "https://www.yahoo.com/news/videos/dramatic-bodycam-captures-moments-15-153800467.html",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-15T07:38:00Z"
     }
    ]
   },
@@ -1504,7 +1534,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-15T10:36:00Z",
+   "last_update": "2026-12-15T12:39:00Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -1716,6 +1746,14 @@
      "outlet": "FOX5 Vegas",
      "lang": "en",
      "published": "2026-12-15T10:36:00Z"
+    },
+    {
+     "title": "FULL VIDEO: Body camera footage shows aftermath of Carlin tunnel crash",
+     "title_en": null,
+     "url": "https://www.fox5vegas.com/video/2026/12/15/full-video-body-camera-footage-shows-aftermath-carlin-tunnel-crash/",
+     "outlet": "FOX5 Vegas",
+     "lang": "en",
+     "published": "2026-12-15T12:39:00Z"
     }
    ]
   },
