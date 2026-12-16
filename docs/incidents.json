@@ -1,6 +1,94 @@
 {
- "generated": "2026-12-16T16:06:37Z",
+ "generated": "2026-12-16T19:11:10Z",
  "incidents": [
+  {
+   "id": 92,
+   "date": "2026-12-16T09:55:00Z",
+   "last_update": "2026-12-16T09:55:00Z",
+   "country": "Belgium",
+   "tunnel": "Liefkenshoek Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "50-minute traffic jam on the Antwerp ring road toward the Netherlands due to an accident near the Liefkenshoek Tunnel",
+   "headline_original": "50 minuten file op Antwerpse ring richting Nederland door ongeval ter hoogte van Liefkenshoektunnel",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "50 minuten file op Antwerpse ring richting Nederland door ongeval ter hoogte van Liefkenshoektunnel",
+     "title_en": "50-minute traffic jam on the Antwerp ring road toward the Netherlands due to an accident near the Liefkenshoek Tunnel",
+     "url": "https://www.hln.be/antwerpen/50-minuten-file-op-antwerpse-ring-richting-nederland-door-ongeval-ter-hoogte-van-liefkenshoektunnel~a4898c49/",
+     "outlet": "Het Laatste Nieuws",
+     "lang": "nl",
+     "published": "2026-12-16T09:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "date": "2026-12-16T08:56:00Z",
+   "last_update": "2026-12-16T08:56:00Z",
+   "country": "South Africa",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Two human skeletons found in underground tunnels at Bree Substation",
+   "headline_original": "Two human skeletons found in underground tunnels at Bree Substation",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Two human skeletons found in underground tunnels at Bree Substation",
+     "title_en": null,
+     "url": "https://thestar.co.za/news/2026-12-16-two-human-skeletons-found-in-underground-tunnels-at-bree-substation/",
+     "outlet": "Star",
+     "lang": "en",
+     "published": "2026-12-16T08:56:00Z"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "date": "2026-12-16T08:45:00Z",
+   "last_update": "2026-12-16T08:45:00Z",
+   "country": "United States",
+   "tunnel": "First Responders Execute Daring Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+   "headline_original": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+     "title_en": null,
+     "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+     "outlet": "Good News Network",
+     "lang": "en",
+     "published": "2026-12-16T08:45:00Z"
+    }
+   ]
+  },
   {
    "id": 91,
    "date": "2026-12-16T06:50:00Z",
@@ -113,6 +201,36 @@
      "url": "http://www.mexicostar.com/news/279506578/tense-scenes-at-asansol-mine-explosion-site-death-toll-rises-to-18-tunnel-rescue-expert-arnold-dix-to-join-rescue-effort",
      "outlet": "mexicostar.com",
      "lang": "en",
+     "published": "2026-12-16T05:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "date": "2026-12-16T05:30:00Z",
+   "last_update": "2026-12-16T05:30:00Z",
+   "country": "Austria",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Two trucks collided in the S1 tunnel near Vösendorf",
+   "headline_original": "Zwei Lkw kollidierten im S1-Tunnel bei Vösendorf",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Zwei Lkw kollidierten im S1-Tunnel bei Vösendorf",
+     "title_en": "Two trucks collided in the S1 tunnel near Vösendorf",
+     "url": "https://www.noen.at/moedling/unfall-im-fruehverkehr-zwei-lkw-kollidierten-im-s1-tunnel-bei-voesendorf-a8609026",
+     "outlet": "Niederösterreichische Nachrichten",
+     "lang": "de",
      "published": "2026-12-16T05:30:00Z"
     }
    ]
@@ -564,8 +682,8 @@
   {
    "id": 68,
    "date": "2026-12-15T15:25:00Z",
-   "last_update": "2026-12-15T15:50:49Z",
-   "country": "South Korea",
+   "last_update": "2026-12-16T03:15:00Z",
+   "country": "France",
    "tunnel": "Sancheong Tunnel",
    "types": [
     "crash"
@@ -577,6 +695,7 @@
    "translated": true,
    "source_count": 2,
    "languages": [
+    "fr",
     "ko"
    ],
    "sources": [
@@ -595,6 +714,14 @@
      "outlet": "뉴시스 on MSN",
      "lang": "ko",
      "published": "2026-12-15T15:50:49Z"
+    },
+    {
+     "title": "Accident de camion près du tunnel de Sancheong 3 : une personne hospitalisée",
+     "title_en": "Truck accident near the Sancheong Tunnel 3: One person hospitalized",
+     "url": "https://news.jkn.co.kr/editions/french/post/1169844",
+     "outlet": "JKN News",
+     "lang": "fr",
+     "published": "2026-12-16T03:15:00Z"
     }
    ]
   },
@@ -2819,7 +2946,7 @@
   {
    "id": 19,
    "date": "2026-12-11T21:10:24Z",
-   "last_update": "2026-12-15T21:10:00Z",
+   "last_update": "2026-12-16T04:11:00Z",
    "country": "China",
    "tunnel": "Balijia Tunnel",
    "types": [
@@ -2832,7 +2959,7 @@
    "headline": "Driver avoids eight-car crash in Guangdong tunnel",
    "headline_original": "Driver avoids eight-car crash in Guangdong tunnel",
    "translated": false,
-   "source_count": 6,
+   "source_count": 7,
    "languages": [
     "en",
     "es",
@@ -2919,6 +3046,14 @@
      "outlet": "腾讯网",
      "lang": "zh",
      "published": "2026-12-15T21:10:00Z"
+    },
+    {
+     "title": "¡Momento exacto! Autobús provoca ACCIDENTE dentro de un túnel en China (VIDEO)",
+     "title_en": "The exact moment! Bus causes ACCIDENT inside a tunnel in China (VIDEO)",
+     "url": "https://www.aztecachiapas.com/noticias/momento-exacto-autobus-provoca-a-dentro-de-un-tunel-en-china-video/",
+     "outlet": "TV Azteca Chiapas",
+     "lang": "es",
+     "published": "2026-12-16T04:11:00Z"
     }
    ]
   },
