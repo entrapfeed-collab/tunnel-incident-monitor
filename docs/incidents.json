@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-16T04:05:47Z",
+ "generated": "2026-12-16T07:21:55Z",
  "incidents": [
+  {
+   "id": 75,
+   "date": "2026-12-16T05:30:00Z",
+   "last_update": "2026-12-16T05:30:00Z",
+   "country": "Mexico",
+   "tunnel": null,
+   "types": [
+    "explosion"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Tense scenes at Asansol mine explosion site ; death toll rises to 18 , tunnel rescue expert Arnold Dix to join rescue effort",
+   "headline_original": "Tense scenes at Asansol mine explosion site ; death toll rises to 18 , tunnel rescue expert Arnold Dix to join rescue effort",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Tense scenes at Asansol mine explosion site ; death toll rises to 18 , tunnel rescue expert Arnold Dix to join rescue effort",
+     "title_en": null,
+     "url": "http://www.mexicostar.com/news/279506578/tense-scenes-at-asansol-mine-explosion-site-death-toll-rises-to-18-tunnel-rescue-expert-arnold-dix-to-join-rescue-effort",
+     "outlet": "mexicostar.com",
+     "lang": "en",
+     "published": "2026-12-16T05:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "date": "2026-12-15T21:06:00Z",
+   "last_update": "2026-12-15T21:06:00Z",
+   "country": "Netherlands",
+   "tunnel": "Rottemerentunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car and truck collide in tunnel",
+   "headline_original": "Auto en vrachtwagen botsen in tunnel",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Auto en vrachtwagen botsen in tunnel",
+     "title_en": "Car and truck collide in tunnel",
+     "url": "https://www.rijnmond.nl/nieuws/2300620/auto-en-vrachtwagen-botsen-in-tunnel",
+     "outlet": "Rijnmond",
+     "lang": "nl",
+     "published": "2026-12-15T21:06:00Z"
+    }
+   ]
+  },
   {
    "id": 70,
    "date": "2026-12-15T16:00:00Z",
@@ -32,20 +90,49 @@
    ]
   },
   {
+   "id": 74,
+   "date": "2026-12-15T16:00:00Z",
+   "last_update": "2026-12-15T16:00:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car and truck collide in tunnel | Person injured in stabbing incident at home",
+   "headline_original": "Auto en vrachtwagen botsen in tunnel | Gewonde bij steekincident in woning",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Auto en vrachtwagen botsen in tunnel | Gewonde bij steekincident in woning",
+     "title_en": "Car and truck collide in tunnel | Person injured in stabbing incident at home",
+     "url": "https://www.rijnmond.nl/nieuws/2300618/auto-en-vrachtwagen-botsen-in-tunnel-gewonde-bij-steekincident-in-woning",
+     "outlet": "Rijnmond",
+     "lang": "nl",
+     "published": "2026-12-15T16:00:00Z"
+    }
+   ]
+  },
+  {
    "id": 68,
    "date": "2026-12-15T15:25:00Z",
-   "last_update": "2026-12-15T15:25:00Z",
+   "last_update": "2026-12-15T15:50:49Z",
    "country": "South Korea",
    "tunnel": "Sancheong Tunnel",
    "types": [
     "crash"
    ],
    "dead": null,
-   "injured": null,
+   "injured": 1,
    "headline": "Freight truck collision near Sancheong Tunnel 3… One person transported to the hospital",
    "headline_original": "산청3터널 인근서 화물차 추돌 사고…1명 병원 이송",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -57,6 +144,14 @@
      "outlet": "재경일보",
      "lang": "ko",
      "published": "2026-12-15T15:25:00Z"
+    },
+    {
+     "title": "통영대전고속도로 산청3터널 인근서 화물차 추돌, 1명 부상",
+     "title_en": "A truck collision near Sancheong Tunnel 3 on the Tongyeong–Daejeon Expressway leaves one person injured.",
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%86%B5%EC%98%81%EB%8C%80%EC%A0%84%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C-%EC%82%B0%EC%B2%AD3%ED%84%B0%EB%84%90-%EC%9D%B8%EA%B7%BC%EC%84%9C-%ED%99%94%EB%AC%BC%EC%B0%A8-%EC%B6%94%EB%8F%8C-1%EB%AA%85-%EB%B6%80%EC%83%81/ar-AA2jD8QZ",
+     "outlet": "뉴시스 on MSN",
+     "lang": "ko",
+     "published": "2026-12-15T15:50:49Z"
     }
    ]
   },
@@ -92,18 +187,18 @@
   {
    "id": 71,
    "date": "2026-12-15T10:12:00Z",
-   "last_update": "2026-12-15T10:12:00Z",
+   "last_update": "2026-12-15T15:03:00Z",
    "country": "China",
    "tunnel": "Huangjingkeng Tunnel",
    "types": [
     "crash"
    ],
    "dead": 2,
-   "injured": null,
-   "headline": "Zhejiang reports 2 deaths and 6 injuries in a car accident in the Huangjingkeng Tunnel: Bus driver Li [redacted] was driving the vehicle in the tunnel...",
-   "headline_original": "浙江通报黄井坑隧道车祸2死6伤：客车司机李某某驾驶车辆在隧道 ...",
+   "injured": 6,
+   "headline": "Two people were killed and six injured in a car accident in the Huangjingkeng Tunnel in Quzhou, Zhejiang. The person in charge of the passenger transport involved said they are cooperating with the investigation.",
+   "headline_original": "浙江衢州黄井坑隧道车祸致2死6伤，涉事客运负责人称正配合调查",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "zh"
    ],
@@ -115,6 +210,14 @@
      "outlet": "澎湃新闻",
      "lang": "zh",
      "published": "2026-12-15T10:12:00Z"
+    },
+    {
+     "title": "浙江衢州黄井坑隧道车祸致2死6伤，涉事客运负责人称正配合调查",
+     "title_en": "Two people were killed and six injured in a car accident in the Huangjingkeng Tunnel in Quzhou, Zhejiang. The person in charge of the passenger transport involved said they are cooperating with the investigation.",
+     "url": "https://www.sohu.com/a/1115549333_349247",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-15T15:03:00Z"
     }
    ]
   },
