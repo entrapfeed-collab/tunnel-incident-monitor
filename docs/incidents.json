@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:39:58Z",
+ "generated": "2026-12-16T04:05:47Z",
  "incidents": [
   {
    "id": 70,
@@ -86,6 +86,35 @@
      "outlet": "Fædrelandsvennen",
      "lang": "no",
      "published": "2026-12-15T11:22:00Z"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "date": "2026-12-15T10:12:00Z",
+   "last_update": "2026-12-15T10:12:00Z",
+   "country": "China",
+   "tunnel": "Huangjingkeng Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": 2,
+   "injured": null,
+   "headline": "Zhejiang reports 2 deaths and 6 injuries in a car accident in the Huangjingkeng Tunnel: Bus driver Li [redacted] was driving the vehicle in the tunnel...",
+   "headline_original": "浙江通报黄井坑隧道车祸2死6伤：客车司机李某某驾驶车辆在隧道 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "浙江通报黄井坑隧道车祸2死6伤：客车司机李某某驾驶车辆在隧道 ...",
+     "title_en": "Zhejiang reports 2 deaths and 6 injuries in a car accident in the Huangjingkeng Tunnel: Bus driver Li [redacted] was driving the vehicle in the tunnel...",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34705017",
+     "outlet": "澎湃新闻",
+     "lang": "zh",
+     "published": "2026-12-15T10:12:00Z"
     }
    ]
   },
@@ -1092,6 +1121,35 @@
    ]
   },
   {
+   "id": 72,
+   "date": "2026-12-13T23:19:00Z",
+   "last_update": "2026-12-13T23:19:00Z",
+   "country": "Switzerland",
+   "tunnel": "Kauerndorfer Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Wheel loader overturns at tunnel construction site in the Kulmbach area",
+   "headline_original": "Kulmbacher Land Radlader kippt auf Tunnelbaustelle um",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Kulmbacher Land Radlader kippt auf Tunnelbaustelle um",
+     "title_en": "Wheel loader overturns at tunnel construction site in the Kulmbach area",
+     "url": "https://www.frankenpost.de/inhalt.kulmbacher-land-radlader-kippt-auf-tunnelbaustelle-um.a7f37b35-2fac-42db-9da8-067b2a0509f0.html",
+     "outlet": "Frankenpost",
+     "lang": "de",
+     "published": "2026-12-13T23:19:00Z"
+    }
+   ]
+  },
+  {
    "id": 43,
    "date": "2026-12-13T23:12:00Z",
    "last_update": "2026-12-13T23:12:00Z",
@@ -1247,7 +1305,7 @@
   {
    "id": 15,
    "date": "2026-12-13T13:42:00Z",
-   "last_update": "2026-12-14T16:00:00Z",
+   "last_update": "2026-12-15T12:39:00Z",
    "country": "South Korea",
    "tunnel": null,
    "types": [
@@ -1255,10 +1313,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Korea Expressway Corporation ushers in an era of \"initial fire suppression within one minute\" in tunnels",
-   "headline_original": "한국도로공사, 터널 화재 ‘1분내 초기 진압’ 시대 연다",
+   "headline": "Korea Expressway Corporation: \"Initial Suppression of Tunnel Fires Within 1 Minute\"",
+   "headline_original": "한국도로공사, 터널화재 ‘1분내 초기 진압’",
    "translated": true,
-   "source_count": 5,
+   "source_count": 6,
    "languages": [
     "ko"
    ],
@@ -1302,6 +1360,14 @@
      "outlet": "뉴스핌",
      "lang": "ko",
      "published": "2026-12-14T16:00:00Z"
+    },
+    {
+     "title": "한국도로공사, 터널화재 ‘1분내 초기 진압’",
+     "title_en": "Korea Expressway Corporation: \"Initial Suppression of Tunnel Fires Within 1 Minute\"",
+     "url": "http://www.conslove.co.kr/news/articleView.html?idxno=90515",
+     "outlet": "한국건설신문",
+     "lang": "ko",
+     "published": "2026-12-15T12:39:00Z"
     }
    ]
   },
