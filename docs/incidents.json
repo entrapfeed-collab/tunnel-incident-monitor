@@ -1,6 +1,93 @@
 {
- "generated": "2026-12-16T13:23:14Z",
+ "generated": "2026-12-16T16:06:37Z",
  "incidents": [
+  {
+   "id": 91,
+   "date": "2026-12-16T06:50:00Z",
+   "last_update": "2026-12-16T06:50:00Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Asansol mine accident is extremely serious, the progress of rescue operations is commendable: The tunnel...",
+   "headline_original": "आसनसोल खदान हादसा बेहद गंभीर, बचाव कार्य की प्रगति सराहनीय: सुरंग ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "आसनसोल खदान हादसा बेहद गंभीर, बचाव कार्य की प्रगति सराहनीय: सुरंग ...",
+     "title_en": "The Asansol mine accident is extremely serious, the progress of rescue operations is commendable: The tunnel...",
+     "url": "https://www.lokmatnews.in/india/asansol-mine-incident-extremely-serious-rescue-progress-remarkable-tunnelling-expert-arnold-dix-a001-w01/",
+     "outlet": "लोकमत न्यूज हिन्दी",
+     "lang": "hi",
+     "published": "2026-12-16T06:50:00Z"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "date": "2026-12-16T06:46:22Z",
+   "last_update": "2026-12-16T06:46:22Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "GTA 6 fake tunnel traps a speeding player",
+   "headline_original": "GTA 6 fake tunnel traps a speeding player",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "GTA 6 fake tunnel traps a speeding player",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/news/other/gta-6-fake-tunnel-traps-a-speeding-player/vi-AA2igDQR",
+     "outlet": "John Casterline on MSN",
+     "lang": "en",
+     "published": "2026-12-16T06:46:22Z"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "date": "2026-12-16T05:46:00Z",
+   "last_update": "2026-12-16T05:46:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Trieste: 27-year-old motorcyclist dies in the Via Carnaro tunnel",
+   "headline_original": "Trieste, motociclista di 27 anni muore nella galleria di via Carnaro",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Trieste, motociclista di 27 anni muore nella galleria di via Carnaro",
+     "title_en": "Trieste: 27-year-old motorcyclist dies in the Via Carnaro tunnel",
+     "url": "https://www.diariofvg.it/2026/12/16/trieste-motociclista-morto-galleria-carnaro/",
+     "outlet": "diariofvg",
+     "lang": "it",
+     "published": "2026-12-16T05:46:00Z"
+    }
+   ]
+  },
   {
    "id": 75,
    "date": "2026-12-16T05:30:00Z",
@@ -148,6 +235,36 @@
    ]
   },
   {
+   "id": 88,
+   "date": "2026-12-15T23:15:00Z",
+   "last_update": "2026-12-15T23:15:00Z",
+   "country": "Australia",
+   "tunnel": null,
+   "types": [
+    "explosion",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Australian tunnel rescue expert Arnold Dix to join operations at blast-hit Chinakuri mine in Bengal",
+   "headline_original": "Australian tunnel rescue expert Arnold Dix to join operations at blast-hit Chinakuri mine in Bengal",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Australian tunnel rescue expert Arnold Dix to join operations at blast-hit Chinakuri mine in Bengal",
+     "title_en": null,
+     "url": "https://theprint.in/india/australian-tunnel-rescue-expert-arnold-dix-to-join-operations-at-blast-hit-chinakuri-mine-in-bengal/3128003/",
+     "outlet": "The Print",
+     "lang": "en",
+     "published": "2026-12-15T23:15:00Z"
+    }
+   ]
+  },
+  {
    "id": 79,
    "date": "2026-12-15T22:59:00Z",
    "last_update": "2026-12-16T05:00:00Z",
@@ -265,6 +382,64 @@
      "outlet": "webeconomy",
      "lang": "ko",
      "published": "2026-12-15T22:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "date": "2026-12-15T22:31:00Z",
+   "last_update": "2026-12-15T22:31:00Z",
+   "country": "United Kingdom",
+   "tunnel": null,
+   "types": [
+    "explosion"
+   ],
+   "dead": 2,
+   "injured": null,
+   "headline": "46 hours after blast, 51 trapped, 2 dead: 4 more bodies found as Bengal rescuers inch through gas-filled tunnel to save lives; top developments",
+   "headline_original": "46 hours after blast, 51 trapped, 2 dead: 4 more bodies found as Bengal rescuers inch through gas-filled tunnel to save lives; top developments",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "46 hours after blast, 51 trapped, 2 dead: 4 more bodies found as Bengal rescuers inch through gas-filled tunnel to save lives; top developments",
+     "title_en": null,
+     "url": "https://timesofindia.indiatimes.com/city/kolkata/46-hours-after-blast-51-trapped-2-dead-bengal-rescuers-inch-through-gas-filled-tunnel-to-save-lives-top-developments/articleshow/136759813.cms",
+     "outlet": "The Times of India",
+     "lang": "en",
+     "published": "2026-12-15T22:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "date": "2026-12-15T19:15:00Z",
+   "last_update": "2026-12-15T19:15:00Z",
+   "country": "France",
+   "tunnel": "Tunnel Gyori",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Three vehicles collide in a tunnel in Hwasun: three people hospitalized",
+   "headline_original": "Trois véhicules entrent en collision dans un tunnel à Hwasun : trois personnes hospitalisées",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Trois véhicules entrent en collision dans un tunnel à Hwasun : trois personnes hospitalisées",
+     "title_en": "Three vehicles collide in a tunnel in Hwasun: three people hospitalized",
+     "url": "https://news.jkn.co.kr/editions/french/post/1170765",
+     "outlet": "JKN News",
+     "lang": "fr",
+     "published": "2026-12-15T19:15:00Z"
     }
    ]
   },
@@ -500,7 +675,7 @@
   {
    "id": 71,
    "date": "2026-12-15T10:12:00Z",
-   "last_update": "2026-12-15T19:34:00Z",
+   "last_update": "2026-12-16T00:27:00Z",
    "country": "China",
    "tunnel": "Huangjingkeng Tunnel",
    "types": [
@@ -508,10 +683,10 @@
    ],
    "dead": 2,
    "injured": 6,
-   "headline": "Two people were killed and six injured in a car accident in the Huangjingkeng Tunnel in Quzhou, Zhejiang. The person in charge of the passenger transport involved said they are cooperating with the investigation.",
-   "headline_original": "浙江衢州黄井坑隧道车祸致2死6伤，涉事客运负责人称正配合调查",
+   "headline": "Six people killed in a collision between an overtaking vehicle and an oncoming heavy semi-trailer. The tragic accident at the tunnel entrance has attracted widespread attention.",
+   "headline_original": "超车与对向重型半挂车相撞6死 隧道口悲剧引发关注",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "zh"
    ],
@@ -555,6 +730,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-15T19:34:00Z"
+    },
+    {
+     "title": "超车与对向重型半挂车相撞6死 隧道口悲剧引发关注",
+     "title_en": "Six people killed in a collision between an overtaking vehicle and an oncoming heavy semi-trailer. The tragic accident at the tunnel entrance has attracted widespread attention.",
+     "url": "https://news.china.com/socialgd/10000169/20261216/50052371.html",
+     "outlet": "中华网新闻频道",
+     "lang": "zh",
+     "published": "2026-12-16T00:27:00Z"
     }
    ]
   },
