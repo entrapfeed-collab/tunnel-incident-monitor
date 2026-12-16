@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-16T19:11:10Z",
+ "generated": "2026-12-16T22:01:57Z",
  "incidents": [
+  {
+   "id": 96,
+   "date": "2026-12-16T13:36:00Z",
+   "last_update": "2026-12-16T13:36:00Z",
+   "country": "Mexico",
+   "tunnel": "Loma Larga Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Homero Palomo Jr. was involved in an accident in the Loma Larga Tunnel with his \"Lightning McQueen\" car",
+   "headline_original": "Homero Palomo Jr. sufrió accidente en Túnel de la Loma Larga con su auto ‘Rayo McQueen’",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Homero Palomo Jr. sufrió accidente en Túnel de la Loma Larga con su auto ‘Rayo McQueen’",
+     "title_en": "Homero Palomo Jr. was involved in an accident in the Loma Larga Tunnel with his \"Lightning McQueen\" car",
+     "url": "https://cincoradio.com.mx/homero-palomo-jr-sufrio-accidente-en-tunel-de-la-loma-larga-con-su-auto-rayo-mcqueen/",
+     "outlet": "Cinco Radio",
+     "lang": "es",
+     "published": "2026-12-16T13:36:00Z"
+    }
+   ]
+  },
   {
    "id": 92,
    "date": "2026-12-16T09:55:00Z",
@@ -1667,6 +1696,35 @@
      "outlet": "WISN 12 News",
      "lang": "en",
      "published": "2026-12-14T04:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "date": "2026-12-14T03:42:00Z",
+   "last_update": "2026-12-14T03:42:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A 1 km tunnel will be built in Namwon Bihongjae… 44.6 billion KRW in government funding will be invested",
+   "headline_original": "남원 비홍재에 1㎞ 터널 뚫는다… 국비 446억원 투입",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "남원 비홍재에 1㎞ 터널 뚫는다… 국비 446억원 투입",
+     "title_en": "A 1 km tunnel will be built in Namwon Bihongjae… 44.6 billion KRW in government funding will be invested",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3457261",
+     "outlet": "천지일보",
+     "lang": "ko",
+     "published": "2026-12-14T03:42:00Z"
     }
    ]
   },
