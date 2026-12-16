@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:21:55Z",
+ "generated": "2026-12-16T10:13:32Z",
  "incidents": [
   {
    "id": 75,
@@ -31,31 +31,194 @@
    ]
   },
   {
-   "id": 73,
-   "date": "2026-12-15T21:06:00Z",
-   "last_update": "2026-12-15T21:06:00Z",
-   "country": "Netherlands",
-   "tunnel": "Rottemerentunnel",
+   "id": 77,
+   "date": "2026-12-16T01:13:00Z",
+   "last_update": "2026-12-16T01:13:00Z",
+   "country": "France",
+   "tunnel": "Tunnel Vieux-Port",
    "types": [
     "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "Car and truck collide in tunnel",
-   "headline_original": "Auto en vrachtwagen botsen in tunnel",
-   "translated": true,
+   "headline": "Marseille : un accident dans le tunnel du Vieux-Port provoque un important bouchon sur l'A55",
+   "headline_original": "Marseille : un accident dans le tunnel du Vieux-Port provoque un important bouchon sur l'A55",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Marseille : un accident dans le tunnel du Vieux-Port provoque un important bouchon sur l'A55",
+     "title_en": null,
+     "url": "https://www.laprovence.com/article/faits-divers-justice/54224923143632/marseille-un-accident-dans-le-tunnel-du-vieux-port-provoque-un-important-bouchon-sur-la55",
+     "outlet": "La Provence",
+     "lang": "fr",
+     "published": "2026-12-16T01:13:00Z"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "date": "2026-12-16T00:22:19Z",
+   "last_update": "2026-12-16T00:22:19Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "양방향 터널 출입구서 중앙선 넘은 SUV, 승용차·화물차 충격",
+   "headline_original": "양방향 터널 출입구서 중앙선 넘은 SUV, 승용차·화물차 충격",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "양방향 터널 출입구서 중앙선 넘은 SUV, 승용차·화물차 충격",
+     "title_en": null,
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%96%91%EB%B0%A9%ED%96%A5-%ED%84%B0%EB%84%90-%EC%B6%9C%EC%9E%85%EA%B5%AC%EC%84%9C-%EC%A4%91%EC%95%99%EC%84%A0-%EB%84%98%EC%9D%80-suv-%EC%8A%B9%EC%9A%A9%EC%B0%A8-%ED%99%94%EB%AC%BC%EC%B0%A8-%EC%B6%A9%EA%B2%A9/ar-AA2jETXa",
+     "outlet": "뉴스1 on MSN",
+     "lang": "ko",
+     "published": "2026-12-16T00:22:19Z"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "date": "2026-12-15T22:59:00Z",
+   "last_update": "2026-12-16T01:46:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Tragico incidente a Trieste: motociclista di 27 anni muore in galleria",
+   "headline_original": "Tragico incidente a Trieste: motociclista di 27 anni muore in galleria",
+   "translated": false,
+   "source_count": 3,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Trieste, incidente mortale nella galleria di via Carnaro: motociclista di 27 anni perde la vita",
+     "title_en": null,
+     "url": "https://www.ilpiccolo.it/cronaca/trieste-incidente-mortale-nella-galleria-di-via-carnaro-motociclista-perde-la-vita-vblgi6lo",
+     "outlet": "ilpiccolo",
+     "lang": "it",
+     "published": "2026-12-15T22:59:00Z"
+    },
+    {
+     "title": "Tragico incidente a Trieste: motociclista di 27 anni muore in galleria",
+     "title_en": null,
+     "url": "https://www.il-meridiano.it/notizie/ultima-ora/29405-tragico-incidente-a-trieste-motociclista-di-27-anni-muore-in-galleria-990197.html",
+     "outlet": "il-meridiano",
+     "lang": "it",
+     "published": "2026-12-16T00:49:00Z"
+    },
+    {
+     "title": "Trieste, incidente mortale nella galleria di via Carnaro: muore a 27 anni",
+     "title_en": null,
+     "url": "https://www.triestecafe.it/cronaca/trieste-incidente-mortale-nella-galleria-di-via-carnaro-muore-a-27-anni-2026-12-16",
+     "outlet": "Trieste Cafe",
+     "lang": "it",
+     "published": "2026-12-16T01:46:00Z"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "date": "2026-12-15T22:31:00Z",
+   "last_update": "2026-12-15T22:31:00Z",
+   "country": "Netherlands",
+   "tunnel": "Heinenoordtunnel",
+   "types": [
+    "crash",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "File op A29 loopt op tot 90 minuten na ongeval vlak voor Heinenoordtunnel",
+   "headline_original": "File op A29 loopt op tot 90 minuten na ongeval vlak voor Heinenoordtunnel",
+   "translated": false,
    "source_count": 1,
    "languages": [
     "nl"
    ],
    "sources": [
     {
-     "title": "Auto en vrachtwagen botsen in tunnel",
-     "title_en": "Car and truck collide in tunnel",
-     "url": "https://www.rijnmond.nl/nieuws/2300620/auto-en-vrachtwagen-botsen-in-tunnel",
-     "outlet": "Rijnmond",
+     "title": "File op A29 loopt op tot 90 minuten na ongeval vlak voor Heinenoordtunnel",
+     "title_en": null,
+     "url": "https://www.ad.nl/hoeksche-waard/file-op-a29-loopt-op-tot-90-minuten-na-ongeval-vlak-voor-heinenoordtunnel~ade6422a/",
+     "outlet": "Algemeen Dagblad",
      "lang": "nl",
-     "published": "2026-12-15T21:06:00Z"
+     "published": "2026-12-15T22:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "date": "2026-12-15T18:45:00Z",
+   "last_update": "2026-12-15T18:45:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "남울주소방서, 터널 화재 대비 현장대응 역량 강화",
+   "headline_original": "남울주소방서, 터널 화재 대비 현장대응 역량 강화",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "남울주소방서, 터널 화재 대비 현장대응 역량 강화",
+     "title_en": null,
+     "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065573096170915",
+     "outlet": "울산종합일보",
+     "lang": "ko",
+     "published": "2026-12-15T18:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "date": "2026-12-15T17:50:00Z",
+   "last_update": "2026-12-15T17:50:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "부산 황령터널 제연설비 부적합 판정에도 개선은 5년 뒤",
+   "headline_original": "부산 황령터널 제연설비 부적합 판정에도 개선은 5년 뒤",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "부산 황령터널 제연설비 부적합 판정에도 개선은 5년 뒤",
+     "title_en": null,
+     "url": "https://www.creditnews.kr/news/articleView.html?idxno=33850",
+     "outlet": "creditnews",
+     "lang": "ko",
+     "published": "2026-12-15T17:50:00Z"
     }
    ]
   },
@@ -156,6 +319,51 @@
    ]
   },
   {
+   "id": 73,
+   "date": "2026-12-15T12:52:00Z",
+   "last_update": "2026-12-16T00:23:00Z",
+   "country": "Netherlands",
+   "tunnel": "Rottemerentunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car and truck collide in tunnel",
+   "headline_original": "Auto en vrachtwagen botsen in tunnel",
+   "translated": true,
+   "source_count": 3,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Automobilist gewond bij botsing met vrachtwagen in Rottemerentunnel op A16",
+     "title_en": null,
+     "url": "https://rtvlansingerland.nl/2026/12/16/automobilist-gewond-bij-botsing-met-vrachtwagen-in-rottemerentunnel-op-a16-s51-44999/",
+     "outlet": "rtvlansingerland.nl",
+     "lang": "nl",
+     "published": "2026-12-15T12:52:00Z"
+    },
+    {
+     "title": "Auto en vrachtwagen botsen in tunnel",
+     "title_en": "Car and truck collide in tunnel",
+     "url": "https://www.rijnmond.nl/nieuws/2300620/auto-en-vrachtwagen-botsen-in-tunnel",
+     "outlet": "Rijnmond",
+     "lang": "nl",
+     "published": "2026-12-15T21:06:00Z"
+    },
+    {
+     "title": "Rottemerentunnel op A16 's nachts afgesloten door botsing tussen auto en vrachtwagen",
+     "title_en": null,
+     "url": "https://www.ad.nl/112-nieuws-lansingerland/rottemerentunnel-op-a16-s-nachts-afgesloten-door-botsing-tussen-auto-en-vrachtwagen~a9be7faa/",
+     "outlet": "Algemeen Dagblad",
+     "lang": "nl",
+     "published": "2026-12-16T00:23:00Z"
+    }
+   ]
+  },
+  {
    "id": 69,
    "date": "2026-12-15T11:22:00Z",
    "last_update": "2026-12-15T11:22:00Z",
@@ -187,7 +395,7 @@
   {
    "id": 71,
    "date": "2026-12-15T10:12:00Z",
-   "last_update": "2026-12-15T15:03:00Z",
+   "last_update": "2026-12-15T19:34:00Z",
    "country": "China",
    "tunnel": "Huangjingkeng Tunnel",
    "types": [
@@ -198,7 +406,7 @@
    "headline": "Two people were killed and six injured in a car accident in the Huangjingkeng Tunnel in Quzhou, Zhejiang. The person in charge of the passenger transport involved said they are cooperating with the investigation.",
    "headline_original": "浙江衢州黄井坑隧道车祸致2死6伤，涉事客运负责人称正配合调查",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "zh"
    ],
@@ -218,6 +426,30 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-15T15:03:00Z"
+    },
+    {
+     "title": "大巴车隧道变道超车致2死6伤，涉事公司多次因交通事故责任纠纷被告",
+     "title_en": null,
+     "url": "https://news.qq.com/rain/a/20261216A0AXRE00",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-15T17:39:00Z"
+    },
+    {
+     "title": "旅游大巴隧道变道超车致2死6伤，涉事企业负责人称正在浙江配合调查",
+     "title_en": null,
+     "url": "https://news.qq.com/rain/a/20261216A0BUI700",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-15T18:39:00Z"
+    },
+    {
+     "title": "载客大巴进隧道逆行超车，2死6伤警方通报，6人还在医院治疗",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1115703052_120098969",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-15T19:34:00Z"
     }
    ]
   },
@@ -585,7 +817,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-15T01:06:00Z",
+   "last_update": "2026-12-15T12:36:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -598,7 +830,7 @@
    "headline": "Live-action tunnel \"fire\" drill strengthens Lianzhou's highway safety defenses",
    "headline_original": "隧道“起火”实战练兵，连州筑牢高速通行安全防线",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "zh"
    ],
@@ -634,6 +866,14 @@
      "outlet": "腾讯网",
      "lang": "zh",
      "published": "2026-12-15T01:06:00Z"
+    },
+    {
+     "title": "同在隧道中，两辆大巴的迥异命运——吉坑隧道火灾事故后客运行业 ...",
+     "title_en": null,
+     "url": "https://feng.ifeng.com/c/8ytkRXimwlJ",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-15T12:36:00Z"
     }
    ]
   },
@@ -1849,7 +2089,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-15T12:39:00Z",
+   "last_update": "2026-12-15T16:00:00Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -2069,6 +2309,14 @@
      "outlet": "FOX5 Vegas",
      "lang": "en",
      "published": "2026-12-15T12:39:00Z"
+    },
+    {
+     "title": "Bodycam video shows aftermath of 15-vehicle crash inside Carlin Tunnel",
+     "title_en": null,
+     "url": "https://www.fox5vegas.com/video/2026/12/16/bodycam-video-shows-aftermath-15-vehicle-crash-inside-carlin-tunnel/",
+     "outlet": "FOX5 Vegas",
+     "lang": "en",
+     "published": "2026-12-15T16:00:00Z"
     }
    ]
   },
