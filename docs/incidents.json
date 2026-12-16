@@ -1,6 +1,94 @@
 {
- "generated": "2026-12-15T22:43:28Z",
+ "generated": "2026-12-16T01:39:58Z",
  "incidents": [
+  {
+   "id": 70,
+   "date": "2026-12-15T16:00:00Z",
+   "last_update": "2026-12-15T16:00:00Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Nevada first responders execute daring rescue minutes before fire erupts out of tunnel",
+   "headline_original": "Nevada first responders execute daring rescue minutes before fire erupts out of tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Nevada first responders execute daring rescue minutes before fire erupts out of tunnel",
+     "title_en": null,
+     "url": "https://www.yahoo.com/news/videos/nevada-first-responders-execute-daring-004017385.html",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-15T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "date": "2026-12-15T15:25:00Z",
+   "last_update": "2026-12-15T15:25:00Z",
+   "country": "South Korea",
+   "tunnel": "Sancheong Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Freight truck collision near Sancheong Tunnel 3… One person transported to the hospital",
+   "headline_original": "산청3터널 인근서 화물차 추돌 사고…1명 병원 이송",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "산청3터널 인근서 화물차 추돌 사고…1명 병원 이송",
+     "title_en": "Freight truck collision near Sancheong Tunnel 3… One person transported to the hospital",
+     "url": "https://news.jkn.co.kr/post/1169103",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-15T15:25:00Z"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "date": "2026-12-15T11:22:00Z",
+   "last_update": "2026-12-15T11:22:00Z",
+   "country": "Norway",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Two cars collide head-on in tunnel",
+   "headline_original": "To biler frontkolliderte i tunnel",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "no"
+   ],
+   "sources": [
+    {
+     "title": "To biler frontkolliderte i tunnel",
+     "title_en": "Two cars collide head-on in tunnel",
+     "url": "https://www.fvn.no/nyheter/nyhetsdognet/s/6Pk9y0/trafikkulykke-vei-stengt",
+     "outlet": "Fædrelandsvennen",
+     "lang": "no",
+     "published": "2026-12-15T11:22:00Z"
+    }
+   ]
+  },
   {
    "id": 62,
    "date": "2026-12-15T08:10:00Z",
@@ -88,6 +176,35 @@
      "outlet": "KWWL News 7",
      "lang": "en",
      "published": "2026-12-15T07:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "date": "2026-12-15T06:56:00Z",
+   "last_update": "2026-12-15T06:56:00Z",
+   "country": "Norway",
+   "tunnel": "Kolltveit Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Kolltveit Tunnel was closed after an accident",
+   "headline_original": "Kolltveittunnelen ble stengt etter ulykke",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "no"
+   ],
+   "sources": [
+    {
+     "title": "Kolltveittunnelen ble stengt etter ulykke",
+     "title_en": "The Kolltveit Tunnel was closed after an accident",
+     "url": "https://www.ba.no/politiet-bil-kjort-i-tunnelvegg/s/80-8-155839",
+     "outlet": "Bergensavisen",
+     "lang": "no",
+     "published": "2026-12-15T06:56:00Z"
     }
    ]
   },
@@ -559,6 +676,35 @@
      "outlet": "DIE RHEINPFALZ",
      "lang": "de",
      "published": "2026-12-14T06:29:00Z"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "date": "2026-12-14T06:12:00Z",
+   "last_update": "2026-12-14T06:12:00Z",
+   "country": "Norway",
+   "tunnel": "Jernfjell Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Head-on collision: Serious accident in the Jernfjell Tunnel",
+   "headline_original": "Frontkollisjon: Alvorlig ulykke i Jernfjelltunnelen",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "no"
+   ],
+   "sources": [
+    {
+     "title": "Frontkollisjon: Alvorlig ulykke i Jernfjelltunnelen",
+     "title_en": "Head-on collision: Serious accident in the Jernfjell Tunnel",
+     "url": "https://www.bt.no/trafikk/i/xJ4R9B/trafikkulykke-jernfjelltunnelen-stengt-i-gulen",
+     "outlet": "Bergens Tidende",
+     "lang": "no",
+     "published": "2026-12-14T06:12:00Z"
     }
    ]
   },
