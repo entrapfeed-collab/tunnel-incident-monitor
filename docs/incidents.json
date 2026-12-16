@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:13:32Z",
+ "generated": "2026-12-16T13:23:14Z",
  "incidents": [
   {
    "id": 75,
@@ -27,6 +27,65 @@
      "outlet": "mexicostar.com",
      "lang": "en",
      "published": "2026-12-16T05:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "date": "2026-12-16T04:31:00Z",
+   "last_update": "2026-12-16T04:31:00Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Bodycam footage shows rescue of truck driver in U.S. tunnel moments before fire spread",
+   "headline_original": "Imagens de 'bodycam' mostram resgate de camionista em túnel nos EUA momentos antes de fogo alastrar-se",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "pt"
+   ],
+   "sources": [
+    {
+     "title": "Imagens de 'bodycam' mostram resgate de camionista em túnel nos EUA momentos antes de fogo alastrar-se",
+     "title_en": "Bodycam footage shows rescue of truck driver in U.S. tunnel moments before fire spread",
+     "url": "https://www.cmjornal.pt/cmtv/videos/detalhe/imagens-de-bodycam-mostram-resgate-de-camionista-em-tunel-nos-eua-momentos-antes-de-fogo-alastrar-se",
+     "outlet": "Correio da Manhã",
+     "lang": "pt",
+     "published": "2026-12-16T04:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "date": "2026-12-16T02:08:00Z",
+   "last_update": "2026-12-16T02:08:00Z",
+   "country": "United States",
+   "tunnel": "Gibraltar Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A40 southbound vehicle fire in Gibraltar Tunnel - live",
+   "headline_original": "A40 southbound vehicle fire in Gibraltar Tunnel - live",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "A40 southbound vehicle fire in Gibraltar Tunnel - live",
+     "title_en": null,
+     "url": "https://www.southwalesargus.co.uk/news/26822449.a40-southbound-vehicle-fire-gibraltar-tunnel---live/",
+     "outlet": "South Wales Argus",
+     "lang": "en",
+     "published": "2026-12-16T02:08:00Z"
     }
    ]
   },
@@ -91,7 +150,7 @@
   {
    "id": 79,
    "date": "2026-12-15T22:59:00Z",
-   "last_update": "2026-12-16T01:46:00Z",
+   "last_update": "2026-12-16T05:00:00Z",
    "country": "Italy",
    "tunnel": null,
    "types": [
@@ -99,10 +158,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Tragico incidente a Trieste: motociclista di 27 anni muore in galleria",
-   "headline_original": "Tragico incidente a Trieste: motociclista di 27 anni muore in galleria",
-   "translated": false,
-   "source_count": 3,
+   "headline": "A 27-year-old man dies after losing control of his motorcycle at the exit of a tunnel",
+   "headline_original": "Perde il controllo della moto all’uscita di una galleria, muore un giovane di 27 anni",
+   "translated": true,
+   "source_count": 5,
    "languages": [
     "it"
    ],
@@ -124,12 +183,28 @@
      "published": "2026-12-16T00:49:00Z"
     },
     {
+     "title": "Perde il controllo della moto all’uscita di una galleria, muore un giovane di 27 anni",
+     "title_en": "A 27-year-old man dies after losing control of his motorcycle at the exit of a tunnel",
+     "url": "https://www.ilfriuliveneziagiulia.it/perde-il-controllo-della-moto-alluscita-di-una-galleria-muore-un-giovane-di-27-anni/",
+     "outlet": "ilfriuliveneziagiulia",
+     "lang": "it",
+     "published": "2026-12-16T01:45:00Z"
+    },
+    {
      "title": "Trieste, incidente mortale nella galleria di via Carnaro: muore a 27 anni",
      "title_en": null,
      "url": "https://www.triestecafe.it/cronaca/trieste-incidente-mortale-nella-galleria-di-via-carnaro-muore-a-27-anni-2026-12-16",
      "outlet": "Trieste Cafe",
      "lang": "it",
      "published": "2026-12-16T01:46:00Z"
+    },
+    {
+     "title": "Schianto in moto all’uscita della galleria: muore a 27 anni l’infermiere Riccardo Fabricci",
+     "title_en": "Motorcycle crash at the tunnel exit: 27-year-old nurse Riccardo Fabricci dies",
+     "url": "https://www.ilgazzettino.it/nordest/trieste/morto_riccardo_fabbricci_infermiere_chi_e_incidente_moto-9955023.html",
+     "outlet": "Il Gazzettino",
+     "lang": "it",
+     "published": "2026-12-16T05:00:00Z"
     }
    ]
   },
@@ -159,6 +234,36 @@
      "url": "https://www.ad.nl/hoeksche-waard/file-op-a29-loopt-op-tot-90-minuten-na-ongeval-vlak-voor-heinenoordtunnel~ade6422a/",
      "outlet": "Algemeen Dagblad",
      "lang": "nl",
+     "published": "2026-12-15T22:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "date": "2026-12-15T22:31:00Z",
+   "last_update": "2026-12-15T22:31:00Z",
+   "country": "South Korea",
+   "tunnel": "Ulju Fire Station Conducts Tunnel",
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "South Ulju Fire Station Conducts Tunnel Fire Response Drill at Yulri Tunnel",
+   "headline_original": "남울주소방서, 율리터널서 터널 화재 대응 훈련 실시",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "남울주소방서, 율리터널서 터널 화재 대응 훈련 실시",
+     "title_en": "South Ulju Fire Station Conducts Tunnel Fire Response Drill at Yulri Tunnel",
+     "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2419033",
+     "outlet": "webeconomy",
+     "lang": "ko",
      "published": "2026-12-15T22:31:00Z"
     }
    ]
@@ -450,6 +555,35 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-15T19:34:00Z"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "date": "2026-12-15T08:55:00Z",
+   "last_update": "2026-12-15T08:55:00Z",
+   "country": "Denmark",
+   "tunnel": "Fehmarn Belt Tunnel",
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Ostholstein District: Denmark allowed to finance Fehmarn Belt Tunnel",
+   "headline_original": "Kreis Ostholstein: Dänemark darf Fehmarnbelt-Tunnel finanzieren",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Kreis Ostholstein: Dänemark darf Fehmarnbelt-Tunnel finanzieren",
+     "title_en": "Ostholstein District: Denmark allowed to finance Fehmarn Belt Tunnel",
+     "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/kreis-ostholstein-daenemark-darf-fehmarnbelt-tunnel-finanzieren,regionluebecknews-3552.html",
+     "outlet": "NDR",
+     "lang": "de",
+     "published": "2026-12-15T08:55:00Z"
     }
    ]
   },
@@ -2502,7 +2636,7 @@
   {
    "id": 19,
    "date": "2026-12-11T21:10:24Z",
-   "last_update": "2026-12-15T10:41:00Z",
+   "last_update": "2026-12-15T21:10:00Z",
    "country": "China",
    "tunnel": "Balijia Tunnel",
    "types": [
@@ -2594,6 +2728,14 @@
      "outlet": "feng.ifeng.com",
      "lang": "zh",
      "published": "2026-12-15T10:41:00Z"
+    },
+    {
+     "title": "隧道逃生！应急避险！这些“救命”常识请查收！",
+     "title_en": "Tunnel escape! Emergency evacuation! Please take note of this \"life-saving\" common knowledge!",
+     "url": "https://news.qq.com/rain/a/20261216A0E4U600",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-15T21:10:00Z"
     }
    ]
   },
