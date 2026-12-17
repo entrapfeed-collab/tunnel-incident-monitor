@@ -1,6 +1,65 @@
 {
- "generated": "2026-12-17T10:04:38Z",
+ "generated": "2026-12-17T13:26:36Z",
  "incidents": [
+  {
+   "id": 114,
+   "date": "2026-12-17T02:41:00Z",
+   "last_update": "2026-12-17T02:41:00Z",
+   "country": "Australia",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "'Didn’t know what I would find': Australian tunnel expert recounts first night at Bengal coal mine rescue site",
+   "headline_original": "'Didn’t know what I would find': Australian tunnel expert recounts first night at Bengal coal mine rescue site",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "'Didn’t know what I would find': Australian tunnel expert recounts first night at Bengal coal mine rescue site",
+     "title_en": null,
+     "url": "https://timesofindia.indiatimes.com/india/didnt-know-what-i-would-find-australian-tunnel-expert-recounts-first-night-at-bengal-coal-mine-rescue-site/articleshow/136816412.cms",
+     "outlet": "The Times of India",
+     "lang": "en",
+     "published": "2026-12-17T02:41:00Z"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "date": "2026-12-16T23:06:00Z",
+   "last_update": "2026-12-16T23:06:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Nam-ulju Fire Station Conducts Training to Strengthen On-Site Response Capabilities for Tunnel Fires",
+   "headline_original": "남울주소방서, 터널 화재 대비 현장대응 역량 강화훈련 실시",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "남울주소방서, 터널 화재 대비 현장대응 역량 강화훈련 실시",
+     "title_en": "Nam-ulju Fire Station Conducts Training to Strengthen On-Site Response Capabilities for Tunnel Fires",
+     "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511795",
+     "outlet": "글로벌뉴스통신GNA",
+     "lang": "ko",
+     "published": "2026-12-16T23:06:00Z"
+    }
+   ]
+  },
   {
    "id": 110,
    "date": "2026-12-16T23:04:00Z",
@@ -151,7 +210,7 @@
   {
    "id": 108,
    "date": "2026-12-16T18:59:00Z",
-   "last_update": "2026-12-16T18:59:00Z",
+   "last_update": "2026-12-16T21:40:00Z",
    "country": "South Korea",
    "tunnel": "Samseongsan Tunnel",
    "types": [
@@ -160,10 +219,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Anyang Fire Department Conducts Local Adaptation and Joint Public-Private Training in Preparation for a Fire in the Samseongsan Tunnel",
-   "headline_original": "안양소방서, 삼성산터널 화재 대비 현지적응 및 민·관 합동훈련 실시",
+   "headline": "In preparation for fires in long, dark tunnels… Anyang Fire Department conducts on-site training at Samseongsan Tunnel",
+   "headline_original": "어둡고 긴 터널 화재 대비… 안양소방서 삼성산터널 현장훈련 실시",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -175,6 +234,44 @@
      "outlet": "경기일보",
      "lang": "ko",
      "published": "2026-12-16T18:59:00Z"
+    },
+    {
+     "title": "어둡고 긴 터널 화재 대비… 안양소방서 삼성산터널 현장훈련 실시",
+     "title_en": "In preparation for fires in long, dark tunnels… Anyang Fire Department conducts on-site training at Samseongsan Tunnel",
+     "url": "https://www.sobangnews.kr/news/articleView.html?idxno=46232",
+     "outlet": "sobangnews",
+     "lang": "ko",
+     "published": "2026-12-16T21:40:00Z"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "date": "2026-12-16T18:35:00Z",
+   "last_update": "2026-12-16T18:35:00Z",
+   "country": "Taiwan",
+   "tunnel": "Rescue Bureau Conducts Tunnel",
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Fuxin City Fire and Rescue Bureau Conducts Tunnel Fire Drill",
+   "headline_original": "阜新市消防救援局开展隧道火灾实战演练",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "阜新市消防救援局开展隧道火灾实战演练",
+     "title_en": "Fuxin City Fire and Rescue Bureau Conducts Tunnel Fire Drill",
+     "url": "https://www.sohu.com/a/1116248547_121106822",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-16T18:35:00Z"
     }
    ]
   },
@@ -996,7 +1093,7 @@
   {
    "id": 87,
    "date": "2026-12-15T19:15:00Z",
-   "last_update": "2026-12-15T19:15:00Z",
+   "last_update": "2026-12-16T09:15:00Z",
    "country": "France",
    "tunnel": "Tunnel Gyori",
    "types": [
@@ -1004,11 +1101,12 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Three vehicles collide in a tunnel in Hwasun: three people hospitalized",
-   "headline_original": "Trois véhicules entrent en collision dans un tunnel à Hwasun : trois personnes hospitalisées",
-   "translated": true,
+   "headline": "Three injured, hospitalized after three-vehicle collision in Hwasun tunnel",
+   "headline_original": "Three injured, hospitalized after three-vehicle collision in Hwasun tunnel",
+   "translated": false,
    "source_count": 1,
    "languages": [
+    "en",
     "fr"
    ],
    "sources": [
@@ -1019,6 +1117,14 @@
      "outlet": "JKN News",
      "lang": "fr",
      "published": "2026-12-15T19:15:00Z"
+    },
+    {
+     "title": "Three injured, hospitalized after three-vehicle collision in Hwasun tunnel",
+     "title_en": null,
+     "url": "https://news.jkn.co.kr/editions/english/post/1170755",
+     "outlet": "JKN News",
+     "lang": "en",
+     "published": "2026-12-16T09:15:00Z"
     }
    ]
   },
@@ -1752,7 +1858,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-16T16:32:00Z",
+   "last_update": "2026-12-17T01:50:35Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -1765,7 +1871,7 @@
    "headline": "Live-action tunnel \"fire\" drill strengthens Lianzhou's highway safety defenses",
    "headline_original": "隧道“起火”实战练兵，连州筑牢高速通行安全防线",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "zh"
    ],
@@ -1817,6 +1923,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-16T16:32:00Z"
+    },
+    {
+     "title": "太原公交下元停保场开展隧道逃生自救专项实战演练",
+     "title_en": "Taiyuan Public Transport Xiayuan Depot Conducts Special Live-Action Drill for Tunnel Escape and Self-Rescue",
+     "url": "https://www.msn.cn/zh-cn/news/other/%E5%A4%AA%E5%8E%9F%E5%85%AC%E4%BA%A4%E4%B8%8B%E5%85%83%E5%81%9C%E4%BF%9D%E5%9C%BA%E5%BC%80%E5%B1%95%E9%9A%A7%E9%81%93%E9%80%83%E7%94%9F%E8%87%AA%E6%95%91%E4%B8%93%E9%A1%B9%E5%AE%9E%E6%88%98%E6%BC%94%E7%BB%83/ar-AA2jLROX",
+     "outlet": "潇湘晨报 on MSN",
+     "lang": "zh",
+     "published": "2026-12-17T01:50:35Z"
     }
    ]
   },
