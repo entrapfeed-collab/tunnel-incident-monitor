@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-16T22:01:57Z",
+ "generated": "2026-12-17T01:29:29Z",
  "incidents": [
+  {
+   "id": 99,
+   "date": "2026-12-16T16:00:00Z",
+   "last_update": "2026-12-16T16:00:00Z",
+   "country": "Spain",
+   "tunnel": "Túnel La Laja",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Long queues in the early hours on the GC-1 due to an accident in the La Laja tunnel",
+   "headline_original": "Largas colas de madrugada en la GC-1 por un accidente en el túnel de La Laja",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Largas colas de madrugada en la GC-1 por un accidente en el túnel de La Laja",
+     "title_en": "Long queues in the early hours on the GC-1 due to an accident in the La Laja tunnel",
+     "url": "https://www.laprovincia.es/sucesos/sucesos-en-canarias/2026/12/17/largas-colas-madrugada-gc-1-137577358.html",
+     "outlet": "La Provincia - Diario de Las Palmas",
+     "lang": "es",
+     "published": "2026-12-16T16:00:00Z"
+    }
+   ]
+  },
   {
    "id": 96,
    "date": "2026-12-16T13:36:00Z",
@@ -27,6 +56,64 @@
      "outlet": "Cinco Radio",
      "lang": "es",
      "published": "2026-12-16T13:36:00Z"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "date": "2026-12-16T13:28:00Z",
+   "last_update": "2026-12-16T13:28:00Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Watch: Police escort commuters out of tunnel before fire engulfs vehicles",
+   "headline_original": "Watch: Police escort commuters out of tunnel before fire engulfs vehicles",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Watch: Police escort commuters out of tunnel before fire engulfs vehicles",
+     "title_en": null,
+     "url": "https://www.fox35orlando.com/news/video-police-escort-commuters-out-of-carlin-tunnel-nevada-before-fire-engulfs-vehicles",
+     "outlet": "FOX 35 Orlando",
+     "lang": "en",
+     "published": "2026-12-16T13:28:00Z"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "date": "2026-12-16T10:12:00Z",
+   "last_update": "2026-12-16T10:12:00Z",
+   "country": "China",
+   "tunnel": "Jikeng Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": 26,
+   "injured": null,
+   "headline": "Tunnel fire leaves 26 dead; bus passengers were trapped",
+   "headline_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
+     "title_en": "Tunnel fire leaves 26 dead; bus passengers were trapped",
+     "url": "https://www.aztecamichoacan.com/tendencia-y-viral/incendio-en-tunel-deja-26-muertos-pasajeros-de-autobus-quedaron-atrapados/",
+     "outlet": "aztecamichoacan",
+     "lang": "es",
+     "published": "2026-12-16T10:12:00Z"
     }
    ]
   },
@@ -173,6 +260,36 @@
      "outlet": "John Casterline on MSN",
      "lang": "en",
      "published": "2026-12-16T06:46:22Z"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "date": "2026-12-16T06:23:00Z",
+   "last_update": "2026-12-16T06:23:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Police officers rushed into the tunnel just before the flames flared up… Everyone survived the 15-car pileup.",
+   "headline_original": "불길 치솟기 직전 터널로 뛰어든 경찰…15중 추돌서 전원 살아나왔다",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "불길 치솟기 직전 터널로 뛰어든 경찰…15중 추돌서 전원 살아나왔다",
+     "title_en": "Police officers rushed into the tunnel just before the flames flared up… Everyone survived the 15-car pileup.",
+     "url": "https://www.radiokorea.com/news/article.php?uid=512782",
+     "outlet": "라디오코리아",
+     "lang": "ko",
+     "published": "2026-12-16T06:23:00Z"
     }
    ]
   },
@@ -326,7 +443,7 @@
   {
    "id": 77,
    "date": "2026-12-16T01:13:00Z",
-   "last_update": "2026-12-16T01:13:00Z",
+   "last_update": "2026-12-16T16:00:00Z",
    "country": "France",
    "tunnel": "Tunnel Vieux-Port",
    "types": [
@@ -334,10 +451,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Marseille : un accident dans le tunnel du Vieux-Port provoque un important bouchon sur l'A55",
-   "headline_original": "Marseille : un accident dans le tunnel du Vieux-Port provoque un important bouchon sur l'A55",
-   "translated": false,
-   "source_count": 1,
+   "headline": "An accident in the Vieux-Port tunnel causes a traffic jam in Marseille",
+   "headline_original": "Un accident dans le tunnel du Vieux-Port provoque un bouchon à Marseille",
+   "translated": true,
+   "source_count": 2,
    "languages": [
     "fr"
    ],
@@ -349,6 +466,14 @@
      "outlet": "La Provence",
      "lang": "fr",
      "published": "2026-12-16T01:13:00Z"
+    },
+    {
+     "title": "Un accident dans le tunnel du Vieux-Port provoque un bouchon à Marseille",
+     "title_en": "An accident in the Vieux-Port tunnel causes a traffic jam in Marseille",
+     "url": "https://www.mediaterranee.com/1742026-un-accident-dans-le-tunnel-du-vieux-port-provoque-un-bouchon-marseille.html",
+     "outlet": "Mediaterranée",
+     "lang": "fr",
+     "published": "2026-12-16T16:00:00Z"
     }
    ]
   },
@@ -923,6 +1048,36 @@
      "outlet": "NDR",
      "lang": "de",
      "published": "2026-12-15T08:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "date": "2026-12-15T08:45:00Z",
+   "last_update": "2026-12-15T08:45:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Collision between cars in the San'in Expressway tunnel in Takicho, Izumo City. A male high school student from Hamada...",
+   "headline_original": "出雲市多伎町の山陰道トンネルで車同士の衝突事故 浜田の男性高校 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "出雲市多伎町の山陰道トンネルで車同士の衝突事故 浜田の男性高校 ...",
+     "title_en": "Collision between cars in the San'in Expressway tunnel in Takicho, Izumo City. A male high school student from Hamada...",
+     "url": "https://www.sanin-chuo.co.jp/articles/-/1134894",
+     "outlet": "山陰中央新報デジタル",
+     "lang": "ja",
+     "published": "2026-12-15T08:45:00Z"
     }
    ]
   },
