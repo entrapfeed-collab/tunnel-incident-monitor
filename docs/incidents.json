@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-17T04:04:32Z",
+ "generated": "2026-12-17T07:25:28Z",
  "incidents": [
+  {
+   "id": 105,
+   "date": "2026-12-16T20:30:00Z",
+   "last_update": "2026-12-16T20:30:00Z",
+   "country": "Switzerland",
+   "tunnel": "Galleria Picca",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Gianluca Panareo exhibits at the Picca Gallery. With \"Nerofumo,\" he symbolically burns 2026",
+   "headline_original": "Gianluca Panareo in mostra alla galleria Picca. Con \"Nerofumo\" brucia simbolicamente il 2026",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Gianluca Panareo in mostra alla galleria Picca. Con \"Nerofumo\" brucia simbolicamente il 2026",
+     "title_en": "Gianluca Panareo exhibits at the Picca Gallery. With \"Nerofumo,\" he symbolically burns 2026",
+     "url": "https://www.ilrestodelcarlino.it/pesaro/cronaca/gianluca-panareo-in-mostra-alla-cc5176d9",
+     "outlet": "Il Resto del Carlino",
+     "lang": "it",
+     "published": "2026-12-16T20:30:00Z"
+    }
+   ]
+  },
   {
    "id": 103,
    "date": "2026-12-16T19:58:00Z",
@@ -55,6 +84,36 @@
      "url": "https://www.laprovincia.es/sucesos/sucesos-en-canarias/2026/12/17/largas-colas-madrugada-gc-1-137577358.html",
      "outlet": "La Provincia - Diario de Las Palmas",
      "lang": "es",
+     "published": "2026-12-16T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "date": "2026-12-16T16:00:00Z",
+   "last_update": "2026-12-16T16:00:00Z",
+   "country": "France / Italy",
+   "tunnel": "Mont Blanc Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Reenactment of the Mont Blanc Tunnel fire inferno",
+   "headline_original": "Montblanc-Tunnel Brand-Inferno nachgestellt",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Montblanc-Tunnel Brand-Inferno nachgestellt",
+     "title_en": "Reenactment of the Mont Blanc Tunnel fire inferno",
+     "url": "https://www.spiegel.de/panorama/montblanc-tunnel-brand-inferno-nachgestellt-a-71063.html",
+     "outlet": "DER SPIEGEL",
+     "lang": "de",
      "published": "2026-12-16T16:00:00Z"
     }
    ]
@@ -548,9 +607,9 @@
   {
    "id": 88,
    "date": "2026-12-15T23:15:00Z",
-   "last_update": "2026-12-15T23:15:00Z",
+   "last_update": "2026-12-16T14:36:00Z",
    "country": "Australia",
-   "tunnel": null,
+   "tunnel": "Australian Tunnel",
    "types": [
     "explosion",
     "crash"
@@ -560,7 +619,7 @@
    "headline": "Australian tunnel rescue expert Arnold Dix to join operations at blast-hit Chinakuri mine in Bengal",
    "headline_original": "Australian tunnel rescue expert Arnold Dix to join operations at blast-hit Chinakuri mine in Bengal",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "en"
    ],
@@ -572,6 +631,14 @@
      "outlet": "The Print",
      "lang": "en",
      "published": "2026-12-15T23:15:00Z"
+    },
+    {
+     "title": "Who Is Arnold Dix? Australian Tunnel Expert Roped In For Asansol Mine Rescue In West Bengal",
+     "title_en": null,
+     "url": "https://www.news18.com/india/who-is-tunnel-expert-arnold-dix-assisting-west-bengal-mine-rescue-ws-l-10471169.html",
+     "outlet": "CNN-News18",
+     "lang": "en",
+     "published": "2026-12-16T14:36:00Z"
     }
    ]
   },
@@ -669,7 +736,7 @@
   {
    "id": 84,
    "date": "2026-12-15T22:31:00Z",
-   "last_update": "2026-12-15T22:31:00Z",
+   "last_update": "2026-12-16T16:00:00Z",
    "country": "South Korea",
    "tunnel": "Ulju Fire Station Conducts Tunnel",
    "types": [
@@ -678,10 +745,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "South Ulju Fire Station Conducts Tunnel Fire Response Drill at Yulri Tunnel",
-   "headline_original": "남울주소방서, 율리터널서 터널 화재 대응 훈련 실시",
+   "headline": "Geoje Fire Station Conducts Joint Fire Drill for Tunnel Fire Response",
+   "headline_original": "거제소방서, 터널 화재 대응 합동소방훈련",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -693,6 +760,14 @@
      "outlet": "webeconomy",
      "lang": "ko",
      "published": "2026-12-15T22:31:00Z"
+    },
+    {
+     "title": "거제소방서, 터널 화재 대응 합동소방훈련",
+     "title_en": "Geoje Fire Station Conducts Joint Fire Drill for Tunnel Fire Response",
+     "url": "https://www.fpn119.co.kr/261053",
+     "outlet": "소방방재신문",
+     "lang": "ko",
+     "published": "2026-12-16T16:00:00Z"
     }
    ]
   },
