@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:12:01Z",
+ "generated": "2026-12-17T22:03:49Z",
  "incidents": [
   {
    "id": 129,
@@ -85,6 +85,35 @@
      "outlet": "Son Dakika",
      "lang": "tr",
      "published": "2026-12-17T08:36:00Z"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "date": "2026-12-17T08:25:00Z",
+   "last_update": "2026-12-17T08:25:00Z",
+   "country": "Colombia",
+   "tunnel": "Túnel de Oriente",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Watch out if you're coming from the east! The Túnel de Oriente is closed in the direction of Medellín due to an accident",
+   "headline_original": "¡Pilas si viene del Oriente! El Túnel de Oriente está cerrado hacia Medellín por un accidente",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "¡Pilas si viene del Oriente! El Túnel de Oriente está cerrado hacia Medellín por un accidente",
+     "title_en": "Watch out if you're coming from the east! The Túnel de Oriente is closed in the direction of Medellín due to an accident",
+     "url": "https://www.minuto30.com/tunel-de-oriente-cerrado-accidente-rionegro-medellin/2464917/",
+     "outlet": "Minuto30",
+     "lang": "es",
+     "published": "2026-12-17T08:25:00Z"
     }
    ]
   },
