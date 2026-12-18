@@ -1,6 +1,243 @@
 {
- "generated": "2026-12-18T10:07:21Z",
+ "generated": "2026-12-18T13:16:31Z",
  "incidents": [
+  {
+   "id": 144,
+   "date": "2026-12-18T05:11:00Z",
+   "last_update": "2026-12-18T05:11:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "FEDERATION OF VOLUNTEER FIREFIGHTERS – TRENTINO: \"HEAVY VEHICLE COLLIDES WITH THE WALL OF THE TUNNEL ON THE SS 47 OF VALSUGANA\"",
+   "headline_original": "FEDERAZIONE VVF VOLONTARI – TRENTINO: «MEZZO PESANTE IMPATTA CONTRO LA PARETE DELLA GALLERIA SULLA SS 47 DELLA VALSUGANA»",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "FEDERAZIONE VVF VOLONTARI – TRENTINO: «MEZZO PESANTE IMPATTA CONTRO LA PARETE DELLA GALLERIA SULLA SS 47 DELLA VALSUGANA»",
+     "title_en": "FEDERATION OF VOLUNTEER FIREFIGHTERS – TRENTINO: \"HEAVY VEHICLE COLLIDES WITH THE WALL OF THE TUNNEL ON THE SS 47 OF VALSUGANA\"",
+     "url": "https://www.agenziagiornalisticaopinione.it/opinionews-tn-aa/federazione-vvf-volontari-trentino-mezzo-pesante-impatta-contro-la-parete-della-galleria-sulla-ss-47-della-valsugana/",
+     "outlet": "Agenzia giornalistica Opinione",
+     "lang": "it",
+     "published": "2026-12-18T05:11:00Z"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "date": "2026-12-18T05:03:00Z",
+   "last_update": "2026-12-18T05:03:00Z",
+   "country": "Poland",
+   "tunnel": null,
+   "types": [
+    "crash",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "PLN 170 million for a tunnel under the railway tracks in Rzeszów! Konrad Fijołek shared some great news",
+   "headline_original": "170 mln zł na tunel pod torami w Rzeszowie! Konrad Fijołek przekazał świetne wiadomości",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "pl"
+   ],
+   "sources": [
+    {
+     "title": "170 mln zł na tunel pod torami w Rzeszowie! Konrad Fijołek przekazał świetne wiadomości",
+     "title_en": "PLN 170 million for a tunnel under the railway tracks in Rzeszów! Konrad Fijołek shared some great news",
+     "url": "https://www.rzeszow-info.pl/artykul/14997,170-mln-zl-na-tunel-pod-torami-w-rzeszowie-konrad-fijolek-przekazal-swietne-wiadomosci",
+     "outlet": "rzeszow-info.pl",
+     "lang": "pl",
+     "published": "2026-12-18T05:03:00Z"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "date": "2026-12-18T04:32:00Z",
+   "last_update": "2026-12-18T04:32:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Da Vinci",
+   "types": [
+    "explosion"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Firecrackers and firecrackers at night, explosions and vandalism in the Da Vinci tunnel",
+   "headline_original": "Botti e petardi di notte, esplosioni e vandalismi nella galleria Da Vinci",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Botti e petardi di notte, esplosioni e vandalismi nella galleria Da Vinci",
+     "title_en": "Firecrackers and firecrackers at night, explosions and vandalism in the Da Vinci tunnel",
+     "url": "https://laprovinciadibiella.it/cronaca/botti-e-petardi-di-notte-esplosioni-e-vandalismi-nella-galleria-da-vinci/",
+     "outlet": "La Provincia di Biella",
+     "lang": "it",
+     "published": "2026-12-18T04:32:00Z"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "date": "2026-12-18T03:37:00Z",
+   "last_update": "2026-12-18T04:49:00Z",
+   "country": "Belgium",
+   "tunnel": "Louise Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Louise Tunnel closed after an accident",
+   "headline_original": "Le tunnel Louise fermé après un accident",
+   "translated": true,
+   "source_count": 4,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Le tunnel Louise fermé après un accident",
+     "title_en": "The Louise Tunnel closed after an accident",
+     "url": "https://www.dhnet.be/regions/bruxelles/bruxelles-mobilite/2026/12/18/le-tunnel-louise-ferme-apres-un-accident-JKU6IY5ALBAZTFLKQG5UZPSX4U/",
+     "outlet": "DH Les Sports+",
+     "lang": "fr",
+     "published": "2026-12-18T03:37:00Z"
+    },
+    {
+     "title": "Bruxelles : le tunnel Louise fermé à la circulation après un accident",
+     "title_en": "Brussels: The Louise Tunnel closed to traffic following an accident",
+     "url": "https://www.lavenir.net/regions/bruxelles/bruxelles/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-apres-un-accident-S2GQH22H4NB4HLB6M7ZYWLLRAM/",
+     "outlet": "L'Avenir",
+     "lang": "fr",
+     "published": "2026-12-18T03:44:00Z"
+    },
+    {
+     "title": "Le tunnel Louise fermé à la circulation en direction de Midi après un accident",
+     "title_en": "The Louise Tunnel closed to traffic in the direction of Midi after an accident",
+     "url": "https://bx1.be/categories/mobilite/le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident/",
+     "outlet": "BX1",
+     "lang": "fr",
+     "published": "2026-12-18T03:52:00Z"
+    },
+    {
+     "title": "Bruxelles : le tunnel Louise fermé à la circulation en direction de Midi après un accident",
+     "title_en": "Brussels: The Louise Tunnel closed to traffic in the direction of Midi following an accident",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/bruxelles-le-tunnel-louise-ferme-a-la-circulation-en-direction-de-midi-apres-un-accident-7S76ZNQZEJFT7J6VZGWYKK5C3Q/",
+     "outlet": "DH Les Sports+",
+     "lang": "fr",
+     "published": "2026-12-18T04:16:00Z"
+    },
+    {
+     "title": "Tunnel Louise fermé à la circulation en direction de Midi suite à un accident",
+     "title_en": "Louise Tunnel closed to traffic in the direction of Midi following an accident",
+     "url": "https://www.sudinfo.be/id1242509/article/2026-12-18/tunnel-louise-ferme-la-circulation-en-direction-de-midi-suite-un-accident",
+     "outlet": "Sudinfo.be",
+     "lang": "fr",
+     "published": "2026-12-18T04:49:00Z"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "date": "2026-12-18T02:58:00Z",
+   "last_update": "2026-12-18T02:58:00Z",
+   "country": "Australia",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Watch Video: ‘Ask Maa Kali, We Need a Miracle’, Australian tunnel expert Arnold Dix on Trapped Workers’ Survival Chances in Asansol Mine; What’s the Status?",
+   "headline_original": "Watch Video: ‘Ask Maa Kali, We Need a Miracle’, Australian tunnel expert Arnold Dix on Trapped Workers’ Survival Chances in Asansol Mine; What’s the Status?",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Watch Video: ‘Ask Maa Kali, We Need a Miracle’, Australian tunnel expert Arnold Dix on Trapped Workers’ Survival Chances in Asansol Mine; What’s the Status?",
+     "title_en": null,
+     "url": "https://www.newsx.com/regionals/watch-video-ask-maa-kali-we-need-a-miracle-australian-tunnel-expert-arnold-dix-on-trapped-workers-survival-chances-in-asansol-mine-whats-the-status-299859/",
+     "outlet": "NewsX",
+     "lang": "en",
+     "published": "2026-12-18T02:58:00Z"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "date": "2026-12-18T02:24:51Z",
+   "last_update": "2026-12-18T02:24:51Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Iglesias, collision in tunnel: traffic chaos on the 130",
+   "headline_original": "Iglesias, scontro in galleria: traffico in tilt sulla 130",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Iglesias, scontro in galleria: traffico in tilt sulla 130",
+     "title_en": "Iglesias, collision in tunnel: traffic chaos on the 130",
+     "url": "https://www.msn.com/it-it/notizie/other/iglesias-scontro-in-galleria-traffico-in-tilt-sulla-130/ar-AA2jRlIy",
+     "outlet": "L'Unione Sarda on MSN",
+     "lang": "it",
+     "published": "2026-12-18T02:24:51Z"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "date": "2026-12-18T02:16:00Z",
+   "last_update": "2026-12-18T02:16:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Statale",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Iglesias, accident in the tunnel on State Highway 130: road closed and traffic diverted",
+   "headline_original": "Iglesias, incidente nella galleria sulla Statale 130: strada chiusa e traffico deviato",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Iglesias, incidente nella galleria sulla Statale 130: strada chiusa e traffico deviato",
+     "title_en": "Iglesias, accident in the tunnel on State Highway 130: road closed and traffic diverted",
+     "url": "https://www.cagliaripad.it/682748/iglesias-incidente-nella-galleria-sulla-statale-130-strada-chiusa-e-traffico-deviato/",
+     "outlet": "Cagliaripad",
+     "lang": "it",
+     "published": "2026-12-18T02:16:00Z"
+    }
+   ]
+  },
   {
    "id": 139,
    "date": "2026-12-17T21:00:00Z",
@@ -27,6 +264,64 @@
      "outlet": "Algemeen Dagblad",
      "lang": "nl",
      "published": "2026-12-17T21:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "date": "2026-12-17T16:06:00Z",
+   "last_update": "2026-12-17T16:06:00Z",
+   "country": "Monaco",
+   "tunnel": "Tunnel Grand Prix",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 4,
+   "headline": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
+   "headline_original": "Après un nouvel accident dans le tunnel du Grand Prix à Monaco, le gouvernement étudie plusieurs options pour sécuriser le lieu",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Après un nouvel accident dans le tunnel du Grand Prix à Monaco, le gouvernement étudie plusieurs options pour sécuriser le lieu",
+     "title_en": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
+     "url": "https://www.nicematin.com/societe/securite/apres-un-nouvel-accident-dans-le-tunnel-du-grand-prix-a-monaco-le-gouvernement-etudie-diverses-options-pour-securiser-le-lieu-10777799",
+     "outlet": "Nice-Matin",
+     "lang": "fr",
+     "published": "2026-12-17T16:06:00Z"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "date": "2026-12-17T15:25:00Z",
+   "last_update": "2026-12-17T15:25:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Semi-trailer skids in tunnel and crashes into tunnel wall: Valsugana blocked and traffic in chaos",
+   "headline_original": "Autoarticolato sbanda in galleria e finisce contro la parete del tunnel: Valsugana bloccata e traffico in tilt",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Autoarticolato sbanda in galleria e finisce contro la parete del tunnel: Valsugana bloccata e traffico in tilt",
+     "title_en": "Semi-trailer skids in tunnel and crashes into tunnel wall: Valsugana blocked and traffic in chaos",
+     "url": "https://www.ildolomiti.it/cronaca/2026/incidente-autoarticolato-valsugana-tenna-traffico",
+     "outlet": "il Dolomiti",
+     "lang": "it",
+     "published": "2026-12-17T15:25:00Z"
     }
    ]
   },
@@ -336,19 +631,20 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-17T07:05:25Z",
+   "last_update": "2026-12-18T02:26:00Z",
    "country": "United States",
    "tunnel": null,
    "types": [
     "fire",
-    "explosion"
+    "explosion",
+    "crash"
    ],
-   "dead": 33,
+   "dead": 36,
    "injured": null,
-   "headline": "Tunnel experts warn of 2nd blast at Asansol mine. Cite damaged ventilation system, fire hazard",
-   "headline_original": "Tunnel experts warn of 2nd blast at Asansol mine. Cite damaged ventilation system, fire hazard",
+   "headline": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
+   "headline_original": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "en"
    ],
@@ -360,6 +656,22 @@
      "outlet": "The Print on MSN",
      "lang": "en",
      "published": "2026-12-17T07:05:25Z"
+    },
+    {
+     "title": "Tunnel man joins Chinakuri rescue operation: Who is Arnold Dix?",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/news/other/tunnel-man-joins-chinakuri-rescue-operation-who-is-arnold-dix/ar-AA2jPAZT",
+     "outlet": "The Times of India on MSN",
+     "lang": "en",
+     "published": "2026-12-17T19:41:00Z"
+    },
+    {
+     "title": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
+     "title_en": null,
+     "url": "https://www.unionesarda.it/en/sardinia/iglesias-a-collision-in-the-tunnel-causes-traffic-to-stall-on-the-130-sywazghm",
+     "outlet": "L'Unione Sarda",
+     "lang": "en",
+     "published": "2026-12-18T02:26:00Z"
     }
    ]
   },
