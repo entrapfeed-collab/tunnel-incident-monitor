@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T15:59:27Z",
+ "generated": "2026-12-18T19:10:49Z",
  "incidents": [
   {
    "id": 151,
@@ -236,6 +236,80 @@
    ]
   },
   {
+   "id": 154,
+   "date": "2026-12-18T00:58:00Z",
+   "last_update": "2026-12-18T00:58:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 1,
+   "headline": "Tunnel accident in Bogliasco, one person injured",
+   "headline_original": "Incidente in galleria a Bogliasco, un ferito",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Incidente in galleria a Bogliasco, un ferito",
+     "title_en": "Tunnel accident in Bogliasco, one person injured",
+     "url": "https://www.primocanale.it/cronaca/74911-incidente-stradale-galleria-bogliasco-feriti.html",
+     "outlet": "Primocanale",
+     "lang": "it",
+     "published": "2026-12-18T00:58:00Z"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "date": "2026-12-18T00:35:00Z",
+   "last_update": "2026-12-18T09:11:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Bogliasco",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 1,
+   "headline": "Head-on collision between two cars in the Bogliasco tunnel; one person injured and taken to San Martino hospital",
+   "headline_original": "Frontale tra due auto nella galleria di Bogliasco, un ferito al San Martino",
+   "translated": true,
+   "source_count": 3,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Scontro frontale nella galleria dell’Aurelia a Bogliasco, un ferito al San Martino",
+     "title_en": "Head-on collision in the Aurelia tunnel in Bogliasco; one person injured and taken to San Martino hospital",
+     "url": "https://genovaquotidiana.com/2026/12/18/scontro-frontale-nella-galleria-dellaurelia-a-bogliasco-un-ferito-al-san-martino/",
+     "outlet": "GenovaQuotidiana",
+     "lang": "it",
+     "published": "2026-12-18T00:35:00Z"
+    },
+    {
+     "title": "Frontale tra auto nella galleria di Bogliasco, un ferito e problemi per la viabilità",
+     "title_en": "Head-on collision between cars in the Bogliasco tunnel, one person injured and traffic problems",
+     "url": "https://www.msn.com/it-it/notizie/other/frontale-tra-auto-nella-galleria-di-bogliasco-un-ferito-e-problemi-per-la-viabilit%C3%A0/ar-AA2jS5XU",
+     "outlet": "Genova24 on MSN",
+     "lang": "it",
+     "published": "2026-12-18T08:18:43Z"
+    },
+    {
+     "title": "Frontale tra due auto nella galleria di Bogliasco, un ferito al San Martino",
+     "title_en": "Head-on collision between two cars in the Bogliasco tunnel; one person injured and taken to San Martino hospital",
+     "url": "https://www.genovatoday.it/cronaca/incidente-stradale/incidente-galleria-bogliasco-scontro-frontale-aurelia-ferito.html",
+     "outlet": "GenovaToday",
+     "lang": "it",
+     "published": "2026-12-18T09:11:00Z"
+    }
+   ]
+  },
+  {
    "id": 139,
    "date": "2026-12-17T21:00:00Z",
    "last_update": "2026-12-17T21:00:00Z",
@@ -265,8 +339,37 @@
    ]
   },
   {
+   "id": 141,
+   "date": "2026-12-17T16:06:00Z",
+   "last_update": "2026-12-17T16:06:00Z",
+   "country": "Monaco",
+   "tunnel": "Tunnel Grand Prix",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 4,
+   "headline": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
+   "headline_original": "Après un nouvel accident dans le tunnel du Grand Prix à Monaco, le gouvernement étudie plusieurs options pour sécuriser le lieu",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Après un nouvel accident dans le tunnel du Grand Prix à Monaco, le gouvernement étudie plusieurs options pour sécuriser le lieu",
+     "title_en": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
+     "url": "https://www.nicematin.com/societe/securite/apres-un-nouvel-accident-dans-le-tunnel-du-grand-prix-a-monaco-le-gouvernement-etudie-diverses-options-pour-securiser-le-lieu-10777799",
+     "outlet": "Nice-Matin",
+     "lang": "fr",
+     "published": "2026-12-17T16:06:00Z"
+    }
+   ]
+  },
+  {
    "id": 142,
-   "date": "2026-12-17T17:59:00Z",
+   "date": "2026-12-17T16:00:00Z",
    "last_update": "2026-12-18T07:46:00Z",
    "country": "Belgium",
    "tunnel": "Louise Tunnel",
@@ -275,14 +378,23 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "The Louise Tunnel closed after an accident",
-   "headline_original": "Le tunnel Louise fermé après un accident",
-   "translated": true,
-   "source_count": 8,
+   "headline": "Louise Tunnel closed for hours after hit-and-run accident",
+   "headline_original": "Louise Tunnel closed for hours after hit-and-run accident",
+   "translated": false,
+   "source_count": 9,
    "languages": [
+    "en",
     "fr"
    ],
    "sources": [
+    {
+     "title": "Louise Tunnel closed for hours after hit-and-run accident",
+     "title_en": null,
+     "url": "https://www.brusselstimes.com/belgium/2456958/louise-tunnel-closed-for-hours-after-hit-and-run-accident/",
+     "outlet": "The Brussels Times",
+     "lang": "en",
+     "published": "2026-12-17T16:00:00Z"
+    },
     {
      "title": "Le tunnel Louise fermé plusieurs heures après un accident avec délit de fuite",
      "title_en": "The Louise Tunnel closed for several hours after a hit-and-run accident",
@@ -362,35 +474,6 @@
      "outlet": "Sudinfo.be",
      "lang": "fr",
      "published": "2026-12-18T07:46:00Z"
-    }
-   ]
-  },
-  {
-   "id": 141,
-   "date": "2026-12-17T16:06:00Z",
-   "last_update": "2026-12-17T16:06:00Z",
-   "country": "Monaco",
-   "tunnel": "Tunnel Grand Prix",
-   "types": [
-    "crash"
-   ],
-   "dead": null,
-   "injured": 4,
-   "headline": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
-   "headline_original": "Après un nouvel accident dans le tunnel du Grand Prix à Monaco, le gouvernement étudie plusieurs options pour sécuriser le lieu",
-   "translated": true,
-   "source_count": 1,
-   "languages": [
-    "fr"
-   ],
-   "sources": [
-    {
-     "title": "Après un nouvel accident dans le tunnel du Grand Prix à Monaco, le gouvernement étudie plusieurs options pour sécuriser le lieu",
-     "title_en": "Following another accident in the Monaco Grand Prix tunnel, the government is considering several options to make the site safer.",
-     "url": "https://www.nicematin.com/societe/securite/apres-un-nouvel-accident-dans-le-tunnel-du-grand-prix-a-monaco-le-gouvernement-etudie-diverses-options-pour-securiser-le-lieu-10777799",
-     "outlet": "Nice-Matin",
-     "lang": "fr",
-     "published": "2026-12-17T16:06:00Z"
     }
    ]
   },
@@ -3145,7 +3228,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-17T01:50:35Z",
+   "last_update": "2026-12-17T21:56:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -3155,8 +3238,8 @@
    ],
    "dead": 26,
    "injured": null,
-   "headline": "Live-action tunnel \"fire\" drill strengthens Lianzhou's highway safety defenses",
-   "headline_original": "隧道“起火”实战练兵，连州筑牢高速通行安全防线",
+   "headline": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
+   "headline_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
    "translated": true,
    "source_count": 4,
    "languages": [
@@ -3218,6 +3301,22 @@
      "outlet": "潇湘晨报 on MSN",
      "lang": "zh",
      "published": "2026-12-17T01:50:35Z"
+    },
+    {
+     "title": "【应急演练】昌保高速开展隧道火灾事故应急救援联合演练",
+     "title_en": "[Emergency Drill] Changba Expressway Conducts Joint Emergency Rescue Drill for Tunnel Fire Accident",
+     "url": "https://www.sohu.com/a/1116806134_121106902",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-17T21:39:00Z"
+    },
+    {
+     "title": "【平安黔西南】望谟县开展隧道突发事故应急演练",
+     "title_en": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
+     "url": "https://www.sohu.com/a/1116806613_121123828",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-17T21:56:00Z"
     }
    ]
   },
