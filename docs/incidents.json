@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-18T04:12:01Z",
+ "generated": "2026-12-18T07:31:18Z",
  "incidents": [
+  {
+   "id": 139,
+   "date": "2026-12-17T21:00:00Z",
+   "last_update": "2026-12-17T21:00:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Local politicians want measures to be taken following an accident in the narrowest tunnel in Bilthoven",
+   "headline_original": "De lokale politiek wil maatregelen na ongeval in smalste tunnel van Bilthoven",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "De lokale politiek wil maatregelen na ongeval in smalste tunnel van Bilthoven",
+     "title_en": "Local politicians want measures to be taken following an accident in the narrowest tunnel in Bilthoven",
+     "url": "https://www.ad.nl/de-bilt/de-lokale-politiek-wil-maatregelen-na-ongeval-in-smalste-tunnel-van-bilthoven~aaadc2ec/",
+     "outlet": "Algemeen Dagblad",
+     "lang": "nl",
+     "published": "2026-12-17T21:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "date": "2026-12-17T13:38:00Z",
+   "last_update": "2026-12-17T13:38:00Z",
+   "country": "China",
+   "tunnel": "Maijishan Super-Long Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Gansu Provincial Communications, Tourism & Investment Group Co., Ltd. Tianshui Expressway Operation and Management Branch efficiently handles the Maijishan Super-Long Tunnel...",
+   "headline_original": "省公航旅集团高速公路运营管理天水分公司高效处置麦积山特长隧道 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "省公航旅集团高速公路运营管理天水分公司高效处置麦积山特长隧道 ...",
+     "title_en": "Gansu Provincial Communications, Tourism & Investment Group Co., Ltd. Tianshui Expressway Operation and Management Branch efficiently handles the Maijishan Super-Long Tunnel...",
+     "url": "https://www.sohu.com/a/1116550729_121123850",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-17T13:38:00Z"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "date": "2026-12-17T13:25:00Z",
+   "last_update": "2026-12-17T13:25:00Z",
+   "country": "Taiwan",
+   "tunnel": "Conduct Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Yinjiang Fire Department Collaborates with \"Multiple Parties Along the Road\" to Conduct Tunnel Fire and Traffic Accident Drill",
+   "headline_original": "印江消防联合“一路多方”开展隧道火灾交通事故演练",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "印江消防联合“一路多方”开展隧道火灾交通事故演练",
+     "title_en": "Yinjiang Fire Department Collaborates with \"Multiple Parties Along the Road\" to Conduct Tunnel Fire and Traffic Accident Drill",
+     "url": "https://www.sohu.com/a/1116544756_121106902",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-17T13:25:00Z"
+    }
+   ]
+  },
   {
    "id": 135,
    "date": "2026-12-17T11:43:00Z",
@@ -57,6 +147,35 @@
      "outlet": "604 Now",
      "lang": "sv",
      "published": "2026-12-17T10:23:00Z"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "date": "2026-12-17T09:20:00Z",
+   "last_update": "2026-12-17T09:20:00Z",
+   "country": "Norway",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Huge amounts of exhaust closed tunnel",
+   "headline_original": "Enorme mengder eksos stengde tunnel",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "no"
+   ],
+   "sources": [
+    {
+     "title": "Enorme mengder eksos stengde tunnel",
+     "title_en": "Huge amounts of exhaust closed tunnel",
+     "url": "https://www.strilen.no/nyheiter/s/vkOw5j/enorme-mengder-eksos-stengde-tunnel",
+     "outlet": "Strilen",
+     "lang": "no",
+     "published": "2026-12-17T09:20:00Z"
     }
    ]
   },
@@ -804,7 +923,7 @@
   {
    "id": 117,
    "date": "2026-12-16T18:33:00Z",
-   "last_update": "2026-12-16T20:37:00Z",
+   "last_update": "2026-12-17T10:45:00Z",
    "country": "Turkey",
    "tunnel": "Gümüşhane Quarry Tunnel",
    "types": [
@@ -816,7 +935,7 @@
    "headline": "Accident Drill at Gümüşhane Quarry Tunnel",
    "headline_original": "Gümüşhane Taş Ocağı Tüneli'nde Kaza Tatbikatı",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "tr"
    ],
@@ -844,6 +963,14 @@
      "outlet": "kelkitvadisi",
      "lang": "tr",
      "published": "2026-12-16T20:37:00Z"
+    },
+    {
+     "title": "Gümüşhane'de tünel içerisinde kaza tatbikatı gerçekleştirildi",
+     "title_en": "An accident drill was carried out in a tunnel in Gümüşhane",
+     "url": "https://www.takagazete.com.tr/gumushanede-tunel-icerisinde-kaza-tatbikati-gerceklestirildi",
+     "outlet": "takagazete",
+     "lang": "tr",
+     "published": "2026-12-17T10:45:00Z"
     }
    ]
   },
