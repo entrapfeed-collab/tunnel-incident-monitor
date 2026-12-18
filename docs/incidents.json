@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-18T19:10:49Z",
+ "generated": "2026-12-18T21:55:51Z",
  "incidents": [
+  {
+   "id": 155,
+   "date": "2026-12-18T08:23:00Z",
+   "last_update": "2026-12-18T08:23:00Z",
+   "country": "United Kingdom",
+   "tunnel": "Dartford Crossing Tunnels",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "M25 Dartford Tunnel as vehicle fire causes long delays- recap",
+   "headline_original": "M25 Dartford Tunnel as vehicle fire causes long delays- recap",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "M25 Dartford Tunnel as vehicle fire causes long delays- recap",
+     "title_en": null,
+     "url": "https://www.newsshopper.co.uk/news/26831439.m25-dartford-tunnel-vehicle-fire-causes-long-delays--recap/",
+     "outlet": "News Shopper",
+     "lang": "en",
+     "published": "2026-12-18T08:23:00Z"
+    }
+   ]
+  },
   {
    "id": 151,
    "date": "2026-12-18T05:19:00Z",
