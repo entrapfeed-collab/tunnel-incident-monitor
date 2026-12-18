@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:03:49Z",
+ "generated": "2026-12-18T01:23:20Z",
  "incidents": [
   {
    "id": 129,
@@ -1044,7 +1044,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-17T00:50:00Z",
+   "last_update": "2026-12-17T15:12:00Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -1052,11 +1052,11 @@
     "crash"
    ],
    "dead": 26,
-   "injured": null,
+   "injured": 10,
    "headline": "Tunnel fire leaves 26 dead; bus passengers were trapped",
    "headline_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "es",
     "zh"
@@ -1085,6 +1085,14 @@
      "outlet": "极目新闻",
      "lang": "zh",
      "published": "2026-12-17T00:50:00Z"
+    },
+    {
+     "title": "Incendio en un túnel de China deja 26 muertos y 10 heridos; hay 5 detenidos",
+     "title_en": null,
+     "url": "https://xeva.com.mx/internacional/300415/incendio-en-un-tunel-de-china-deja-26-muertos-y-10-heridos-hay-5-detenidos",
+     "outlet": "xeva Noticias",
+     "lang": "es",
+     "published": "2026-12-17T15:12:00Z"
     }
    ]
   },
@@ -3796,7 +3804,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-16T18:45:00Z",
+   "last_update": "2026-12-17T16:51:00Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -3811,7 +3819,7 @@
    "headline": "Major fire hits Nevada tunnel on I-80",
    "headline_original": "Major fire hits Nevada tunnel on I-80",
    "translated": false,
-   "source_count": 20,
+   "source_count": 21,
    "languages": [
     "en",
     "es",
@@ -4057,6 +4065,14 @@
      "outlet": "Elko Daily Free Press",
      "lang": "en",
      "published": "2026-12-16T18:45:00Z"
+    },
+    {
+     "title": "I-80 westbound remains detoured after Carlin Tunnel 16-vehicle crash",
+     "title_en": null,
+     "url": "https://www.rgj.com/story/news/2026/12/17/i80-west-nevada-detour-16-vehicle-tunnel-crash/93286716007/",
+     "outlet": "Reno Gazette-Journal",
+     "lang": "en",
+     "published": "2026-12-17T16:51:00Z"
     }
    ]
   },
