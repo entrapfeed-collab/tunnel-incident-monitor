@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:55:51Z",
+ "generated": "2026-12-19T01:21:57Z",
  "incidents": [
   {
    "id": 155,
@@ -27,6 +27,35 @@
      "outlet": "News Shopper",
      "lang": "en",
      "published": "2026-12-18T08:23:00Z"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "date": "2026-12-18T06:38:00Z",
+   "last_update": "2026-12-18T06:38:00Z",
+   "country": "Spain",
+   "tunnel": "Túnel Boquerón",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Vehicle catches fire in the Boquerón I tunnel, causing alarm in the area",
+   "headline_original": "Vehículo se incendia en el túnel Boquerón I y causa alarma en la zona",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Vehículo se incendia en el túnel Boquerón I y causa alarma en la zona",
+     "title_en": "Vehicle catches fire in the Boquerón I tunnel, causing alarm in the area",
+     "url": "https://elaragueno.com.ve/vehiculo-se-incendia-en-el-tunel-boqueron-i-y-causa-alarma-en-la-zona/",
+     "outlet": "El Aragueño",
+     "lang": "es",
+     "published": "2026-12-18T06:38:00Z"
     }
    ]
   },
@@ -116,6 +145,35 @@
      "outlet": "rzeszow-info.pl",
      "lang": "pl",
      "published": "2026-12-18T05:03:00Z"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "date": "2026-12-18T04:51:00Z",
+   "last_update": "2026-12-18T04:51:00Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Vehicle fire panic in the Northern Marmara Highway tunnel: Drivers abandoned their vehicles and fled!",
+   "headline_original": "Kuzey Marmara Otoyolu tünelinde araç yangını paniği: Sürücüler araçlarını bırakıp kaçtı!",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Kuzey Marmara Otoyolu tünelinde araç yangını paniği: Sürücüler araçlarını bırakıp kaçtı!",
+     "title_en": "Vehicle fire panic in the Northern Marmara Highway tunnel: Drivers abandoned their vehicles and fled!",
+     "url": "https://www.cagdaskocaeli.com.tr/haber/29360847/kuzey-marmara-otoyolu-tunelinde-arac-yangini-panigi-suruculer-araclarini-birakip-kacti",
+     "outlet": "Çağdaş Kocaeli",
+     "lang": "tr",
+     "published": "2026-12-18T04:51:00Z"
     }
    ]
   },
@@ -296,7 +354,7 @@
   {
    "id": 153,
    "date": "2026-12-18T00:35:00Z",
-   "last_update": "2026-12-18T09:11:00Z",
+   "last_update": "2026-12-18T10:10:00Z",
    "country": "Italy",
    "tunnel": "Galleria Bogliasco",
    "types": [
@@ -307,7 +365,7 @@
    "headline": "Head-on collision between two cars in the Bogliasco tunnel; one person injured and taken to San Martino hospital",
    "headline_original": "Frontale tra due auto nella galleria di Bogliasco, un ferito al San Martino",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "it"
    ],
@@ -335,6 +393,14 @@
      "outlet": "GenovaToday",
      "lang": "it",
      "published": "2026-12-18T09:11:00Z"
+    },
+    {
+     "title": "Ha un malore mentre guida l’auto: scontro frontale nella galleria di Bogliasco, un ferito al San Martino",
+     "title_en": "He suffers a medical episode while driving: head-on collision in the Bogliasco tunnel, one person injured at San Martino hospital",
+     "url": "https://www.ilsecoloxix.it/genova/news/frontale-aurelia-bogliasco-ferito-aqqu71um/",
+     "outlet": "Il Secolo XIX",
+     "lang": "it",
+     "published": "2026-12-18T10:10:00Z"
     }
    ]
   },
