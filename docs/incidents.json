@@ -1,6 +1,102 @@
 {
- "generated": "2026-12-19T07:10:31Z",
+ "generated": "2026-12-19T09:55:26Z",
  "incidents": [
+  {
+   "id": 164,
+   "date": "2026-12-18T23:29:21Z",
+   "last_update": "2026-12-18T23:29:21Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Bengal mine accident: Where are the 8 bodies in the tunnel? Efforts are underway to ascertain...",
+   "headline_original": "बंगाल खदान हादसा: सुरंग में 8 शव कहां हैं? पता लगाने में जुटी ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "बंगाल खदान हादसा: सुरंग में 8 शव कहां हैं? पता लगाने में जुटी ...",
+     "title_en": "Bengal mine accident: Where are the 8 bodies in the tunnel? Efforts are underway to ascertain...",
+     "url": "https://www.msn.com/hi-in/sports/general/%E0%A4%AC%E0%A4%82%E0%A4%97-%E0%A4%B2-%E0%A4%96%E0%A4%A6-%E0%A4%A8-%E0%A4%B9-%E0%A4%A6%E0%A4%B8-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%82-8-%E0%A4%B6%E0%A4%B5-%E0%A4%95%E0%A4%B9-%E0%A4%82-%E0%A4%B9%E0%A5%88%E0%A4%82-%E0%A4%AA%E0%A4%A4-%E0%A4%B2%E0%A4%97-%E0%A4%A8%E0%A5%87-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%9C%E0%A5%81%E0%A4%9F-%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82-%E0%A4%9F-%E0%A4%AE-%E0%A4%97-%E0%A4%82%E0%A4%B5-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%95-%E0%A4%AF-%E0%A4%9C-%E0%A4%8F%E0%A4%97-%E0%A4%AC-%E0%A4%B0%E0%A4%B9-%E0%A4%B2/ar-AA2jV2O7",
+     "outlet": "TV9 भारतवर्ष on MSN",
+     "lang": "hi",
+     "published": "2026-12-18T23:29:21Z"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "date": "2026-12-18T16:00:00Z",
+   "last_update": "2026-12-19T01:24:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Piumogna",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident in the Piumogna tunnel",
+   "headline_original": "Incidente nella galleria della Piumogna",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "de",
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Incidente nella galleria della Piumogna",
+     "title_en": "Accident in the Piumogna tunnel",
+     "url": "https://www.laregione.ch/tio/ticino/1969558/servizi",
+     "outlet": "laRegione",
+     "lang": "it",
+     "published": "2026-12-18T16:00:00Z"
+    },
+    {
+     "title": "80-jähriger Kärntner drehte auf A2 um und fuhr in Tunnel",
+     "title_en": "80-year-old Carinthian made a U-turn on the A2 and drove into a tunnel",
+     "url": "https://www.derstandard.at/story/3000000355122/80-j228hriger-k228rntner-drehte-auf-a2-um-und-fuhr-in-tunnel",
+     "outlet": "derStandard.at",
+     "lang": "de",
+     "published": "2026-12-19T01:24:00Z"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "date": "2026-12-18T14:26:00Z",
+   "last_update": "2026-12-18T14:26:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Fire panic in the Northern Marmara Highway tunnel! They abandoned their vehicles and ran to the emergency exit",
+   "headline_original": "Kuzey Marmara Otoyolu tünelinde yangın paniği! Araçları bırakıp acil çıkışa koştular",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Kuzey Marmara Otoyolu tünelinde yangın paniği! Araçları bırakıp acil çıkışa koştular",
+     "title_en": "Fire panic in the Northern Marmara Highway tunnel! They abandoned their vehicles and ran to the emergency exit",
+     "url": "https://medyabar.com/haber/29362533/kuzey-marmara-otoyolu-tunelinde-yangin-panigi-araclari-birakip-acil-cikisa-kostular",
+     "outlet": "Medyabar",
+     "lang": "tr",
+     "published": "2026-12-18T14:26:00Z"
+    }
+   ]
+  },
   {
    "id": 159,
    "date": "2026-12-18T14:05:00Z",
