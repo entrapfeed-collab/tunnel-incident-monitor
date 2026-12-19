@@ -1,6 +1,75 @@
 {
- "generated": "2026-12-19T09:55:26Z",
+ "generated": "2026-12-19T13:08:17Z",
  "incidents": [
+  {
+   "id": 168,
+   "date": "2026-12-19T03:39:00Z",
+   "last_update": "2026-12-19T03:39:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident with injuries on Coentunnelweg in Oostzaan",
+   "headline_original": "Ongeval met letsel op Coentunnelweg in Oostzaan",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Ongeval met letsel op Coentunnelweg in Oostzaan",
+     "title_en": "Accident with injuries on Coentunnelweg in Oostzaan",
+     "url": "https://alarmeringen.nl/noord-holland/zaanstreek-waterland/oostzaan/56259071/p2000-ambulance-naar-coentunnelweg-in-oostzaan-voor-ongeval-met-letsel.html",
+     "outlet": "Alarmeringen.nl",
+     "lang": "nl",
+     "published": "2026-12-19T03:39:00Z"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "date": "2026-12-19T01:14:00Z",
+   "last_update": "2026-12-19T01:57:00Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "explosion",
+    "hazmat",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Oil tanker hit by mine in Strait of Hormuz",
+   "headline_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंग से टकराया तेल टैंकर",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "होर्मुज जलडमरूमध्य में बारूदी सुरंग से टकराया तेल टैंकर: धमाके के ...",
+     "title_en": "Oil tanker hit by a mine in the Strait of Hormuz: Explosion...",
+     "url": "https://deshajtimes.com/news/lead-story/hormuz-strait-oil-tanker-sea-mine-explosion-fire/360799/",
+     "outlet": "देशज टाइम्स",
+     "lang": "hi",
+     "published": "2026-12-19T01:14:00Z"
+    },
+    {
+     "title": "होर्मुज जलडमरूमध्य में बारूदी सुरंग से टकराया तेल टैंकर",
+     "title_en": "Oil tanker hit by mine in Strait of Hormuz",
+     "url": "https://indiagroundreport.com/oil-tanker-hits-landmine-in-strait-of-hormuz/",
+     "outlet": "इंडिया ग्राउंड रिपोर्ट",
+     "lang": "hi",
+     "published": "2026-12-19T01:57:00Z"
+    }
+   ]
+  },
   {
    "id": 164,
    "date": "2026-12-18T23:29:21Z",
@@ -27,6 +96,35 @@
      "outlet": "TV9 भारतवर्ष on MSN",
      "lang": "hi",
      "published": "2026-12-18T23:29:21Z"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "date": "2026-12-18T20:40:00Z",
+   "last_update": "2026-12-18T20:40:00Z",
+   "country": "Japan",
+   "tunnel": "Kasaiyama Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Sanyo Expressway] Accident involving a kei car near the Kasaiyama Tunnel (northbound)...",
+   "headline_original": "【山陽自動車道】笠井山トンネル付近（上り）で軽自動車の事故 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【山陽自動車道】笠井山トンネル付近（上り）で軽自動車の事故 ...",
+     "title_en": "[Sanyo Expressway] Accident involving a kei car near the Kasaiyama Tunnel (northbound)...",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3169786?page=2",
+     "outlet": "TBS NEWS DIG",
+     "lang": "ja",
+     "published": "2026-12-18T20:40:00Z"
     }
    ]
   },
@@ -987,6 +1085,35 @@
    ]
   },
   {
+   "id": 165,
+   "date": "2026-12-17T09:59:00Z",
+   "last_update": "2026-12-17T09:59:00Z",
+   "country": "Germany",
+   "tunnel": "Sandbergtunnel",
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Disaster in the ICE tunnel How many people would die in an emergency?",
+   "headline_original": "Debakel im ICE-Tunnel Wie viele Tote wären es im Ernstfall?",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Debakel im ICE-Tunnel Wie viele Tote wären es im Ernstfall?",
+     "title_en": "Disaster in the ICE tunnel How many people would die in an emergency?",
+     "url": "https://www.insuedthueringen.de/inhalt.debakel-im-ice-tunnel-wie-viele-tote-waeren-es-im-ernstfall.624be1ff-4be5-4f05-b139-1234c2086cb1.html",
+     "outlet": "inSüdthüringen",
+     "lang": "de",
+     "published": "2026-12-17T09:59:00Z"
+    }
+   ]
+  },
+  {
    "id": 138,
    "date": "2026-12-17T09:20:00Z",
    "last_update": "2026-12-17T09:20:00Z",
@@ -1172,7 +1299,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-18T02:26:00Z",
+   "last_update": "2026-12-19T04:27:41Z",
    "country": "United States",
    "tunnel": null,
    "types": [
@@ -1213,6 +1340,14 @@
      "outlet": "L'Unione Sarda",
      "lang": "en",
      "published": "2026-12-18T02:26:00Z"
+    },
+    {
+     "title": "Officer rushes drivers out as trucks catch fire in Nevada’s I-80 tunnel",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/news/other/officer-rushes-drivers-out-as-trucks-catch-fire-in-nevada-s-i-80-tunnel/vi-AA2jVNPD",
+     "outlet": "American Truck Drivers on MSN",
+     "lang": "en",
+     "published": "2026-12-19T04:27:41Z"
     }
    ]
   },
@@ -3535,7 +3670,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-17T21:56:00Z",
+   "last_update": "2026-12-18T15:55:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -3548,7 +3683,7 @@
    "headline": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
    "headline_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
    "translated": true,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "zh"
    ],
@@ -3624,6 +3759,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-17T21:56:00Z"
+    },
+    {
+     "title": "以练为战！往广州的这条隧道举行火灾事故应急演练",
+     "title_en": "Practice makes perfect! A fire emergency drill was held in this tunnel leading to Guangzhou.",
+     "url": "https://www.xkb.com.cn/articleDetail/546006",
+     "outlet": "新快网",
+     "lang": "zh",
+     "published": "2026-12-18T15:55:00Z"
     }
    ]
   },
@@ -4868,7 +5011,7 @@
   {
    "id": 21,
    "date": "2026-12-12T09:13:00Z",
-   "last_update": "2026-12-17T16:51:00Z",
+   "last_update": "2026-12-19T04:07:40Z",
    "country": "United States",
    "tunnel": "Carlin Tunnel",
    "types": [
@@ -4876,7 +5019,8 @@
     "explosion",
     "hazmat",
     "crash",
-    "collapse"
+    "collapse",
+    "other"
    ],
    "dead": null,
    "injured": null,
@@ -5137,6 +5281,14 @@
      "outlet": "Reno Gazette-Journal",
      "lang": "en",
      "published": "2026-12-17T16:51:00Z"
+    },
+    {
+     "title": "Carlin Tunnel incident, goats on road, and an I-80 tire blowout",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/travel/travel-preparation/carlin-tunnel-incident-goats-on-road-and-an-i-80-tire-blowout/vi-AA2jV2lv",
+     "outlet": "American Truck Drivers on MSN",
+     "lang": "en",
+     "published": "2026-12-19T04:07:40Z"
     }
    ]
   },
