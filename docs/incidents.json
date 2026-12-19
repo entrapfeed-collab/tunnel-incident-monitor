@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-19T01:21:57Z",
+ "generated": "2026-12-19T04:01:58Z",
  "incidents": [
+  {
+   "id": 158,
+   "date": "2026-12-18T11:09:00Z",
+   "last_update": "2026-12-18T11:09:00Z",
+   "country": "South Korea",
+   "tunnel": "Surisan Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Breaking News] Pyeongtaek–Hwaseong Expressway [10K] Accident on the second lane at the exit of Surisan Tunnel 3 (Suwon–Gwangmyeong)",
+   "headline_original": "[속보] 평택화성고속도로 [10K]수리산3터널출구부2차로사고발생(수원광명)",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "[속보] 평택화성고속도로 [10K]수리산3터널출구부2차로사고발생(수원광명)",
+     "title_en": "[Breaking News] Pyeongtaek–Hwaseong Expressway [10K] Accident on the second lane at the exit of Surisan Tunnel 3 (Suwon–Gwangmyeong)",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500199",
+     "outlet": "스페셜타임스",
+     "lang": "ko",
+     "published": "2026-12-18T11:09:00Z"
+    }
+   ]
+  },
   {
    "id": 155,
    "date": "2026-12-18T08:23:00Z",
