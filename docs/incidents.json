@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-19T15:58:22Z",
+ "generated": "2026-12-19T19:03:00Z",
  "incidents": [
+  {
+   "id": 170,
+   "date": "2026-12-19T07:19:00Z",
+   "last_update": "2026-12-19T07:19:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Moments of fear along the Valsugana: a car skids and overturns in a tunnel. Three people injured and traffic in chaos",
+   "headline_original": "Momenti di paura lungo la Valsugana: un'auto sbanda e si cappotta in galleria. Tre persone ferite e traffico in tilt",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Momenti di paura lungo la Valsugana: un'auto sbanda e si cappotta in galleria. Tre persone ferite e traffico in tilt",
+     "title_en": "Moments of fear along the Valsugana: a car skids and overturns in a tunnel. Three people injured and traffic in chaos",
+     "url": "https://www.ildolomiti.it/cronaca/2026/momenti-di-paura-lungo-la-valsugana-unauto-sbanda-e-si-cappotta-in-galleria-tre-persone-ferite-e-traffico-in-tilt",
+     "outlet": "il Dolomiti",
+     "lang": "it",
+     "published": "2026-12-19T07:19:00Z"
+    }
+   ]
+  },
   {
    "id": 169,
    "date": "2026-12-19T06:13:00Z",
@@ -1338,7 +1367,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-19T04:27:41Z",
+   "last_update": "2026-12-19T10:28:00Z",
    "country": "United States",
    "tunnel": null,
    "types": [
@@ -1351,9 +1380,10 @@
    "headline": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
    "headline_original": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
    "translated": false,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
-    "en"
+    "en",
+    "nl"
    ],
    "sources": [
     {
@@ -1387,6 +1417,14 @@
      "outlet": "American Truck Drivers on MSN",
      "lang": "en",
      "published": "2026-12-19T04:27:41Z"
+    },
+    {
+     "title": "Beschonken bestuurder rijdt tramtunnel in en passeert drie ondergrondse haltes",
+     "title_en": "Drunk driver enters tram tunnel and passes three underground stops",
+     "url": "https://drimble.nl/buitenlands-nieuws/108962160/beschonken-bestuurder-rijdt-tramtunnel-in-en-passeert-drie-ondergrondse-haltes.html",
+     "outlet": "Drimble",
+     "lang": "nl",
+     "published": "2026-12-19T10:28:00Z"
     }
    ]
   },
