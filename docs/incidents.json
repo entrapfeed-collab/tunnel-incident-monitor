@@ -1,6 +1,93 @@
 {
- "generated": "2026-12-19T04:01:58Z",
+ "generated": "2026-12-19T07:10:31Z",
  "incidents": [
+  {
+   "id": 159,
+   "date": "2026-12-18T14:05:00Z",
+   "last_update": "2026-12-18T14:05:00Z",
+   "country": "China",
+   "tunnel": "Shaanxi Expressway Yangtze River Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "G40 Shanghai–Shaanxi Expressway Yangtze River Tunnel: Box truck skids and collides with SUV; fortunately, no injuries or fatalities occurred.",
+   "headline_original": "G40沪陕高速长江隧道：厢式货车打滑撞上SUV 幸无人员伤亡",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "G40沪陕高速长江隧道：厢式货车打滑撞上SUV 幸无人员伤亡",
+     "title_en": "G40 Shanghai–Shaanxi Expressway Yangtze River Tunnel: Box truck skids and collides with SUV; fortunately, no injuries or fatalities occurred.",
+     "url": "https://news.qq.com/rain/a/20261219A08OVT00",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-18T14:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "date": "2026-12-18T11:14:00Z",
+   "last_update": "2026-12-18T11:14:00Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Alarming announcement at KMO: Drivers in the tunnel are urged to abandon their vehicles",
+   "headline_original": "KMO’da korkutan anons: Tüneldeki sürücülere araçlarınızı bırakın çağrısı",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "KMO’da korkutan anons: Tüneldeki sürücülere araçlarınızı bırakın çağrısı",
+     "title_en": "Alarming announcement at KMO: Drivers in the tunnel are urged to abandon their vehicles",
+     "url": "https://www.kocaelifikir.com/haber/29361059/kmoda-korkutan-anons-tuneldeki-suruculere-araclarinizi-birakin-cagrisi",
+     "outlet": "Kocaeli Fikir Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-18T11:14:00Z"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "date": "2026-12-18T11:14:00Z",
+   "last_update": "2026-12-18T11:14:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Vehicle fire in the KMO tunnel: Evacuation announcement caused panic",
+   "headline_original": "KMO tünelinde araç yangını: Tahliye anonsu panik yarattı",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "KMO tünelinde araç yangını: Tahliye anonsu panik yarattı",
+     "title_en": "Vehicle fire in the KMO tunnel: Evacuation announcement caused panic",
+     "url": "https://www.kocaelikoz.com/haber/29361067/kmo-tunelinde-arac-yangini-tahliye-anonsu-panik-yaratti",
+     "outlet": "Kocaeli Koz",
+     "lang": "tr",
+     "published": "2026-12-18T11:14:00Z"
+    }
+   ]
+  },
   {
    "id": 158,
    "date": "2026-12-18T11:09:00Z",
