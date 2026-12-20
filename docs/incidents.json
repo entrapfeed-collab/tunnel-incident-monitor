@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-20T16:00:29Z",
+ "generated": "2026-12-20T19:04:33Z",
  "incidents": [
+  {
+   "id": 181,
+   "date": "2026-12-20T09:57:00Z",
+   "last_update": "2026-12-20T09:57:00Z",
+   "country": "Netherlands",
+   "tunnel": "Daalsetunnel",
+   "types": [
+    "crash",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident with injuries on the Daalsetunnel in Utrecht",
+   "headline_original": "Ongeval met letsel op Daalsetunnel in Utrecht",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Ongeval met letsel op Daalsetunnel in Utrecht",
+     "title_en": "Accident with injuries on the Daalsetunnel in Utrecht",
+     "url": "https://alarmeringen.nl/utrecht/utrecht/56264875/p2000-politie-naar-daalsetunnel-in-utrecht-voor-ongeval-met-letsel.html",
+     "outlet": "Alarmeringen.nl",
+     "lang": "nl",
+     "published": "2026-12-20T09:57:00Z"
+    }
+   ]
+  },
   {
    "id": 179,
    "date": "2026-12-20T05:02:00Z",
@@ -143,6 +173,64 @@
      "outlet": "부산MBC on MSN",
      "lang": "ko",
      "published": "2026-12-20T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "date": "2026-12-19T23:37:00Z",
+   "last_update": "2026-12-19T23:37:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A horrific accident at the tunnel exit in Araklı, Trabzon! A 19-year-old girl is in critical condition.",
+   "headline_original": "Trabzon Araklı'da tünel çıkışında feci kaza! 19 yaşındaki genç kızın durumu ağır",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Trabzon Araklı'da tünel çıkışında feci kaza! 19 yaşındaki genç kızın durumu ağır",
+     "title_en": "A horrific accident at the tunnel exit in Araklı, Trabzon! A 19-year-old girl is in critical condition.",
+     "url": "https://www.bursadabugun.com/haber/trabzon-arakli-da-tunel-cikisinda-feci-kaza-19-yasindaki-genc-kizin-durumu-agir-1972973.html",
+     "outlet": "Bursada Bugün",
+     "lang": "tr",
+     "published": "2026-12-19T23:37:00Z"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "date": "2026-12-19T23:33:00Z",
+   "last_update": "2026-12-19T23:33:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Two young people were injured in an accident at the tunnel exit in Araklı",
+   "headline_original": "Araklı’da tünel çıkışındaki kazada iki genç yaralandı",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Araklı’da tünel çıkışındaki kazada iki genç yaralandı",
+     "title_en": "Two young people were injured in an accident at the tunnel exit in Araklı",
+     "url": "https://www.haberport.com/haber/araklida-tunel-cikisindaki-kazada-iki-genc-yaralandi/91716",
+     "outlet": "Haberport",
+     "lang": "tr",
+     "published": "2026-12-19T23:33:00Z"
     }
    ]
   },
