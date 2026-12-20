@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20T04:03:04Z",
+ "generated": "2026-12-20T07:19:27Z",
  "incidents": [
   {
    "id": 173,
    "date": "2026-12-19T10:32:00Z",
-   "last_update": "2026-12-19T10:32:00Z",
+   "last_update": "2026-12-19T23:13:00Z",
    "country": "South Korea",
    "tunnel": "Busan Hwangryeong Tunnel",
    "types": [
@@ -15,7 +15,7 @@
    "headline": "Partial traffic control from December 28 due to replacement of old fire hydrants in Busan Hwangryeong Tunnel, Jeonpo direction",
    "headline_original": "부산 황령터널 전포방향, 노후 소화전 교체로 12월 28일부터 부분 교통통제",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -27,6 +27,14 @@
      "outlet": "wbcb",
      "lang": "ko",
      "published": "2026-12-19T10:32:00Z"
+    },
+    {
+     "title": "부산시 건설본부, 황령터널 전포 방향 28일부터 야간 통제",
+     "title_en": null,
+     "url": "https://www.metroseoul.co.kr/article/20261220500416",
+     "outlet": "메트로신문",
+     "lang": "ko",
+     "published": "2026-12-19T23:13:00Z"
     }
    ]
   },
@@ -90,7 +98,7 @@
   },
   {
    "id": 169,
-   "date": "2026-12-19T06:13:00Z",
+   "date": "2026-12-19T04:12:00Z",
    "last_update": "2026-12-19T07:29:00Z",
    "country": "Germany",
    "tunnel": "Stadtbahntunnel",
@@ -103,12 +111,20 @@
    "headline": "Man drives car through light rail tunnel – video goes viral",
    "headline_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "ar",
     "de"
    ],
    "sources": [
+    {
+     "title": "Stuttgart: Irrfahrt von Auto in Stadtbahntunnel geht viral",
+     "title_en": null,
+     "url": "https://www.t-online.de/nachrichten/panorama/ungluecke/id_101585440/stuttgart-irrfahrt-von-auto-in-stadtbahntunnel-geht-viral.html",
+     "outlet": "t-online.de",
+     "lang": "de",
+     "published": "2026-12-19T04:12:00Z"
+    },
     {
      "title": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
      "title_en": "Man drives car through light rail tunnel – video goes viral",
@@ -498,7 +514,7 @@
   {
    "id": 156,
    "date": "2026-12-18T06:38:00Z",
-   "last_update": "2026-12-18T06:38:00Z",
+   "last_update": "2026-12-18T09:42:00Z",
    "country": "Spain",
    "tunnel": "Túnel Boquerón",
    "types": [
@@ -509,7 +525,7 @@
    "headline": "Vehicle catches fire in the Boquerón I tunnel, causing alarm in the area",
    "headline_original": "Vehículo se incendia en el túnel Boquerón I y causa alarma en la zona",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "es"
    ],
@@ -521,6 +537,14 @@
      "outlet": "El Aragueño",
      "lang": "es",
      "published": "2026-12-18T06:38:00Z"
+    },
+    {
+     "title": "Vehículo se incendia en el túnel Boquerón I",
+     "title_en": null,
+     "url": "https://diarioavance.com/vehiculo-se-incendia-en-el-tunel-boqueron-i/",
+     "outlet": "Diario Avance",
+     "lang": "es",
+     "published": "2026-12-18T09:42:00Z"
     }
    ]
   },
@@ -3843,7 +3867,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-18T15:55:00Z",
+   "last_update": "2026-12-19T12:59:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -3856,7 +3880,7 @@
    "headline": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
    "headline_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
    "translated": true,
-   "source_count": 5,
+   "source_count": 6,
    "languages": [
     "zh"
    ],
@@ -3940,6 +3964,14 @@
      "outlet": "新快网",
      "lang": "zh",
      "published": "2026-12-18T15:55:00Z"
+    },
+    {
+     "title": "隧道发生汽车事故起火，到底有多恐怖？ #隧道 #涨知识",
+     "title_en": null,
+     "url": "https://www.163.com/v/video/VJDLGV291.html",
+     "outlet": "网易",
+     "lang": "zh",
+     "published": "2026-12-19T12:59:00Z"
     }
    ]
   },
