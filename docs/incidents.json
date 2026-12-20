@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-20T09:54:17Z",
+ "generated": "2026-12-20T13:16:28Z",
  "incidents": [
+  {
+   "id": 177,
+   "date": "2026-12-20T04:06:00Z",
+   "last_update": "2026-12-20T04:06:00Z",
+   "country": "South Korea",
+   "tunnel": "Machi-ri Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Construction of the Machi-ri Tunnel in Buk-myeon, Yeongwol-gun, suspended due to \"inconvenience to residents\"... Concerns about road safety during winter",
+   "headline_original": "영월군 북면 마치리 터널 공사 중단 \"주민 불편\"… 겨울철 도로 안전 우려",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "영월군 북면 마치리 터널 공사 중단 \"주민 불편\"… 겨울철 도로 안전 우려",
+     "title_en": "Construction of the Machi-ri Tunnel in Buk-myeon, Yeongwol-gun, suspended due to \"inconvenience to residents\"... Concerns about road safety during winter",
+     "url": "https://www.gwunion.co.kr/news/articleView.html?idxno=28634",
+     "outlet": "gwunion",
+     "lang": "ko",
+     "published": "2026-12-20T04:06:00Z"
+    }
+   ]
+  },
   {
    "id": 174,
    "date": "2026-12-20T00:15:00Z",
@@ -56,6 +85,35 @@
      "outlet": "부산MBC on MSN",
      "lang": "ko",
      "published": "2026-12-20T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "date": "2026-12-19T11:18:00Z",
+   "last_update": "2026-12-19T11:18:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Casacastalda",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Simulated emergency in the Casacastalda tunnel, a new test for the emergency services of the Umbria 1 Local Health Authority",
+   "headline_original": "Emergenza simulata nella galleria di Casacastalda, nuova prova per i soccorsi dell’Usl Umbria 1",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Emergenza simulata nella galleria di Casacastalda, nuova prova per i soccorsi dell’Usl Umbria 1",
+     "title_en": "Simulated emergency in the Casacastalda tunnel, a new test for the emergency services of the Umbria 1 Local Health Authority",
+     "url": "https://gualdonews.it/2026/12/19/emergenza-simulata-nella-galleria-di-casacastalda-nuova-prova-per-i-soccorsi-dellusl-umbria-1/",
+     "outlet": "gualdonews",
+     "lang": "it",
+     "published": "2026-12-19T11:18:00Z"
     }
    ]
   },
