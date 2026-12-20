@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-19T21:50:30Z",
+ "generated": "2026-12-20T01:23:57Z",
  "incidents": [
+  {
+   "id": 173,
+   "date": "2026-12-19T10:32:00Z",
+   "last_update": "2026-12-19T10:32:00Z",
+   "country": "South Korea",
+   "tunnel": "Busan Hwangryeong Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Partial traffic control from December 28 due to replacement of old fire hydrants in Busan Hwangryeong Tunnel, Jeonpo direction",
+   "headline_original": "부산 황령터널 전포방향, 노후 소화전 교체로 12월 28일부터 부분 교통통제",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "부산 황령터널 전포방향, 노후 소화전 교체로 12월 28일부터 부분 교통통제",
+     "title_en": "Partial traffic control from December 28 due to replacement of old fire hydrants in Busan Hwangryeong Tunnel, Jeonpo direction",
+     "url": "https://www.wbcb.co.kr/news/articleView.html?idxno=108695",
+     "outlet": "wbcb",
+     "lang": "ko",
+     "published": "2026-12-19T10:32:00Z"
+    }
+   ]
+  },
   {
    "id": 170,
    "date": "2026-12-19T07:19:00Z",
