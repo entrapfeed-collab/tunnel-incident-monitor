@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-20T13:16:28Z",
+ "generated": "2026-12-20T16:00:29Z",
  "incidents": [
+  {
+   "id": 179,
+   "date": "2026-12-20T05:02:00Z",
+   "last_update": "2026-12-20T05:02:00Z",
+   "country": "Turkey",
+   "tunnel": "SEKA Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident at the SEKA Tunnel exit! Traffic jam on the D100",
+   "headline_original": "SEKA Tüneli çıkışında kaza! D100'de trafik kilit",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "SEKA Tüneli çıkışında kaza! D100'de trafik kilit",
+     "title_en": "Accident at the SEKA Tunnel exit! Traffic jam on the D100",
+     "url": "https://www.kocaelidenge.com/haber/29367175/seka-tuneli-cikisinda-kaza-d100de-trafik-kilit",
+     "outlet": "Kocaeli Denge",
+     "lang": "tr",
+     "published": "2026-12-20T05:02:00Z"
+    }
+   ]
+  },
   {
    "id": 177,
    "date": "2026-12-20T04:06:00Z",
@@ -27,6 +56,35 @@
      "outlet": "gwunion",
      "lang": "ko",
      "published": "2026-12-20T04:06:00Z"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "date": "2026-12-20T03:07:00Z",
+   "last_update": "2026-12-20T03:07:00Z",
+   "country": "Poland",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A major breakthrough in the case of the tunnel in Łódź. The company that will complete the works has been selected",
+   "headline_original": "Wielki przełom w sprawie tunelu w Łodzi. Wybrano firmę, która dokończy prace",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "pl"
+   ],
+   "sources": [
+    {
+     "title": "Wielki przełom w sprawie tunelu w Łodzi. Wybrano firmę, która dokończy prace",
+     "title_en": "A major breakthrough in the case of the tunnel in Łódź. The company that will complete the works has been selected",
+     "url": "https://tulodz.pl/wiadomosci-lodz/wielki-przelom-w-sprawie-tunelu-w-lodzi-wybrano-firme-ktora-dokonczy-prace/PsA8aGy9giFyt1X3ge47",
+     "outlet": "TuLodz.pl",
+     "lang": "pl",
+     "published": "2026-12-20T03:07:00Z"
     }
    ]
   },
