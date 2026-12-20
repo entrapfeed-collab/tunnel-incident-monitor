@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-20T19:04:33Z",
+ "generated": "2026-12-20T22:10:01Z",
  "incidents": [
+  {
+   "id": 184,
+   "date": "2026-12-20T11:51:45Z",
+   "last_update": "2026-12-20T11:51:45Z",
+   "country": "Poland",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Winter salad vegetables in a plastic tunnel – without tilling the soil",
+   "headline_original": "Zimowe warzywa na sałatki w tunelu foliowym – bez przekopywania gleby",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "pl"
+   ],
+   "sources": [
+    {
+     "title": "Zimowe warzywa na sałatki w tunelu foliowym – bez przekopywania gleby",
+     "title_en": "Winter salad vegetables in a plastic tunnel – without tilling the soil",
+     "url": "https://www.msn.com/pl-pl/jedzenie-i-picie/zdrowe-gotowanie-i-jedzenie/zimowe-warzywa-na-sa%C5%82atki-w-tunelu-foliowym-bez-przekopywania-gleby/vi-AA2jZwpT",
+     "outlet": "YouTube on MSN",
+     "lang": "pl",
+     "published": "2026-12-20T11:51:45Z"
+    }
+   ]
+  },
   {
    "id": 181,
    "date": "2026-12-20T09:57:00Z",
@@ -208,9 +237,9 @@
   {
    "id": 183,
    "date": "2026-12-19T23:33:00Z",
-   "last_update": "2026-12-19T23:33:00Z",
+   "last_update": "2026-12-20T13:33:00Z",
    "country": "Turkey",
-   "tunnel": null,
+   "tunnel": "Araklı Tunnel",
    "types": [
     "crash"
    ],
@@ -219,7 +248,7 @@
    "headline": "Two young people were injured in an accident at the tunnel exit in Araklı",
    "headline_original": "Araklı’da tünel çıkışındaki kazada iki genç yaralandı",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "tr"
    ],
@@ -231,6 +260,14 @@
      "outlet": "Haberport",
      "lang": "tr",
      "published": "2026-12-19T23:33:00Z"
+    },
+    {
+     "title": "Araklı Tüneli çıkışındaki kazada 2 kişi yaralandı, birinin durumu ağır",
+     "title_en": "Two people were injured in the accident at the exit of the Araklı Tunnel, one of them is in serious condition.",
+     "url": "https://www.haberkenti.com/arakli-tuneli-cikisindaki-kazada-2-kisi-yaralandi-birinin-durumu-agir",
+     "outlet": "haberkenti.com",
+     "lang": "tr",
+     "published": "2026-12-20T13:33:00Z"
     }
    ]
   },
@@ -390,7 +427,7 @@
   {
    "id": 169,
    "date": "2026-12-19T04:12:00Z",
-   "last_update": "2026-12-19T07:29:00Z",
+   "last_update": "2026-12-20T11:45:00Z",
    "country": "Germany",
    "tunnel": "Stadtbahntunnel",
    "types": [
@@ -402,7 +439,7 @@
    "headline": "Man drives car through light rail tunnel – video goes viral",
    "headline_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "ar",
     "de"
@@ -431,6 +468,14 @@
      "outlet": "almesasports",
      "lang": "ar",
      "published": "2026-12-19T07:29:00Z"
+    },
+    {
+     "title": "Mann fährt mit Auto durch Stuttgarter U-Bahn-Tunnel – Video wird millionenfach geklickt",
+     "title_en": "Man drives car through Stuttgart subway tunnel – video gets millions of views",
+     "url": "https://www.rnd.de/panorama/mann-faehrt-mit-auto-durch-stuttgarter-u-bahn-tunnel-video-wird-millionenfach-geklickt-GFJTREPYLZESJMFXFE2D5WIXRE.html",
+     "outlet": "RND",
+     "lang": "de",
+     "published": "2026-12-20T11:45:00Z"
     }
    ]
   },
