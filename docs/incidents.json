@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-21T19:15:46Z",
+ "generated": "2026-12-21T22:02:00Z",
  "incidents": [
+  {
+   "id": 229,
+   "date": "2026-12-21T12:00:00Z",
+   "last_update": "2026-12-21T12:00:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Risorgimento",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Rear-end collision in the Risorgimento tunnel,",
+   "headline_original": "Tamponamento nella galleria del Risorgimento,",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Tamponamento nella galleria del Risorgimento,",
+     "title_en": "Rear-end collision in the Risorgimento tunnel,",
+     "url": "https://www.cronacheancona.it/2026/12/21/incidente-galleria-risorgimento-ancona/644178/",
+     "outlet": "cronacheancona",
+     "lang": "it",
+     "published": "2026-12-21T12:00:00Z"
+    }
+   ]
+  },
   {
    "id": 228,
    "date": "2026-12-21T09:58:00Z",
@@ -1054,18 +1083,19 @@
   {
    "id": 187,
    "date": "2026-12-20T16:00:00Z",
-   "last_update": "2026-12-21T01:02:00Z",
+   "last_update": "2026-12-21T06:00:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
-    "fire"
+    "fire",
+    "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "【Breaking News】 60 people fall ill due to fire in national highway tunnel in Hofu City",
-   "headline_original": "【速報】防府市の国道トンネル火災で60人体調不良",
+   "headline": "Tunnel fire, 60 people feeling unwell on National Route in Hofu, Yamaguchi",
+   "headline_original": "トンネル火災、60人体調不良 山口・防府の国道",
    "translated": true,
-   "source_count": 6,
+   "source_count": 7,
    "languages": [
     "ja"
    ],
@@ -1117,6 +1147,14 @@
      "outlet": "毎日新聞デジタル",
      "lang": "ja",
      "published": "2026-12-21T01:02:00Z"
+    },
+    {
+     "title": "トンネル火災、60人体調不良 山口・防府の国道",
+     "title_en": "Tunnel fire, 60 people feeling unwell on National Route in Hofu, Yamaguchi",
+     "url": "https://www.sanin-chuo.co.jp/articles/-/1139145",
+     "outlet": "山陰中央新報デジタル",
+     "lang": "ja",
+     "published": "2026-12-21T06:00:00Z"
     }
    ]
   },
@@ -1731,7 +1769,7 @@
   {
    "id": 169,
    "date": "2026-12-19T04:12:00Z",
-   "last_update": "2026-12-20T11:45:00Z",
+   "last_update": "2026-12-21T12:45:00Z",
    "country": "Germany",
    "tunnel": "Stadtbahntunnel",
    "types": [
@@ -1743,7 +1781,7 @@
    "headline": "Man drives car through light rail tunnel – video goes viral",
    "headline_original": "Mann fährt mit Auto durch Stadtbahntunnel – Video geht viral",
    "translated": true,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "ar",
     "de"
@@ -1780,6 +1818,14 @@
      "outlet": "RND",
      "lang": "de",
      "published": "2026-12-20T11:45:00Z"
+    },
+    {
+     "title": "Stuttgarter Stadtbahnbetreiber: Falschfahrer im Tunnel nicht typisch",
+     "title_en": "Stuttgart light rail operator: Wrong-way drivers in the tunnel are not typical",
+     "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/falschfahrer-stadtbahn-ssb-sicherheit-100.html",
+     "outlet": "Südwestrundfunk",
+     "lang": "de",
+     "published": "2026-12-21T12:45:00Z"
     }
    ]
   },
