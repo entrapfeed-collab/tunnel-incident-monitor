@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-20T22:10:01Z",
+ "generated": "2026-12-21T01:53:21Z",
  "incidents": [
+  {
+   "id": 185,
+   "date": "2026-12-20T17:47:00Z",
+   "last_update": "2026-12-20T17:47:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
+   "headline_original": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
+     "title_en": null,
+     "url": "https://news.yahoo.co.jp/articles/af17f72ec6f7ad308b437a859868167d8de8b7f7",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-20T17:47:00Z"
+    }
+   ]
+  },
   {
    "id": 184,
    "date": "2026-12-20T11:51:45Z",
@@ -1823,7 +1852,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-19T10:28:00Z",
+   "last_update": "2026-12-20T11:25:00Z",
    "country": "United States",
    "tunnel": null,
    "types": [
@@ -1836,9 +1865,10 @@
    "headline": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
    "headline_original": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
    "translated": false,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "en",
+    "ko",
     "nl"
    ],
    "sources": [
@@ -1881,6 +1911,14 @@
      "outlet": "Drimble",
      "lang": "nl",
      "published": "2026-12-19T10:28:00Z"
+    },
+    {
+     "title": "[속보] 경주 명계터널 사고로 정체",
+     "title_en": null,
+     "url": "https://www.etoday.co.kr/news/view/2663257?trc=right_categori_news_estudio",
+     "outlet": "이투데이",
+     "lang": "ko",
+     "published": "2026-12-20T11:25:00Z"
     }
    ]
   },
@@ -4203,7 +4241,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-19T12:59:00Z",
+   "last_update": "2026-12-20T16:09:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -4308,6 +4346,14 @@
      "outlet": "网易",
      "lang": "zh",
      "published": "2026-12-19T12:59:00Z"
+    },
+    {
+     "title": "隧道内一辆运载稻谷的柴油货车起火，消防救援力量联动各单位紧急 ...",
+     "title_en": null,
+     "url": "https://www.163.com/v/video/VODMU4G97.html",
+     "outlet": "网易",
+     "lang": "zh",
+     "published": "2026-12-20T16:09:00Z"
     }
    ]
   },
