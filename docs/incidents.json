@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-21T07:45:41Z",
+ "generated": "2026-12-21T10:23:21Z",
  "incidents": [
+  {
+   "id": 206,
+   "date": "2026-12-21T01:09:00Z",
+   "last_update": "2026-12-21T01:09:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "\"A fire broke out while driving.\" A truck caught fire in a tunnel, filling it with smoke for about...",
+   "headline_original": "「走行中に火が出た」トンネル内でトラック燃える 充満した煙で約 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "「走行中に火が出た」トンネル内でトラック燃える 充満した煙で約 ...",
+     "title_en": "\"A fire broke out while driving.\" A truck caught fire in a tunnel, filling it with smoke for about...",
+     "url": "https://www.fnn.jp/articles/-/1175736",
+     "outlet": "FNNプライムオンライン",
+     "lang": "ja",
+     "published": "2026-12-21T01:09:00Z"
+    }
+   ]
+  },
   {
    "id": 188,
    "date": "2026-12-20T22:58:00Z",
@@ -222,6 +251,35 @@
    ]
   },
   {
+   "id": 203,
+   "date": "2026-12-20T17:14:00Z",
+   "last_update": "2026-12-20T17:14:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Japan: 34 people hospitalized after a fire in a tunnel in the west of the country",
+   "headline_original": "Japon : 34 personnes hospitalisées après un incendie dans un tunnel dans l'ouest du pays",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Japon : 34 personnes hospitalisées après un incendie dans un tunnel dans l'ouest du pays",
+     "title_en": "Japan: 34 people hospitalized after a fire in a tunnel in the west of the country",
+     "url": "https://french.news.cn/20261221/c13f1e1da20a4713b24ab660125a0d3d/c.html",
+     "outlet": "Xinhua - french.news.cn",
+     "lang": "fr",
+     "published": "2026-12-20T17:14:00Z"
+    }
+   ]
+  },
+  {
    "id": 196,
    "date": "2026-12-20T17:10:00Z",
    "last_update": "2026-12-20T17:10:00Z",
@@ -368,6 +426,35 @@
    ]
   },
   {
+   "id": 205,
+   "date": "2026-12-20T16:31:00Z",
+   "last_update": "2026-12-20T16:31:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Truck catches fire in tunnel, people inhale smoke... Approximately 40 people transported to hospital, Yamaguchi...",
+   "headline_original": "トンネル内でトラック炎上 煙吸うなど…およそ40人を搬送 山口 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル内でトラック炎上 煙吸うなど…およそ40人を搬送 山口 ...",
+     "title_en": "Truck catches fire in tunnel, people inhale smoke... Approximately 40 people transported to hospital, Yamaguchi...",
+     "url": "https://news.ntv.co.jp/category/society/671329073d114a368319b9e5fc5371ba",
+     "outlet": "日テレNEWS NNN",
+     "lang": "ja",
+     "published": "2026-12-20T16:31:00Z"
+    }
+   ]
+  },
+  {
    "id": 192,
    "date": "2026-12-20T16:02:00Z",
    "last_update": "2026-12-20T16:02:00Z",
@@ -399,7 +486,7 @@
   {
    "id": 187,
    "date": "2026-12-20T16:00:00Z",
-   "last_update": "2026-12-20T20:12:00Z",
+   "last_update": "2026-12-21T01:02:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -407,10 +494,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Vehicle fire in a tunnel on National Route 2, from the intersection after Tomi-Umi Community Center to the Tsukahara intersection...",
-   "headline_original": "トンネル内で車両火災 国道2号 富海公民館先交差点～塚原交差点が ...",
+   "headline": "【Breaking News】 60 people fall ill due to fire in national highway tunnel in Hofu City",
+   "headline_original": "【速報】防府市の国道トンネル火災で60人体調不良",
    "translated": true,
-   "source_count": 2,
+   "source_count": 6,
    "languages": [
     "ja"
    ],
@@ -424,12 +511,44 @@
      "published": "2026-12-20T16:00:00Z"
     },
     {
+     "title": "警察車両の赤色灯 - トンネルで車両火災、34人搬送 山口・防府の ...",
+     "title_en": "Red light on a police vehicle - Vehicle fire in a tunnel, 34 people transported to hospital in Hofu, Yamaguchi...",
+     "url": "https://www.nishinippon.co.jp/image/1115377/",
+     "outlet": "西日本新聞",
+     "lang": "ja",
+     "published": "2026-12-20T19:14:00Z"
+    },
+    {
+     "title": "防府 国道2号のトンネルで車両火災 約60人が体調不良",
+     "title_en": "Approximately 60 people fall ill due to a vehicle fire in a tunnel on National Route 2 in Hofu",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261221de95233",
+     "outlet": "news.web",
+     "lang": "ja",
+     "published": "2026-12-20T20:03:00Z"
+    },
+    {
      "title": "トンネル内で車両火災 国道2号 富海公民館先交差点〜塚原交差点が ...",
      "title_en": "Vehicle fire in a tunnel on National Route 2, from the intersection past Tomi-Umi Community Center to the Tsukahara intersection...",
      "url": "https://news.yahoo.co.jp/articles/3a4592841dfb4a06e75a19dd85fa5e453ab673bb",
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-20T20:12:00Z"
+    },
+    {
+     "title": "【速報】防府市の国道トンネル火災で60人体調不良",
+     "title_en": "【Breaking News】 60 people fall ill due to fire in national highway tunnel in Hofu City",
+     "url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/114706",
+     "outlet": "山口新聞 電子版",
+     "lang": "ja",
+     "published": "2026-12-20T22:30:00Z"
+    },
+    {
+     "title": "山口のトンネルで車両火災、34人が病院に搬送 防府・国道2号",
+     "title_en": "Vehicle fire in Yamaguchi tunnel, 34 people taken to hospital, Hofu, National Route 2",
+     "url": "https://mainichi.jp/articles/20261221/kyd/00m/040/019000c",
+     "outlet": "毎日新聞デジタル",
+     "lang": "ja",
+     "published": "2026-12-21T01:02:00Z"
     }
    ]
   },
@@ -488,6 +607,35 @@
      "url": "https://www.chugoku-np.co.jp/articles/-/943024",
      "outlet": "中国新聞デジタル",
      "lang": "ja",
+     "published": "2026-12-20T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "date": "2026-12-20T16:00:00Z",
+   "last_update": "2026-12-20T16:00:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "34 people sent to hospital due to tunnel fire in western Japan",
+   "headline_original": "34 people sent to hospital due to tunnel fire in western Japan",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "34 people sent to hospital due to tunnel fire in western Japan",
+     "title_en": null,
+     "url": "https://mainichi.jp/english/articles/20261221/p2a/00m/0na/011000c",
+     "outlet": "The Mainichi",
+     "lang": "en",
      "published": "2026-12-20T16:00:00Z"
     }
    ]
@@ -825,6 +973,35 @@
      "outlet": "메트로신문",
      "lang": "ko",
      "published": "2026-12-19T23:13:00Z"
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "date": "2026-12-19T08:45:00Z",
+   "last_update": "2026-12-19T08:45:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident with injuries at Maastunnelplein in Rotterdam",
+   "headline_original": "Ongeval met letsel op Maastunnelplein in Rotterdam",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Ongeval met letsel op Maastunnelplein in Rotterdam",
+     "title_en": "Accident with injuries at Maastunnelplein in Rotterdam",
+     "url": "https://alarmeringen.nl/zuid-holland/rotterdam-rijnmond/rotterdam/56260236/p2000-politie-naar-maastunnelplein-in-rotterdam-voor-ongeval-met-letsel.html",
+     "outlet": "Alarmeringen.nl",
+     "lang": "nl",
+     "published": "2026-12-19T08:45:00Z"
     }
    ]
   },
