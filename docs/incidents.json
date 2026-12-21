@@ -1,10 +1,135 @@
 {
- "generated": "2026-12-21T04:21:44Z",
+ "generated": "2026-12-21T07:45:41Z",
  "incidents": [
+  {
+   "id": 188,
+   "date": "2026-12-20T22:58:00Z",
+   "last_update": "2026-12-20T22:58:00Z",
+   "country": "Austria",
+   "tunnel": "Tauern Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Unfall auf schneeglatter A10 bei Zederhaus: Drei Fahrzeuge kollidieren nach Tauerntunnel",
+   "headline_original": "Unfall auf schneeglatter A10 bei Zederhaus: Drei Fahrzeuge kollidieren nach Tauerntunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Unfall auf schneeglatter A10 bei Zederhaus: Drei Fahrzeuge kollidieren nach Tauerntunnel",
+     "title_en": null,
+     "url": "https://www.salzburg24.at/news/salzburg/lungau/unfall-auf-schneeglatter-a10-bei-zederhaus-drei-fahrzeuge-kollidieren-nach-tauerntunnel-art-348562",
+     "outlet": "SALZBURG24",
+     "lang": "de",
+     "published": "2026-12-20T22:58:00Z"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "date": "2026-12-20T22:02:00Z",
+   "last_update": "2026-12-20T22:02:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "国道トンネルで車両火災 39人搬送",
+   "headline_original": "国道トンネルで車両火災 39人搬送",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "国道トンネルで車両火災 39人搬送",
+     "title_en": null,
+     "url": "https://news.yahoo.co.jp/pickup/6607061",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-20T22:02:00Z"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "date": "2026-12-20T21:26:00Z",
+   "last_update": "2026-12-20T21:26:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "トンネルで車両火災 20-30人搬送",
+   "headline_original": "トンネルで車両火災 20-30人搬送",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネルで車両火災 20-30人搬送",
+     "title_en": null,
+     "url": "https://news.yahoo.co.jp/pickup/6607060",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-20T21:26:00Z"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "date": "2026-12-20T17:56:00Z",
+   "last_update": "2026-12-20T21:00:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "トンネルで車両火災、34人搬送",
+   "headline_original": "トンネルで車両火災、34人搬送",
+   "translated": false,
+   "source_count": 2,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネルで車両火災、34人搬送 山口・防府の国道2号",
+     "title_en": null,
+     "url": "https://www.sanyonews.jp/article/2041900",
+     "outlet": "山陽新聞デジタル",
+     "lang": "ja",
+     "published": "2026-12-20T17:56:00Z"
+    },
+    {
+     "title": "トンネルで車両火災、34人搬送",
+     "title_en": null,
+     "url": "https://www.hokkoku.co.jp/articles/-/2328066",
+     "outlet": "北國新聞",
+     "lang": "ja",
+     "published": "2026-12-20T21:00:00Z"
+    }
+   ]
+  },
   {
    "id": 185,
    "date": "2026-12-20T17:47:00Z",
-   "last_update": "2026-12-20T17:47:00Z",
+   "last_update": "2026-12-20T21:23:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -15,7 +140,7 @@
    "headline": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
    "headline_original": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ja"
    ],
@@ -27,6 +152,247 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-20T17:47:00Z"
+    },
+    {
+     "title": "【交通情報】トンネル火災で山口・防府市の国道2号が通行止め ...",
+     "title_en": null,
+     "url": "https://news.ntv.co.jp/n/kry/category/society/krbabbf11e909143eba1f8a329f1542cb2",
+     "outlet": "日テレNEWS",
+     "lang": "ja",
+     "published": "2026-12-20T21:23:00Z"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "date": "2026-12-20T17:47:00Z",
+   "last_update": "2026-12-20T17:47:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "황령터널 전포방향, 28일부터 내년 2월까지 야간 부분 통제",
+   "headline_original": "황령터널 전포방향, 28일부터 내년 2월까지 야간 부분 통제",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "황령터널 전포방향, 28일부터 내년 2월까지 야간 부분 통제",
+     "title_en": null,
+     "url": "https://www.hcnnews.co.kr/news/articleView.html?idxno=60681",
+     "outlet": "hcnnews.co.kr",
+     "lang": "ko",
+     "published": "2026-12-20T17:47:00Z"
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "date": "2026-12-20T17:21:00Z",
+   "last_update": "2026-12-20T17:21:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "山口・防府の国道でトンネル火災、60人体調不良",
+   "headline_original": "山口・防府の国道でトンネル火災、60人体調不良",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "山口・防府の国道でトンネル火災、60人体調不良",
+     "title_en": null,
+     "url": "https://www.nikkei.com/article/DGXZQOUF215DC0R21C26A2000000/",
+     "outlet": "日本経済新聞",
+     "lang": "ja",
+     "published": "2026-12-20T17:21:00Z"
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "date": "2026-12-20T17:10:00Z",
+   "last_update": "2026-12-20T17:10:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "トンネル車両火災で34人搬送、山口",
+   "headline_original": "トンネル車両火災で34人搬送、山口",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル車両火災で34人搬送、山口",
+     "title_en": null,
+     "url": "https://www.nnn.co.jp/articles/-/849075",
+     "outlet": "日本海新聞 NetNihonkai",
+     "lang": "ja",
+     "published": "2026-12-20T17:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "date": "2026-12-20T17:04:00Z",
+   "last_update": "2026-12-20T17:04:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "トンネル火災60人体調不良 「トラック走行中に火が出た」と通報 ...",
+   "headline_original": "トンネル火災60人体調不良 「トラック走行中に火が出た」と通報 ...",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル火災60人体調不良 「トラック走行中に火が出た」と通報 ...",
+     "title_en": null,
+     "url": "https://www.sankei.com/article/20261221-25X62AQ5BVLW5JN5BY6KBENTMA/",
+     "outlet": "産経ニュース",
+     "lang": "ja",
+     "published": "2026-12-20T17:04:00Z"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "date": "2026-12-20T16:59:00Z",
+   "last_update": "2026-12-20T16:59:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "防府 国道2号のトンネルで車両火災 数十人が体調不良訴え",
+   "headline_original": "防府 国道2号のトンネルで車両火災 数十人が体調不良訴え",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "防府 国道2号のトンネルで車両火災 数十人が体調不良訴え",
+     "title_en": null,
+     "url": "https://news.web.nhk/newsweb/na/nd-20261221de95080",
+     "outlet": "news.web",
+     "lang": "ja",
+     "published": "2026-12-20T16:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "date": "2026-12-20T16:53:00Z",
+   "last_update": "2026-12-20T16:53:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "山口の国道トンネル火災で34人搬送と消防",
+   "headline_original": "山口の国道トンネル火災で34人搬送と消防",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "山口の国道トンネル火災で34人搬送と消防",
+     "title_en": null,
+     "url": "https://www.nnn.co.jp/articles/-/849062",
+     "outlet": "日本海新聞 NetNihonkai",
+     "lang": "ja",
+     "published": "2026-12-20T16:53:00Z"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "date": "2026-12-20T16:40:00Z",
+   "last_update": "2026-12-20T16:40:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "山口の国道トンネルで火災、60人体調不良",
+   "headline_original": "山口の国道トンネルで火災、60人体調不良",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "山口の国道トンネルで火災、60人体調不良",
+     "title_en": null,
+     "url": "https://www.excite.co.jp/news/article/Kyodo_1507619231349686616/",
+     "outlet": "エキサイト",
+     "lang": "ja",
+     "published": "2026-12-20T16:40:00Z"
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "date": "2026-12-20T16:02:00Z",
+   "last_update": "2026-12-20T16:02:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
+   "headline_original": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
+     "title_en": null,
+     "url": "https://news.web.nhk/newsweb/na/nd-20261221de95050",
+     "outlet": "news.web",
+     "lang": "ja",
+     "published": "2026-12-20T16:02:00Z"
     }
    ]
   },
@@ -64,6 +430,65 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-20T20:12:00Z"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "date": "2026-12-20T16:00:00Z",
+   "last_update": "2026-12-20T16:00:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "トンネルでトラック火災 約60人搬送 体調不良訴える 山口・防府市",
+   "headline_original": "トンネルでトラック火災 約60人搬送 体調不良訴える 山口・防府市",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネルでトラック火災 約60人搬送 体調不良訴える 山口・防府市",
+     "title_en": null,
+     "url": "https://www.fnn.jp/articles/-/1175619",
+     "outlet": "FNNプライムオンライン",
+     "lang": "ja",
+     "published": "2026-12-20T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "date": "2026-12-20T16:00:00Z",
+   "last_update": "2026-12-20T16:00:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "【事故】防府の国道2号トンネルでトラックから火 60人が体調不良 ...",
+   "headline_original": "【事故】防府の国道2号トンネルでトラックから火 60人が体調不良 ...",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【事故】防府の国道2号トンネルでトラックから火 60人が体調不良 ...",
+     "title_en": null,
+     "url": "https://www.chugoku-np.co.jp/articles/-/943024",
+     "outlet": "中国新聞デジタル",
+     "lang": "ja",
+     "published": "2026-12-20T16:00:00Z"
     }
    ]
   },
@@ -2864,7 +3289,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-17T15:12:00Z",
+   "last_update": "2026-12-20T10:58:00Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -2913,6 +3338,14 @@
      "outlet": "xeva Noticias",
      "lang": "es",
      "published": "2026-12-17T15:12:00Z"
+    },
+    {
+     "title": "一场事故之后，45座隧道同时\"体检\"：清单化台账查得出设施，查得出 ...",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1117581666_122938057",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-20T10:58:00Z"
     }
    ]
   },
