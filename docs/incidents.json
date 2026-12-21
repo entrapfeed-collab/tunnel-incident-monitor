@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:53:21Z",
+ "generated": "2026-12-21T04:21:44Z",
  "incidents": [
   {
    "id": 185,
@@ -27,6 +27,43 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-20T17:47:00Z"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "date": "2026-12-20T16:00:00Z",
+   "last_update": "2026-12-20T20:12:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Vehicle fire in a tunnel on National Route 2, from the intersection after Tomi-Umi Community Center to the Tsukahara intersection...",
+   "headline_original": "トンネル内で車両火災 国道2号 富海公民館先交差点～塚原交差点が ...",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル内で車両火災 国道2号 富海公民館先交差点～塚原交差点が ...",
+     "title_en": "Vehicle fire in a tunnel on National Route 2, from the intersection after Tomi-Umi Community Center to the Tsukahara intersection...",
+     "url": "https://newsdig.tbs.co.jp/articles/gallery/3170977",
+     "outlet": "TBS NEWS DIG",
+     "lang": "ja",
+     "published": "2026-12-20T16:00:00Z"
+    },
+    {
+     "title": "トンネル内で車両火災 国道2号 富海公民館先交差点〜塚原交差点が ...",
+     "title_en": "Vehicle fire in a tunnel on National Route 2, from the intersection past Tomi-Umi Community Center to the Tsukahara intersection...",
+     "url": "https://news.yahoo.co.jp/articles/3a4592841dfb4a06e75a19dd85fa5e453ab673bb",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-20T20:12:00Z"
     }
    ]
   },
@@ -534,6 +571,35 @@
      "outlet": "Alarmeringen.nl",
      "lang": "nl",
      "published": "2026-12-19T03:39:00Z"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "date": "2026-12-19T01:18:00Z",
+   "last_update": "2026-12-19T01:18:00Z",
+   "country": "Turkey",
+   "tunnel": "Northern Marmara Highway Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Frightening moments in the Northern Marmara Highway Tunnel: An evacuation announcement was made, and citizens abandoned their vehicles!",
+   "headline_original": "Kuzey Marmara Otoyolu Tüneli'nde korkutan anlar: Tahliye anonsu verildi, vatandaşlar aracını terk etti!",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Kuzey Marmara Otoyolu Tüneli'nde korkutan anlar: Tahliye anonsu verildi, vatandaşlar aracını terk etti!",
+     "title_en": "Frightening moments in the Northern Marmara Highway Tunnel: An evacuation announcement was made, and citizens abandoned their vehicles!",
+     "url": "https://video.haber7.com/video-galeri/387802-kuzey-marmara-otoyolu-tunelinde-korkutan-anlar-tahliye-anonsu-verildi-vatandaslar-aracini-terk-etti",
+     "outlet": "Haber 7 TV",
+     "lang": "tr",
+     "published": "2026-12-19T01:18:00Z"
     }
    ]
   },
