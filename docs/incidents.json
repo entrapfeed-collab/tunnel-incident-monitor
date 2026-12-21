@@ -1,6 +1,93 @@
 {
- "generated": "2026-12-21T16:08:18Z",
+ "generated": "2026-12-21T19:15:46Z",
  "incidents": [
+  {
+   "id": 228,
+   "date": "2026-12-21T09:58:00Z",
+   "last_update": "2026-12-21T09:58:00Z",
+   "country": "Switzerland",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Injured kitten in tunnel: \"Now we're hoping it can go home\"",
+   "headline_original": "Gattino ferito in galleria: «Ora la speranza è che possa tornare a casa»",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Gattino ferito in galleria: «Ora la speranza è che possa tornare a casa»",
+     "title_en": "Injured kitten in tunnel: \"Now we're hoping it can go home\"",
+     "url": "https://www.tio.ch/ticino/attualita/1969875/gattino-ferito-in-galleria-ora-la-speranza-e-che-possa-tornare-a-casa",
+     "outlet": "Ticinonline",
+     "lang": "it",
+     "published": "2026-12-21T09:58:00Z"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "date": "2026-12-21T09:36:00Z",
+   "last_update": "2026-12-21T09:36:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "\"When I opened the window, there was a burning smell.\" A vehicle in a tunnel in Hofu City, Yamaguchi Prefecture...",
+   "headline_original": "「窓を開けてたら焦げ臭かった」山口・防府市のトンネルで車両 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "「窓を開けてたら焦げ臭かった」山口・防府市のトンネルで車両 ...",
+     "title_en": "\"When I opened the window, there was a burning smell.\" A vehicle in a tunnel in Hofu City, Yamaguchi Prefecture...",
+     "url": "https://news.ntv.co.jp/n/kry/category/society/kr90d186301c634a87aed41327139b5e6a",
+     "outlet": "日テレNEWS",
+     "lang": "ja",
+     "published": "2026-12-21T09:36:00Z"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "date": "2026-12-21T09:18:00Z",
+   "last_update": "2026-12-21T09:18:00Z",
+   "country": "Australia",
+   "tunnel": "Tai Lam Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Watch This | Private car catches fire in Tai Lam Tunnel, smoke fills tunnel",
+   "headline_original": "Watch This | Private car catches fire in Tai Lam Tunnel, smoke fills tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Watch This | Private car catches fire in Tai Lam Tunnel, smoke fills tunnel",
+     "title_en": null,
+     "url": "https://english.dotdotnews.com/a/202612/21/AP6b28d23ee4b076e7d5737a9f.html",
+     "outlet": "english.dotdotnews",
+     "lang": "en",
+     "published": "2026-12-21T09:18:00Z"
+    }
+   ]
+  },
   {
    "id": 217,
    "date": "2026-12-21T07:51:00Z",
@@ -215,7 +302,7 @@
   {
    "id": 212,
    "date": "2026-12-21T02:00:00Z",
-   "last_update": "2026-12-21T02:00:00Z",
+   "last_update": "2026-12-21T06:54:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -223,10 +310,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Dozens fall ill, taken to hospital after tunnel fire in western Japan",
-   "headline_original": "Dozens fall ill, taken to hospital after tunnel fire in western Japan",
+   "headline": "34 people taken to hospital after tunnel fire in western Japan",
+   "headline_original": "34 people taken to hospital after tunnel fire in western Japan",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "en"
    ],
@@ -238,6 +325,14 @@
      "outlet": "Kyodo News+ on MSN",
      "lang": "en",
      "published": "2026-12-21T02:00:00Z"
+    },
+    {
+     "title": "34 people taken to hospital after tunnel fire in western Japan",
+     "title_en": null,
+     "url": "http://www.chinaview.cn/20261221/451315334a5243b0980659ddc8b59a20/c.html",
+     "outlet": "Xinhuanet",
+     "lang": "en",
+     "published": "2026-12-21T06:54:00Z"
     }
    ]
   },
@@ -296,6 +391,35 @@
      "outlet": "FNNプライムオンライン",
      "lang": "ja",
      "published": "2026-12-21T01:09:00Z"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "date": "2026-12-20T23:52:00Z",
+   "last_update": "2026-12-20T23:52:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Dozens injured after a fire breaks out in a tunnel in western Japan",
+   "headline_original": "إصابة العشرات إثر نشوب حريق في نفق غربي اليابان",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ar"
+   ],
+   "sources": [
+    {
+     "title": "إصابة العشرات إثر نشوب حريق في نفق غربي اليابان",
+     "title_en": "Dozens injured after a fire breaks out in a tunnel in western Japan",
+     "url": "https://www.rosaelyoussef.com/1465968",
+     "outlet": "روز اليوسف",
+     "lang": "ar",
+     "published": "2026-12-20T23:52:00Z"
     }
    ]
   },
