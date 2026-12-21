@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-21T13:30:48Z",
+ "generated": "2026-12-21T16:08:18Z",
  "incidents": [
+  {
+   "id": 217,
+   "date": "2026-12-21T07:51:00Z",
+   "last_update": "2026-12-21T07:51:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria San Giovanni",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Messina ring road: crash into guardrail before the San Giovanni tunnel – no injuries but traffic in chaos",
+   "headline_original": "Tangenziale di Messina, schianto contro il guardrail prima della galleria San Giovanni: nessun ferito ma traffico in tilt",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Tangenziale di Messina, schianto contro il guardrail prima della galleria San Giovanni: nessun ferito ma traffico in tilt",
+     "title_en": "Messina ring road: crash into guardrail before the San Giovanni tunnel – no injuries but traffic in chaos",
+     "url": "https://messina.gazzettadelsud.it/articoli/cronaca/2026/12/21/tangenziale-di-messina-schianto-contro-il-guardrail-prima-della-galleria-san-giovanni-nessun-ferito-ma-traffico-in-tilt-efe7190f-f6c6-436c-8b9f-60e8332da450/",
+     "outlet": "Gazzetta del Sud - Messina",
+     "lang": "it",
+     "published": "2026-12-21T07:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "date": "2026-12-21T05:05:00Z",
+   "last_update": "2026-12-21T05:05:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "39 people transported due to tunnel fire, screams heard",
+   "headline_original": "トンネル火災で39人搬送 叫び声も",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル火災で39人搬送 叫び声も",
+     "title_en": "39 people transported due to tunnel fire, screams heard",
+     "url": "https://news.yahoo.co.jp/pickup/6607109",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-21T05:05:00Z"
+    }
+   ]
+  },
   {
    "id": 215,
    "date": "2026-12-21T04:30:00Z",
@@ -56,6 +114,35 @@
      "outlet": "FNNプライムオンライン",
      "lang": "ja",
      "published": "2026-12-21T02:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "date": "2026-12-21T02:42:00Z",
+   "last_update": "2026-12-21T02:42:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "【Breaking News】 A total of 39 people transported and firefighters at the scene of the tunnel fire in Yamaguchi",
+   "headline_original": "【速報】山口のトンネル火災で搬送は計39人と消防",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【速報】山口のトンネル火災で搬送は計39人と消防",
+     "title_en": "【Breaking News】 A total of 39 people transported and firefighters at the scene of the tunnel fire in Yamaguchi",
+     "url": "https://www.47news.jp/15413073.html",
+     "outlet": "47NEWS",
+     "lang": "ja",
+     "published": "2026-12-21T02:42:00Z"
     }
    ]
   },
@@ -242,6 +329,64 @@
    ]
   },
   {
+   "id": 219,
+   "date": "2026-12-20T23:02:00Z",
+   "last_update": "2026-12-20T23:02:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A vehicle fire occurred in the \"Hofu No. 3 Tunnel\" = 3:41 p.m. on the 21st, Yamaguchi Prefecture...",
+   "headline_original": "車両火災があった「防府第3トンネル」＝21日午後3時41分、山口県 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "車両火災があった「防府第3トンネル」＝21日午後3時41分、山口県 ...",
+     "title_en": "A vehicle fire occurred in the \"Hofu No. 3 Tunnel\" = 3:41 p.m. on the 21st, Yamaguchi Prefecture...",
+     "url": "https://www.nishinippon.co.jp/image/1115342/",
+     "outlet": "西日本新聞",
+     "lang": "ja",
+     "published": "2026-12-20T23:02:00Z"
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "date": "2026-12-20T23:00:00Z",
+   "last_update": "2026-12-20T23:00:00Z",
+   "country": "France",
+   "tunnel": null,
+   "types": [
+    "flood"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Under the Dome - Season 2, Episode 6: The Tunnel",
+   "headline_original": "Under the Dome - Saison 2Épisode 6 : Le tunnel",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Under the Dome - Saison 2Épisode 6 : Le tunnel",
+     "title_en": "Under the Dome - Season 2, Episode 6: The Tunnel",
+     "url": "https://tvmag.lefigaro.fr/programme-tv/programme/under-the-dome-f936325800",
+     "outlet": "Le Figaro",
+     "lang": "fr",
+     "published": "2026-12-20T23:00:00Z"
+    }
+   ]
+  },
+  {
    "id": 188,
    "date": "2026-12-20T22:58:00Z",
    "last_update": "2026-12-20T22:58:00Z",
@@ -268,6 +413,35 @@
      "outlet": "SALZBURG24",
      "lang": "de",
      "published": "2026-12-20T22:58:00Z"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "date": "2026-12-20T22:33:00Z",
+   "last_update": "2026-12-20T22:33:00Z",
+   "country": "India",
+   "tunnel": null,
+   "types": [
+    "collapse"
+   ],
+   "dead": 43,
+   "injured": 47,
+   "headline": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
+   "headline_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
+     "title_en": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
+     "url": "https://peoplesupdate.com/sudan-gold-mine-accident-202136",
+     "outlet": "पीपुल्स अपडेट",
+     "lang": "hi",
+     "published": "2026-12-20T22:33:00Z"
     }
    ]
   },
@@ -884,7 +1058,7 @@
   {
    "id": 204,
    "date": "2026-12-20T16:00:00Z",
-   "last_update": "2026-12-20T16:00:00Z",
+   "last_update": "2026-12-20T23:15:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -895,7 +1069,7 @@
    "headline": "34 people sent to hospital due to tunnel fire in western Japan",
    "headline_original": "34 people sent to hospital due to tunnel fire in western Japan",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "en"
    ],
@@ -907,6 +1081,14 @@
      "outlet": "The Mainichi",
      "lang": "en",
      "published": "2026-12-20T16:00:00Z"
+    },
+    {
+     "title": "34 people sent to hospital due to a tunnel fire in western Japan",
+     "title_en": null,
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/34-people-sent-to-hospital-due-to-a-tunnel-fire-in-western-japan",
+     "outlet": "The Star",
+     "lang": "en",
+     "published": "2026-12-20T23:15:00Z"
     }
    ]
   },
@@ -999,6 +1181,37 @@
    ]
   },
   {
+   "id": 218,
+   "date": "2026-12-20T04:09:00Z",
+   "last_update": "2026-12-20T04:09:00Z",
+   "country": "Hong Kong",
+   "tunnel": "Dushu Lake Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Smoke Incursion: A Race Against Time | Multiple Departments in the Industrial Park Conduct a Realistic Emergency Drill for a Fire in the Dushu Lake Tunnel",
+   "headline_original": "浓烟来袭 生死时速 | 园区多部门开展独墅湖隧道火灾实战化应急演练",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "浓烟来袭 生死时速 | 园区多部门开展独墅湖隧道火灾实战化应急演练",
+     "title_en": "Smoke Incursion: A Race Against Time | Multiple Departments in the Industrial Park Conduct a Realistic Emergency Drill for a Fire in the Dushu Lake Tunnel",
+     "url": "https://www.sohu.com/a/1117405078_121106832",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-20T04:09:00Z"
+    }
+   ]
+  },
+  {
    "id": 177,
    "date": "2026-12-20T04:06:00Z",
    "last_update": "2026-12-20T04:06:00Z",
@@ -1053,6 +1266,35 @@
      "outlet": "TuLodz.pl",
      "lang": "pl",
      "published": "2026-12-20T03:07:00Z"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "date": "2026-12-20T01:33:00Z",
+   "last_update": "2026-12-20T01:33:00Z",
+   "country": "Austria",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "No: New HLFA 3 with tunnel equipment for the Pöchlarn fire department",
+   "headline_original": "Nö: Neues HLFA 3 mit Tunnelausrüstung für die Feuerwehr Pöchlarn",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Nö: Neues HLFA 3 mit Tunnelausrüstung für die Feuerwehr Pöchlarn",
+     "title_en": "No: New HLFA 3 with tunnel equipment for the Pöchlarn fire department",
+     "url": "https://www.fireworld.at/2026/12/20/noe-neues-hlfa-3-mit-tunnelausruestung-fuer-die-feuerwehr-poechlarn/",
+     "outlet": "Fireworld.at",
+     "lang": "de",
+     "published": "2026-12-20T01:33:00Z"
     }
    ]
   },
@@ -1447,6 +1689,35 @@
    ]
   },
   {
+   "id": 220,
+   "date": "2026-12-19T01:31:00Z",
+   "last_update": "2026-12-19T01:31:00Z",
+   "country": "Germany",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "80-year-old Carinthian turns around on the South Freeway and drives into a tunnel",
+   "headline_original": "80-jähriger Kärntner dreht auf Südautobahn um und fährt in Tunnel",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "80-jähriger Kärntner dreht auf Südautobahn um und fährt in Tunnel",
+     "title_en": "80-year-old Carinthian turns around on the South Freeway and drives into a tunnel",
+     "url": "https://www.diepresse.com/41564752/80-jaehriger-kaerntner-dreht-auf-suedautobahn-um-und-faehrt-in-tunnel",
+     "outlet": "Die Presse",
+     "lang": "de",
+     "published": "2026-12-19T01:31:00Z"
+    }
+   ]
+  },
+  {
    "id": 186,
    "date": "2026-12-19T01:18:00Z",
    "last_update": "2026-12-19T01:18:00Z",
@@ -1606,17 +1877,18 @@
    "id": 162,
    "date": "2026-12-18T16:00:00Z",
    "last_update": "2026-12-19T01:24:00Z",
-   "country": "Italy",
+   "country": "Austria",
    "tunnel": "Galleria Piumogna",
    "types": [
-    "crash"
+    "crash",
+    "other"
    ],
    "dead": null,
    "injured": null,
    "headline": "Accident in the Piumogna tunnel",
    "headline_original": "Incidente nella galleria della Piumogna",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "de",
     "it"
@@ -1629,6 +1901,14 @@
      "outlet": "laRegione",
      "lang": "it",
      "published": "2026-12-18T16:00:00Z"
+    },
+    {
+     "title": "Kärntner drehte auf A2 um und fuhr in Tunnel",
+     "title_en": "Carinthian turned around on the A2 and drove into a tunnel",
+     "url": "https://www.msn.com/de-at/autos/allgemein/k%C3%A4rntner-drehte-auf-a2-um-und-fuhr-in-tunnel/ar-AA2jUwFT",
+     "outlet": "Microsoft via MSN",
+     "lang": "de",
+     "published": "2026-12-19T00:20:31Z"
     },
     {
      "title": "80-jähriger Kärntner drehte auf A2 um und fuhr in Tunnel",
@@ -3736,12 +4016,13 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-20T10:58:00Z",
+   "last_update": "2026-12-21T00:25:00Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
     "fire",
-    "crash"
+    "crash",
+    "drill"
    ],
    "dead": 26,
    "injured": 10,
@@ -3793,6 +4074,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-20T10:58:00Z"
+    },
+    {
+     "title": "凉山州开展公路隧道综合应急演练",
+     "title_en": "Liangshan Prefecture Conducts Comprehensive Emergency Drill for Highway Tunnels",
+     "url": "https://www.sohu.com/a/1117928287_121106884",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-21T00:25:00Z"
     }
    ]
   },
