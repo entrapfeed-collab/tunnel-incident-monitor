@@ -1,6 +1,188 @@
 {
- "generated": "2026-12-21T10:23:21Z",
+ "generated": "2026-12-21T13:30:48Z",
  "incidents": [
+  {
+   "id": 215,
+   "date": "2026-12-21T04:30:00Z",
+   "last_update": "2026-12-21T04:30:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "トンネル内でトラックから出火 39人が体調不良訴え 山口・防府",
+   "headline_original": "トンネル内でトラックから出火 39人が体調不良訴え 山口・防府",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル内でトラックから出火 39人が体調不良訴え 山口・防府",
+     "title_en": null,
+     "url": "https://www.asahi.com/articles/ASVDP3HP3VDPTIPE01FM.html",
+     "outlet": "朝日新聞デジタル",
+     "lang": "ja",
+     "published": "2026-12-21T04:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "date": "2026-12-21T02:45:00Z",
+   "last_update": "2026-12-21T02:45:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "トンネル火災で煙充満、約60人が体調不良 39人搬送 トラック荷台 ...",
+   "headline_original": "トンネル火災で煙充満、約60人が体調不良 39人搬送 トラック荷台 ...",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル火災で煙充満、約60人が体調不良 39人搬送 トラック荷台 ...",
+     "title_en": null,
+     "url": "https://www.fnn.jp/articles/-/1175967",
+     "outlet": "FNNプライムオンライン",
+     "lang": "ja",
+     "published": "2026-12-21T02:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "date": "2026-12-21T02:39:00Z",
+   "last_update": "2026-12-21T02:55:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "山口トンネル火災39人搬送 「助けて」女性の声",
+   "headline_original": "山口トンネル火災39人搬送 「助けて」女性の声",
+   "translated": false,
+   "source_count": 2,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "山口トンネル火災39人搬送 「助けて」女性の声",
+     "title_en": null,
+     "url": "https://news.yahoo.co.jp/articles/0b7849ff9a2de23ae2dbb370b7e272b62e9f86ce",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-21T02:39:00Z"
+    },
+    {
+     "title": "山口トンネル火災39人搬送 「助けて」女性の声最新の社会ニュース ...",
+     "title_en": null,
+     "url": "https://abema.tv/video/episode/89-42_s0_p556811",
+     "outlet": "ABEMA",
+     "lang": "ja",
+     "published": "2026-12-21T02:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": 207,
+   "date": "2026-12-21T02:04:00Z",
+   "last_update": "2026-12-21T02:04:00Z",
+   "country": "France",
+   "tunnel": "Tunnel Toulon",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Un poids lourd en feu dans le tunnel de Toulon, la circulation totalement interrompue",
+   "headline_original": "Un poids lourd en feu dans le tunnel de Toulon, la circulation totalement interrompue",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Un poids lourd en feu dans le tunnel de Toulon, la circulation totalement interrompue",
+     "title_en": null,
+     "url": "https://www.msn.com/fr-fr/actualite/other/un-poids-lourd-en-feu-dans-le-tunnel-de-toulon-la-circulation-totalement-interrompue/ar-AA2k2p1N",
+     "outlet": "Var Actu via MSN",
+     "lang": "fr",
+     "published": "2026-12-21T02:04:00Z"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "date": "2026-12-21T02:00:00Z",
+   "last_update": "2026-12-21T02:00:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Dozens fall ill, taken to hospital after tunnel fire in western Japan",
+   "headline_original": "Dozens fall ill, taken to hospital after tunnel fire in western Japan",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Dozens fall ill, taken to hospital after tunnel fire in western Japan",
+     "title_en": null,
+     "url": "https://www.msn.com/en-xl/news/news/dozens-fall-ill-taken-to-hospital-after-tunnel-fire-in-western-japan/ar-AA2k2rQq",
+     "outlet": "Kyodo News+ on MSN",
+     "lang": "en",
+     "published": "2026-12-21T02:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 209,
+   "date": "2026-12-21T01:22:00Z",
+   "last_update": "2026-12-21T01:22:00Z",
+   "country": "United Kingdom",
+   "tunnel": "Euston Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Euston tunnel hits halfway mark as HS2 reset enters final stretch",
+   "headline_original": "Euston tunnel hits halfway mark as HS2 reset enters final stretch",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Euston tunnel hits halfway mark as HS2 reset enters final stretch",
+     "title_en": null,
+     "url": "https://www.theconstructionindex.co.uk/news/view/euston-tunnel-hits-halfway-mark-as-hs2-reset-enters-final-stretch",
+     "outlet": "The Construction Index",
+     "lang": "en",
+     "published": "2026-12-21T01:22:00Z"
+    }
+   ]
+  },
   {
    "id": 206,
    "date": "2026-12-21T01:09:00Z",
@@ -27,6 +209,35 @@
      "outlet": "FNNプライムオンライン",
      "lang": "ja",
      "published": "2026-12-21T01:09:00Z"
+    }
+   ]
+  },
+  {
+   "id": 208,
+   "date": "2026-12-20T23:46:00Z",
+   "last_update": "2026-12-20T23:46:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "老朽化インフラの維持管理・DXを推進、初開催「第1回 トンネル ...",
+   "headline_original": "老朽化インフラの維持管理・DXを推進、初開催「第1回 トンネル ...",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "老朽化インフラの維持管理・DXを推進、初開催「第1回 トンネル ...",
+     "title_en": null,
+     "url": "https://www.jiji.com/jc/article?k=000000324.000016501&g=prt",
+     "outlet": "時事ドットコム",
+     "lang": "ja",
+     "published": "2026-12-20T23:46:00Z"
     }
    ]
   },
@@ -86,6 +297,36 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-20T22:02:00Z"
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "date": "2026-12-20T21:46:00Z",
+   "last_update": "2026-12-20T21:46:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "山口のトンネル火災で搬送は計39人と消防",
+   "headline_original": "山口のトンネル火災で搬送は計39人と消防",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "山口のトンネル火災で搬送は計39人と消防",
+     "title_en": null,
+     "url": "https://www.sanin-chuo.co.jp/articles/-/1139072",
+     "outlet": "山陰中央新報デジタル",
+     "lang": "ja",
+     "published": "2026-12-20T21:46:00Z"
     }
    ]
   },
@@ -218,6 +459,35 @@
      "outlet": "hcnnews.co.kr",
      "lang": "ko",
      "published": "2026-12-20T17:47:00Z"
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "date": "2026-12-20T17:39:00Z",
+   "last_update": "2026-12-20T17:39:00Z",
+   "country": "Russia",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "В Японии 39 человек госпитализированы из-за пожара в тоннеле",
+   "headline_original": "В Японии 39 человек госпитализированы из-за пожара в тоннеле",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ru"
+   ],
+   "sources": [
+    {
+     "title": "В Японии 39 человек госпитализированы из-за пожара в тоннеле",
+     "title_en": null,
+     "url": "https://report.az/ru/drugie-strany/v-yaponii-39-chelovek-gospitalizirovany-iz-za-pozhara-v-tonnele",
+     "outlet": "Report.az",
+     "lang": "ru",
+     "published": "2026-12-20T17:39:00Z"
     }
    ]
   },
@@ -4917,7 +5187,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-20T16:09:00Z",
+   "last_update": "2026-12-20T19:24:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -5030,6 +5300,22 @@
      "outlet": "网易",
      "lang": "zh",
      "published": "2026-12-20T16:09:00Z"
+    },
+    {
+     "title": "【公路论坛】让隧道安全从“后知后觉”走向防患未然",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1117835701_121106869",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-20T19:14:00Z"
+    },
+    {
+     "title": "以练筑防 严查细改|冀享巴士开展隧道火灾应急演练和安全隐患排查",
+     "title_en": null,
+     "url": "https://feng.ifeng.com/c/8z2XVNUNrTv",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-20T19:24:00Z"
     }
    ]
   },
