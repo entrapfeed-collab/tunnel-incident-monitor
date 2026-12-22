@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-21T22:02:00Z",
+ "generated": "2026-12-22T01:31:42Z",
  "incidents": [
+  {
+   "id": 231,
+   "date": "2026-12-21T15:17:00Z",
+   "last_update": "2026-12-21T15:17:00Z",
+   "country": "Spain",
+   "tunnel": "Túnel Boquerón",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Van fire brought under control in the Boquerón 1 tunnel on the Caracas–La Guaira highway (+Images)",
+   "headline_original": "Controlado incendio de camioneta en el túnel Boquerón 1 de la autopista Caracas–La Guaira (+Imágenes)",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Controlado incendio de camioneta en el túnel Boquerón 1 de la autopista Caracas–La Guaira (+Imágenes)",
+     "title_en": "Van fire brought under control in the Boquerón 1 tunnel on the Caracas–La Guaira highway (+Images)",
+     "url": "https://www.laiguana.tv/articulos/1672351-controlado-incendio-de-camioneta-en-el-tunel-boqueron-1/",
+     "outlet": "laiguana",
+     "lang": "es",
+     "published": "2026-12-21T15:17:00Z"
+    }
+   ]
+  },
   {
    "id": 229,
    "date": "2026-12-21T12:00:00Z",
@@ -27,6 +56,35 @@
      "outlet": "cronacheancona",
      "lang": "it",
      "published": "2026-12-21T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "date": "2026-12-21T10:01:00Z",
+   "last_update": "2026-12-21T10:01:00Z",
+   "country": "Japan",
+   "tunnel": "Akiruno Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Ken-O Expressway] Large truck accident in the Akiruno Tunnel. Inner-loop lane restrictions...",
+   "headline_original": "【圏央道】あきる野トンネル内で大型トラック事故 内回り車線規制 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【圏央道】あきる野トンネル内で大型トラック事故 内回り車線規制 ...",
+     "title_en": "[Ken-O Expressway] Large truck accident in the Akiruno Tunnel. Inner-loop lane restrictions...",
+     "url": "https://www.chiba-tv.com/plus/detail/2026122344730",
+     "outlet": "チバテレ｜千葉テレビ放送株式会社",
+     "lang": "ja",
+     "published": "2026-12-21T10:01:00Z"
     }
    ]
   },
@@ -331,7 +389,7 @@
   {
    "id": 212,
    "date": "2026-12-21T02:00:00Z",
-   "last_update": "2026-12-21T06:54:00Z",
+   "last_update": "2026-12-21T16:00:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -342,9 +400,10 @@
    "headline": "34 people taken to hospital after tunnel fire in western Japan",
    "headline_original": "34 people taken to hospital after tunnel fire in western Japan",
    "translated": false,
-   "source_count": 2,
+   "source_count": 4,
    "languages": [
-    "en"
+    "en",
+    "ja"
    ],
    "sources": [
     {
@@ -362,6 +421,22 @@
      "outlet": "Xinhuanet",
      "lang": "en",
      "published": "2026-12-21T06:54:00Z"
+    },
+    {
+     "title": "トラック火災 39人病院搬送 山口のトンネル",
+     "title_en": "39 people taken to hospital after truck fire in Yamaguchi tunnel",
+     "url": "https://www.gifu-np.co.jp/articles/-/822361",
+     "outlet": "岐阜新聞Web",
+     "lang": "ja",
+     "published": "2026-12-21T07:01:00Z"
+    },
+    {
+     "title": "Dozens fall ill, taken to hospital, after tunnel fire in western Japan",
+     "title_en": null,
+     "url": "https://mainichi.jp/english/articles/20261222/p2g/00m/0na/002000c",
+     "outlet": "The Mainichi",
+     "lang": "en",
+     "published": "2026-12-21T16:00:00Z"
     }
    ]
   },
@@ -1025,7 +1100,7 @@
   {
    "id": 205,
    "date": "2026-12-20T16:31:00Z",
-   "last_update": "2026-12-20T16:31:00Z",
+   "last_update": "2026-12-21T16:00:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -1033,10 +1108,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Truck catches fire in tunnel, people inhale smoke... Approximately 40 people transported to hospital, Yamaguchi...",
-   "headline_original": "トンネル内でトラック炎上 煙吸うなど…およそ40人を搬送 山口 ...",
+   "headline": "Truck fire in a tunnel in Hofu City results in 39 people being transported to hospital, smoke fills tunnel, and approximately 60 people feel unwell",
+   "headline_original": "防府市のトンネルでトラック火災39人搬送煙が充満、約60人体調不良",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ja"
    ],
@@ -1048,6 +1123,14 @@
      "outlet": "日テレNEWS NNN",
      "lang": "ja",
      "published": "2026-12-20T16:31:00Z"
+    },
+    {
+     "title": "防府市のトンネルでトラック火災39人搬送煙が充満、約60人体調不良",
+     "title_en": "Truck fire in a tunnel in Hofu City results in 39 people being transported to hospital, smoke fills tunnel, and approximately 60 people feel unwell",
+     "url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/114739",
+     "outlet": "山口新聞 電子版",
+     "lang": "ja",
+     "published": "2026-12-21T16:00:00Z"
     }
    ]
   },
