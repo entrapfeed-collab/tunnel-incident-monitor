@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-22T01:31:42Z",
+ "generated": "2026-12-22T04:14:26Z",
  "incidents": [
+  {
+   "id": 232,
+   "date": "2026-12-21T20:05:00Z",
+   "last_update": "2026-12-21T20:05:00Z",
+   "country": "Japan",
+   "tunnel": "National Highway Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "National Highway Tunnel: \"Fire while driving\" Visibility impaired by smoke. Screams of \"Help!\" 39 people...",
+   "headline_original": "国道トンネル「走行中に火」煙で視界悪化 「助けて」悲鳴も 39人が ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "国道トンネル「走行中に火」煙で視界悪化 「助けて」悲鳴も 39人が ...",
+     "title_en": "National Highway Tunnel: \"Fire while driving\" Visibility impaired by smoke. Screams of \"Help!\" 39 people...",
+     "url": "https://news.yahoo.co.jp/articles/120b12d10d753c572f9611518c3bfae93ef7bf64",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-21T20:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "date": "2026-12-21T20:05:00Z",
+   "last_update": "2026-12-21T20:05:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "62 people fall ill... Large truck catches fire in national highway tunnel. The fire started in the cargo area...",
+   "headline_original": "62人体調不良…国道トンネルで大型トラック火事 火が出たのは荷台 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "62人体調不良…国道トンネルで大型トラック火事 火が出たのは荷台 ...",
+     "title_en": "62 people fall ill... Large truck catches fire in national highway tunnel. The fire started in the cargo area...",
+     "url": "https://news.yahoo.co.jp/articles/f7ae7f07e44ae7d3be3cc5a554ac33faea464706",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-21T20:05:00Z"
+    }
+   ]
+  },
   {
    "id": 231,
    "date": "2026-12-21T15:17:00Z",
@@ -27,6 +85,35 @@
      "outlet": "laiguana",
      "lang": "es",
      "published": "2026-12-21T15:17:00Z"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "date": "2026-12-21T14:20:00Z",
+   "last_update": "2026-12-21T14:20:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Tunnel fire in Hofu City, doctors at the hospital where the injured were taken are struggling to cope... \"It was scary...\"",
+   "headline_original": "防府市のトンネル火災、搬送先の医師ら対応に追われる…「怖かっ ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "防府市のトンネル火災、搬送先の医師ら対応に追われる…「怖かっ ...",
+     "title_en": "Tunnel fire in Hofu City, doctors at the hospital where the injured were taken are struggling to cope... \"It was scary...\"",
+     "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261222-GYS1T00076/",
+     "outlet": "読売新聞オンライン",
+     "lang": "ja",
+     "published": "2026-12-21T14:20:00Z"
     }
    ]
   },
@@ -925,7 +1012,7 @@
   {
    "id": 203,
    "date": "2026-12-20T17:14:00Z",
-   "last_update": "2026-12-20T17:14:00Z",
+   "last_update": "2026-12-21T03:45:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -933,11 +1020,12 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Japan: 34 people hospitalized after a fire in a tunnel in the west of the country",
-   "headline_original": "Japon : 34 personnes hospitalisées après un incendie dans un tunnel dans l'ouest du pays",
-   "translated": true,
-   "source_count": 1,
+   "headline": "In Japan, 39 people hospitalized after a truck caught fire in a tunnel",
+   "headline_original": "In Japan, 39 people hospitalized after a truck caught fire in a tunnel",
+   "translated": false,
+   "source_count": 2,
    "languages": [
+    "en",
     "fr"
    ],
    "sources": [
@@ -948,6 +1036,14 @@
      "outlet": "Xinhua - french.news.cn",
      "lang": "fr",
      "published": "2026-12-20T17:14:00Z"
+    },
+    {
+     "title": "In Japan, 39 people hospitalized after a truck caught fire in a tunnel",
+     "title_en": null,
+     "url": "https://1news.az/en/news/20261221154505679-In-Japan-39-people-hospitalized-after-a-truck-caught-fire-in-a-tunnel",
+     "outlet": "1news.az",
+     "lang": "en",
+     "published": "2026-12-21T03:45:00Z"
     }
    ]
   },
@@ -3323,9 +3419,9 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-20T11:25:00Z",
+   "last_update": "2026-12-21T16:00:00Z",
    "country": "United States",
-   "tunnel": null,
+   "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
     "fire",
     "explosion",
@@ -3333,10 +3429,10 @@
    ],
    "dead": 36,
    "injured": null,
-   "headline": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
-   "headline_original": "Iglesias, a collision in the tunnel causes traffic to stall on the 130.",
+   "headline": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
+   "headline_original": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
    "translated": false,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "en",
     "ko",
@@ -3390,6 +3486,14 @@
      "outlet": "이투데이",
      "lang": "ko",
      "published": "2026-12-20T11:25:00Z"
+    },
+    {
+     "title": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
+     "title_en": null,
+     "url": "https://www.sweetwaternow.com/man-charged-after-i-80-tunnel-crash-deaths-enters-not-guilty-pleas/",
+     "outlet": "SweetwaterNOW",
+     "lang": "en",
+     "published": "2026-12-21T16:00:00Z"
     }
    ]
   },
