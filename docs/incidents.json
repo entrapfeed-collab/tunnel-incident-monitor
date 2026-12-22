@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-22T16:09:13Z",
+ "generated": "2026-12-22T19:21:17Z",
  "incidents": [
+  {
+   "id": 246,
+   "date": "2026-12-22T08:20:00Z",
+   "last_update": "2026-12-22T08:20:00Z",
+   "country": "Netherlands",
+   "tunnel": "IJ Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Fatbiker in IJtunnel, bus driver and police car intervene",
+   "headline_original": "Fatbiker in IJtunnel, buschauffeur en politieauto grijpen in",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Fatbiker in IJtunnel, buschauffeur en politieauto grijpen in",
+     "title_en": "Fatbiker in IJtunnel, bus driver and police car intervene",
+     "url": "https://www.nhnieuws.nl/nieuws/366798/fatbiker-in-ijtunnel-buschauffeur-en-politieauto-grijpen-in",
+     "outlet": "NH Nieuws",
+     "lang": "nl",
+     "published": "2026-12-22T08:20:00Z"
+    }
+   ]
+  },
   {
    "id": 244,
    "date": "2026-12-22T06:51:00Z",
@@ -84,6 +113,35 @@
      "url": "https://www.casertanews.it/cronaca/incidente-stradale/tamponamenti-variante-zona-industriale-galleria-reggia-caserta-traffico.html",
      "outlet": "CasertaNews",
      "lang": "it",
+     "published": "2026-12-22T01:48:00Z"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "date": "2026-12-22T01:48:00Z",
+   "last_update": "2026-12-22T01:48:00Z",
+   "country": "India",
+   "tunnel": "Zojila Tunnel",
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Heavy snowfall blocks Leh highway, stranded passengers demand evacuation through under-construction Zojila tunnel",
+   "headline_original": "Heavy snowfall blocks Leh highway, stranded passengers demand evacuation through under-construction Zojila tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Heavy snowfall blocks Leh highway, stranded passengers demand evacuation through under-construction Zojila tunnel",
+     "title_en": null,
+     "url": "https://www.socialnews.xyz/2026/12/22/heavy-snowfall-blocks-leh-highway-stranded-passengers-demand-evacuation-through-under-construction-zojila-tunnel/",
+     "outlet": "Social News XYZ",
+     "lang": "en",
      "published": "2026-12-22T01:48:00Z"
     }
    ]
@@ -3830,13 +3888,14 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-22T06:59:00Z",
+   "last_update": "2026-12-22T08:17:29Z",
    "country": "United States",
    "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
     "fire",
     "explosion",
     "crash",
+    "flood",
     "other"
    ],
    "dead": 36,
@@ -3922,6 +3981,14 @@
      "outlet": "Bring Me The News",
      "lang": "en",
      "published": "2026-12-22T06:59:00Z"
+    },
+    {
+     "title": "Baby fish in a hidden tunnel sewer",
+     "title_en": null,
+     "url": "https://www.msn.com/en-au/news/other/baby-fish-in-a-hidden-tunnel-sewer/vi-AA2k8BID",
+     "outlet": "Bass Fishing Productions on MSN",
+     "lang": "en",
+     "published": "2026-12-22T08:17:29Z"
     }
    ]
   },
