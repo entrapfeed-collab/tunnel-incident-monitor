@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-22T10:12:46Z",
+ "generated": "2026-12-22T13:26:11Z",
  "incidents": [
+  {
+   "id": 239,
+   "date": "2026-12-22T03:27:00Z",
+   "last_update": "2026-12-22T03:27:00Z",
+   "country": "Switzerland",
+   "tunnel": "Galleria Variante",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Caserta, pile-up in the Variante tunnel: traffic at a standstill and ambulances on the scene",
+   "headline_original": "Caserta, tamponamento a catena nella galleria della Variante: traffico in tilt e ambulanze sul posto",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Caserta, tamponamento a catena nella galleria della Variante: traffico in tilt e ambulanze sul posto",
+     "title_en": "Caserta, pile-up in the Variante tunnel: traffic at a standstill and ambulances on the scene",
+     "url": "https://casertaweb.com/notizie/caserta-tamponamento-a-catena-nella-galleria-della-variante-traffico-in-tilt-e-ambulanze-sul-posto/",
+     "outlet": "Caserta Web",
+     "lang": "it",
+     "published": "2026-12-22T03:27:00Z"
+    }
+   ]
+  },
   {
    "id": 237,
    "date": "2026-12-22T01:48:00Z",
@@ -27,6 +56,35 @@
      "outlet": "CasertaNews",
      "lang": "it",
      "published": "2026-12-22T01:48:00Z"
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "date": "2026-12-22T00:30:00Z",
+   "last_update": "2026-12-22T00:30:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "TWO ACCIDENTS IN A FEW MINUTES. MAJOR PILEUP IN THE REGGIA TUNNEL",
+   "headline_original": "DUE INCIDENTI IN POCHI MINUTI. MAXI TAMPONAMENTO NELLA GALLERIA REGGIA",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "DUE INCIDENTI IN POCHI MINUTI. MAXI TAMPONAMENTO NELLA GALLERIA REGGIA",
+     "title_en": "TWO ACCIDENTS IN A FEW MINUTES. MAJOR PILEUP IN THE REGGIA TUNNEL",
+     "url": "https://www.casertakeste.it/due-incidenti-in-pochi-minuti-maxi-tamponamento-nella-galleria-reggia/",
+     "outlet": "Caserta Kest'è",
+     "lang": "it",
+     "published": "2026-12-22T00:30:00Z"
     }
    ]
   },
