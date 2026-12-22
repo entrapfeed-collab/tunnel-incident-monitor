@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-22T13:26:11Z",
+ "generated": "2026-12-22T16:09:13Z",
  "incidents": [
+  {
+   "id": 244,
+   "date": "2026-12-22T06:51:00Z",
+   "last_update": "2026-12-22T06:51:00Z",
+   "country": "Poland",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Pod miastem ruszy drążenie wielkiego tunelu. Wcześniej zaczęły się walić kamienice",
+   "headline_original": "Pod miastem ruszy drążenie wielkiego tunelu. Wcześniej zaczęły się walić kamienice",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "pl"
+   ],
+   "sources": [
+    {
+     "title": "Pod miastem ruszy drążenie wielkiego tunelu. Wcześniej zaczęły się walić kamienice",
+     "title_en": null,
+     "url": "https://www.portalsamorzadowy.pl/gospodarka-komunalna/pod-miastem-ruszy-drazenie-wielkiego-tunelu-wczesniej-zaczely-sie-walic-kamienice,688708.html",
+     "outlet": "Portal Samorządowy",
+     "lang": "pl",
+     "published": "2026-12-22T06:51:00Z"
+    }
+   ]
+  },
   {
    "id": 239,
    "date": "2026-12-22T03:27:00Z",
@@ -89,6 +118,35 @@
    ]
   },
   {
+   "id": 242,
+   "date": "2026-12-22T00:12:00Z",
+   "last_update": "2026-12-22T00:12:00Z",
+   "country": "South Africa",
+   "tunnel": "Hvalfjörður Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Hvalfjörður Tunnel expected to reopen at 1 pm following four-car collision",
+   "headline_original": "Hvalfjörður Tunnel expected to reopen at 1 pm following four-car collision",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Hvalfjörður Tunnel expected to reopen at 1 pm following four-car collision",
+     "title_en": null,
+     "url": "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/22/hvalfjordur_tunnel_expected_to_reopen_at_1_pm_follo/",
+     "outlet": "Iceland Monitor",
+     "lang": "en",
+     "published": "2026-12-22T00:12:00Z"
+    }
+   ]
+  },
+  {
    "id": 232,
    "date": "2026-12-21T20:05:00Z",
    "last_update": "2026-12-21T20:05:00Z",
@@ -143,6 +201,64 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-21T20:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "date": "2026-12-21T18:36:00Z",
+   "last_update": "2026-12-21T18:36:00Z",
+   "country": "Sweden",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Investigation into tunnel on the border with Belarus concluded in Lithuania: No border guard was dragged across the border or injured",
+   "headline_original": "Investigation into tunnel on the border with Belarus concluded in Lithuania: No border guard was dragged across the border or injured",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "sv"
+   ],
+   "sources": [
+    {
+     "title": "Investigation into tunnel on the border with Belarus concluded in Lithuania: No border guard was dragged across the border or injured",
+     "title_en": null,
+     "url": "https://nashaniva.com/en/412200",
+     "outlet": "Nasha Niva",
+     "lang": "sv",
+     "published": "2026-12-21T18:36:00Z"
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "date": "2026-12-21T18:13:00Z",
+   "last_update": "2026-12-21T18:13:00Z",
+   "country": "France / Italy",
+   "tunnel": "Mont Blanc Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Traforo del Monte Bianco, aperto il dialogo tra sindacati e GSA per i lavoratori antincendio e primo soccorso",
+   "headline_original": "Traforo del Monte Bianco, aperto il dialogo tra sindacati e GSA per i lavoratori antincendio e primo soccorso",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Traforo del Monte Bianco, aperto il dialogo tra sindacati e GSA per i lavoratori antincendio e primo soccorso",
+     "title_en": null,
+     "url": "https://aostasera.it/notizie/lavoro/traforo-del-monte-bianco-aperto-il-dialogo-tra-sindacati-e-gsa-per-i-lavoratori-antincendio-e-primo-soccorso/",
+     "outlet": "Aostasera",
+     "lang": "it",
+     "published": "2026-12-21T18:13:00Z"
     }
    ]
   },
@@ -3714,7 +3830,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-21T16:00:00Z",
+   "last_update": "2026-12-22T06:59:00Z",
    "country": "United States",
    "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
@@ -3728,7 +3844,7 @@
    "headline": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
    "headline_original": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
    "translated": false,
-   "source_count": 6,
+   "source_count": 7,
    "languages": [
     "en",
     "ko",
@@ -3798,6 +3914,14 @@
      "outlet": "KWCH",
      "lang": "en",
      "published": "2026-12-21T16:00:00Z"
+    },
+    {
+     "title": "Driver pleads guilty to North Shore tunnel crash that critically injured construction worker",
+     "title_en": null,
+     "url": "https://bringmethenews.com/minnesota-news/driver-pleads-guilty-to-north-shore-tunnel-crash-that-critically-injured-construction-worker",
+     "outlet": "Bring Me The News",
+     "lang": "en",
+     "published": "2026-12-22T06:59:00Z"
     }
    ]
   },
