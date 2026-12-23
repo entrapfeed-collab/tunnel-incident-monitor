@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-23T13:22:59Z",
+ "generated": "2026-12-23T16:08:16Z",
  "incidents": [
+  {
+   "id": 267,
+   "date": "2026-12-23T06:57:00Z",
+   "last_update": "2026-12-23T06:57:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "\"Derailment in a tunnel\" What? Seats came loose, resulting in serious injuries... Keisei Line \"derailment\"...",
+   "headline_original": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
+     "title_en": "\"Derailment in a tunnel\" What? Seats came loose, resulting in serious injuries... Keisei Line \"derailment\"...",
+     "url": "https://news.yahoo.co.jp/articles/f3f92f733b11c479586577e92d7a56c2819f2be6",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-23T06:57:00Z"
+    }
+   ]
+  },
   {
    "id": 261,
    "date": "2026-12-23T04:39:00Z",
@@ -182,16 +212,16 @@
    "date": "2026-12-22T23:59:00Z",
    "last_update": "2026-12-22T23:59:00Z",
    "country": "Canada",
-   "tunnel": null,
+   "tunnel": "La Fontaine Tunnel",
    "types": [
     "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "Accident dans le tunnel La Fontaine: une voie fermée en direction de Montréal",
-   "headline_original": "Accident dans le tunnel La Fontaine: une voie fermée en direction de Montréal",
-   "translated": false,
-   "source_count": 1,
+   "headline": "An accident in the La Fontaine Tunnel forced the closure of one lane",
+   "headline_original": "Un accident dans le tunnel La Fontaine a forcé la fermeture d'une voie",
+   "translated": true,
+   "source_count": 2,
    "languages": [
     "fr"
    ],
@@ -201,6 +231,14 @@
      "title_en": null,
      "url": "https://www.journaldemontreal.com/2026/12/23/accident-dans-le-tunnel-la-fontaine-une-voie-fermee-en-direction-de-montreal",
      "outlet": "Le Journal de Montréal",
+     "lang": "fr",
+     "published": "2026-12-22T23:59:00Z"
+    },
+    {
+     "title": "Un accident dans le tunnel La Fontaine a forcé la fermeture d'une voie",
+     "title_en": "An accident in the La Fontaine Tunnel forced the closure of one lane",
+     "url": "https://www.tvanouvelles.ca/2026/12/23/accident-dans-le-tunnel-la-fontaine-une-voie-fermee-en-direction-de-montreal",
+     "outlet": "TVA Nouvelles",
      "lang": "fr",
      "published": "2026-12-22T23:59:00Z"
     }
@@ -1814,10 +1852,11 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-23T04:04:00Z",
+   "last_update": "2026-12-23T06:05:00Z",
    "country": "India",
    "tunnel": null,
    "types": [
+    "fire",
     "explosion",
     "crash",
     "collapse",
@@ -1828,7 +1867,7 @@
    "headline": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
    "headline_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
    "translated": true,
-   "source_count": 4,
+   "source_count": 7,
    "languages": [
     "fr",
     "hi",
@@ -1860,12 +1899,36 @@
      "published": "2026-12-22T19:41:00Z"
     },
     {
+     "title": "Flooded tunnels prolong agony for families after deadly India mine blast",
+     "title_en": "Flooded tunnels prolong agony for families after deadly mine blast in India",
+     "url": "https://www.mining.com/web/flooded-tunnels-prolong-agony-for-families-after-deadly-india-mine-blast/",
+     "outlet": "MINING.COM",
+     "lang": "fr",
+     "published": "2026-12-23T00:48:00Z"
+    },
+    {
      "title": "Les tunnels inondés prolongent le calvaire des familles après l’explosion meurtrière dans une mine en Inde",
      "title_en": null,
      "url": "https://www.zonebourse.com/actualite-bourse/les-tunnels-inondes-prolongent-le-calvaire-des-familles-apres-la-explosion-meurtriere-dans-une-mine-ce7959dadc8bf62d",
      "outlet": "Zonebourse",
      "lang": "fr",
      "published": "2026-12-23T04:04:00Z"
+    },
+    {
+     "title": "पश्चिम एशिया तनाव: होर्मुज स्ट्रेट में बारूदी सुरंगों से टकराए दो ...",
+     "title_en": "Tensions in West Asia: Two ships hit mines in the Strait of Hormuz...",
+     "url": "https://www.amarujala.com/world/two-oil-tankers-hit-sea-mines-in-strait-of-hormuz-catch-fire-after-explosions-2026-12-23",
+     "outlet": "अमर उजाला",
+     "lang": "hi",
+     "published": "2026-12-23T05:43:00Z"
+    },
+    {
+     "title": "India coal mine recovery stalls as flooded tunnels pose fresh challenge",
+     "title_en": "Recovery of Indian coal mine stalls as flooded tunnels pose new challenge",
+     "url": "https://www.asiaone.com/asia/india-coal-mine-recovery-stalls",
+     "outlet": "AsiaOne",
+     "lang": "fr",
+     "published": "2026-12-23T06:05:00Z"
     }
    ]
   },
@@ -5516,7 +5579,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-21T00:25:00Z",
+   "last_update": "2026-12-21T04:00:00Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -5526,11 +5589,12 @@
    ],
    "dead": 26,
    "injured": 10,
-   "headline": "Tunnel fire leaves 26 dead; bus passengers were trapped",
-   "headline_original": "Incendio en túnel deja 26 muertos; pasajeros de autobús quedaron atrapados",
-   "translated": true,
-   "source_count": 4,
+   "headline": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
+   "headline_original": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
+   "translated": false,
+   "source_count": 5,
    "languages": [
+    "en",
     "es",
     "zh"
    ],
@@ -5582,6 +5646,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-21T00:25:00Z"
+    },
+    {
+     "title": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
+     "title_en": null,
+     "url": "https://www.msn.com/en-gb/news/other/silver-sedan-suddenly-swerves-and-hits-guardrail-at-tunnel-exit-in-zhejiang-china/vi-AA2kcO7r",
+     "outlet": "Newsflare on MSN",
+     "lang": "en",
+     "published": "2026-12-21T04:00:00Z"
     }
    ]
   },
