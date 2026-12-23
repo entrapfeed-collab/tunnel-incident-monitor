@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-23T16:08:16Z",
+ "generated": "2026-12-23T19:16:44Z",
  "incidents": [
+  {
+   "id": 270,
+   "date": "2026-12-23T10:00:00Z",
+   "last_update": "2026-12-23T10:00:00Z",
+   "country": "Germany",
+   "tunnel": null,
+   "types": [
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "District Council discusses emergency exercise in the Sandberg ICE tunnel and improvements to the emergency response plan",
+   "headline_original": "Kreistag diskutiert Pannenübung im ICE-Tunnel Sandberg und Verbesserungen im Rettungskonzept",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Kreistag diskutiert Pannenübung im ICE-Tunnel Sandberg und Verbesserungen im Rettungskonzept",
+     "title_en": "District Council discusses emergency exercise in the Sandberg ICE tunnel and improvements to the emergency response plan",
+     "url": "https://www.thueringer-allgemeine.de/lokales/ilm-kreis/article414007878/kreistag-diskutiert-pannenuebung-im-ice-tunnel-sandberg-und-verbesserungen-im-rettungskonzept.html",
+     "outlet": "Thüringer Allgemeine",
+     "lang": "de",
+     "published": "2026-12-23T10:00:00Z"
+    }
+   ]
+  },
   {
    "id": 267,
    "date": "2026-12-23T06:57:00Z",
@@ -146,6 +175,36 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-23T02:52:00Z"
+    }
+   ]
+  },
+  {
+   "id": 269,
+   "date": "2026-12-23T02:00:00Z",
+   "last_update": "2026-12-23T02:00:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Five people seriously or lightly injured in \"train derailment\" on the Keisei Oshiage Line. \"Signs of derailment in the tunnel...\"",
+   "headline_original": "京成押上線の“列車脱線”で5人重軽傷 「トンネルの中に脱線痕 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "京成押上線の“列車脱線”で5人重軽傷 「トンネルの中に脱線痕 ...",
+     "title_en": "Five people seriously or lightly injured in \"train derailment\" on the Keisei Oshiage Line. \"Signs of derailment in the tunnel...\"",
+     "url": "https://news.infoseek.co.jp/article/tbs_3179696/",
+     "outlet": "Infoseekニュース",
+     "lang": "ja",
+     "published": "2026-12-23T02:00:00Z"
     }
    ]
   },
@@ -425,6 +484,35 @@
      "outlet": "Milliyet",
      "lang": "tr",
      "published": "2026-12-22T17:28:00Z"
+    }
+   ]
+  },
+  {
+   "id": 268,
+   "date": "2026-12-22T16:01:00Z",
+   "last_update": "2026-12-22T16:01:00Z",
+   "country": "Nepal",
+   "tunnel": null,
+   "types": [
+    "flood"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "2 people rescued alive from tunnel after deadly Nepal-Tibet flash flood",
+   "headline_original": "2 people rescued alive from tunnel after deadly Nepal-Tibet flash flood",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "2 people rescued alive from tunnel after deadly Nepal-Tibet flash flood",
+     "title_en": null,
+     "url": "https://ruralradio.com/kneb-am/abc_news/2-people-rescued-alive-from-tunnel-after-deadly-nepaltibet-flash-flood-abcidafa44ee7/",
+     "outlet": "Rural Radio Network",
+     "lang": "en",
+     "published": "2026-12-22T16:01:00Z"
     }
    ]
   },
@@ -5579,7 +5667,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-21T04:00:00Z",
+   "last_update": "2026-12-23T08:19:01Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -5589,8 +5677,8 @@
    ],
    "dead": 26,
    "injured": 10,
-   "headline": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
-   "headline_original": "Silver sedan suddenly swerves and hits guardrail at tunnel exit in Zhejiang, China",
+   "headline": "Silver sedan swerves and hits guardrail at tunnel exit in Zhejiang",
+   "headline_original": "Silver sedan swerves and hits guardrail at tunnel exit in Zhejiang",
    "translated": false,
    "source_count": 5,
    "languages": [
@@ -5654,6 +5742,14 @@
      "outlet": "Newsflare on MSN",
      "lang": "en",
      "published": "2026-12-21T04:00:00Z"
+    },
+    {
+     "title": "Silver sedan swerves and hits guardrail at tunnel exit in Zhejiang",
+     "title_en": null,
+     "url": "https://www.msn.com/en-ca/autos/general/silver-sedan-swerves-and-hits-guardrail-at-tunnel-exit-in-zhejiang/vi-AA2kd7cv",
+     "outlet": "Amazon S3 on MSN",
+     "lang": "en",
+     "published": "2026-12-23T08:19:01Z"
     }
    ]
   },
@@ -7048,7 +7144,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-22T19:29:00Z",
+   "last_update": "2026-12-23T00:45:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -7209,6 +7305,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-22T19:29:00Z"
+    },
+    {
+     "title": "突发！一江山大道西往东隧道有事故，正在疏通，请走地面辅道通行",
+     "title_en": "Breaking news! There has been an accident in the tunnel on Jiangshan Avenue, westbound to eastbound. The road is being cleared. Please use the surface road.",
+     "url": "https://feng.ifeng.com/c/8z6DTORrSm2",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-23T00:45:00Z"
     }
    ]
   },
