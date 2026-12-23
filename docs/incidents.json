@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-23T07:34:32Z",
+ "generated": "2026-12-23T10:14:08Z",
  "incidents": [
+  {
+   "id": 259,
+   "date": "2026-12-23T00:56:00Z",
+   "last_update": "2026-12-23T00:56:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "京成電鉄押上線脱線事故 手前のトンネルで脱線していた可能性",
+   "headline_original": "京成電鉄押上線脱線事故 手前のトンネルで脱線していた可能性",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "京成電鉄押上線脱線事故 手前のトンネルで脱線していた可能性",
+     "title_en": null,
+     "url": "https://news.web.nhk/newsweb/na/nd-20261223de96046",
+     "outlet": "news.web",
+     "lang": "ja",
+     "published": "2026-12-23T00:56:00Z"
+    }
+   ]
+  },
+  {
+   "id": 257,
+   "date": "2026-12-23T00:41:00Z",
+   "last_update": "2026-12-23T00:41:00Z",
+   "country": "Brazil",
+   "tunnel": "Túnel Viveiros",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Colisão no túnel dos Viveiros deixa mulher ferida",
+   "headline_original": "Colisão no túnel dos Viveiros deixa mulher ferida",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "pt"
+   ],
+   "sources": [
+    {
+     "title": "Colisão no túnel dos Viveiros deixa mulher ferida",
+     "title_en": null,
+     "url": "https://www.jm-madeira.pt/not%C3%ADcias/ocorr-ncias/30011914/colisao-no-tunel-dos-viveiros-deixa-mulher-ferida.html",
+     "outlet": "JM Madeira",
+     "lang": "pt",
+     "published": "2026-12-23T00:41:00Z"
+    }
+   ]
+  },
   {
    "id": 256,
    "date": "2026-12-22T23:00:00Z",
@@ -85,6 +143,35 @@
      "outlet": "전주MBC on MSN",
      "lang": "ko",
      "published": "2026-12-22T18:27:41Z"
+    }
+   ]
+  },
+  {
+   "id": 258,
+   "date": "2026-12-22T18:18:00Z",
+   "last_update": "2026-12-22T18:18:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+   "headline_original": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+     "title_en": null,
+     "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579826",
+     "outlet": "전북도민일보",
+     "lang": "ko",
+     "published": "2026-12-22T18:18:00Z"
     }
    ]
   },
@@ -6636,7 +6723,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-22T16:01:00Z",
+   "last_update": "2026-12-22T19:29:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -6773,6 +6860,14 @@
      "outlet": "66wz",
      "lang": "zh",
      "published": "2026-12-22T16:01:00Z"
+    },
+    {
+     "title": "桌面推演+现场实操，直击望岳路隧道消防综合演练全过程！",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1118845108_121106991",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-22T19:29:00Z"
     }
    ]
   },
