@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-23T01:31:55Z",
+ "generated": "2026-12-23T04:11:26Z",
  "incidents": [
+  {
+   "id": 252,
+   "date": "2026-12-22T18:27:41Z",
+   "last_update": "2026-12-22T18:27:41Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Provision of safety equipment for highway tunnel fire preparedness",
+   "headline_original": "고속도로 터널 화재 대비 안전 용품 비치",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "고속도로 터널 화재 대비 안전 용품 비치",
+     "title_en": "Provision of safety equipment for highway tunnel fire preparedness",
+     "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C-%ED%84%B0%EB%84%90-%ED%99%94%EC%9E%AC-%EB%8C%80%EB%B9%84-%EC%95%88%EC%A0%84-%EC%9A%A9%ED%92%88-%EB%B9%84%EC%B9%98/ar-AA2kaBSd",
+     "outlet": "전주MBC on MSN",
+     "lang": "ko",
+     "published": "2026-12-22T18:27:41Z"
+    }
+   ]
+  },
   {
    "id": 250,
    "date": "2026-12-22T14:49:42Z",
@@ -27,6 +56,35 @@
      "outlet": "싱글리스트 on MSN",
      "lang": "ko",
      "published": "2026-12-22T14:49:42Z"
+    }
+   ]
+  },
+  {
+   "id": 251,
+   "date": "2026-12-22T11:03:00Z",
+   "last_update": "2026-12-22T11:03:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "‘Crash 2’ concludes its investigation into the tunnel corruption scandal… The final episode achieves a viewership rating of 4.0%",
+   "headline_original": "‘크래시2’ 터널 비리 추적 마무리…최종회 시청률 4.0%",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "‘크래시2’ 터널 비리 추적 마무리…최종회 시청률 4.0%",
+     "title_en": "‘Crash 2’ concludes its investigation into the tunnel corruption scandal… The final episode achieves a viewership rating of 4.0%",
+     "url": "https://news.jkn.co.kr/post/1188237",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-22T11:03:00Z"
     }
    ]
   },
@@ -6454,7 +6512,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-20T19:24:00Z",
+   "last_update": "2026-12-22T16:01:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -6464,10 +6522,10 @@
    ],
    "dead": 26,
    "injured": null,
-   "headline": "[Safe Qianxinan] Wangmo County Conducts Emergency Drill for Tunnel Accidents",
-   "headline_original": "【平安黔西南】望谟县开展隧道突发事故应急演练",
+   "headline": "Joint Emergency Drill for Tunnel Fires",
+   "headline_original": "隧道火灾联合应急演练",
    "translated": true,
-   "source_count": 6,
+   "source_count": 7,
    "languages": [
     "zh"
    ],
@@ -6583,6 +6641,14 @@
      "outlet": "feng.ifeng.com",
      "lang": "zh",
      "published": "2026-12-20T19:24:00Z"
+    },
+    {
+     "title": "隧道火灾联合应急演练",
+     "title_en": "Joint Emergency Drill for Tunnel Fires",
+     "url": "https://www.66wz.com/facts/system/2026/12/23/105894073.shtml",
+     "outlet": "66wz",
+     "lang": "zh",
+     "published": "2026-12-22T16:01:00Z"
     }
    ]
   },
