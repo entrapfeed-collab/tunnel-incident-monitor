@@ -1,6 +1,124 @@
 {
- "generated": "2026-12-23T10:14:08Z",
+ "generated": "2026-12-23T13:22:59Z",
  "incidents": [
+  {
+   "id": 261,
+   "date": "2026-12-23T04:39:00Z",
+   "last_update": "2026-12-23T04:39:00Z",
+   "country": "United Kingdom",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 3,
+   "headline": "Tünelde iki otomobilin çarpıştığı kaza kamerada; 3 yaralı",
+   "headline_original": "Tünelde iki otomobilin çarpıştığı kaza kamerada; 3 yaralı",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Tünelde iki otomobilin çarpıştığı kaza kamerada; 3 yaralı",
+     "title_en": null,
+     "url": "https://haberton.com/tunelde-iki-otomobilin-carpistigi-kaza-kamerada-3-yarali/",
+     "outlet": "haberton",
+     "lang": "tr",
+     "published": "2026-12-23T04:39:00Z"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "date": "2026-12-23T04:17:00Z",
+   "last_update": "2026-12-23T04:17:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "「トンネルの中から脱線始まっていた」国交省が説明 「帰れない ...",
+   "headline_original": "「トンネルの中から脱線始まっていた」国交省が説明 「帰れない ...",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "「トンネルの中から脱線始まっていた」国交省が説明 「帰れない ...",
+     "title_en": null,
+     "url": "https://www.fnn.jp/articles/-/1177640",
+     "outlet": "FNNプライムオンライン",
+     "lang": "ja",
+     "published": "2026-12-23T04:17:00Z"
+    }
+   ]
+  },
+  {
+   "id": 265,
+   "date": "2026-12-23T03:31:00Z",
+   "last_update": "2026-12-23T03:31:00Z",
+   "country": "Iran",
+   "tunnel": null,
+   "types": [
+    "explosion",
+    "hazmat"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों की चपेट में आने से दो तेल ...",
+   "headline_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों की चपेट में आने से दो तेल ...",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों की चपेट में आने से दो तेल ...",
+     "title_en": null,
+     "url": "https://www.lokmatnews.in/world/iran-irgc-claims-two-violating-oil-tankers-explode-after-hitting-mines-in-hormuz-strait-a001-w02/",
+     "outlet": "लोकमत न्यूज हिन्दी",
+     "lang": "hi",
+     "published": "2026-12-23T03:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 264,
+   "date": "2026-12-23T02:52:00Z",
+   "last_update": "2026-12-23T02:52:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "京成押上線の脱線事故「トンネルの中で脱線が始まっていた ...",
+   "headline_original": "京成押上線の脱線事故「トンネルの中で脱線が始まっていた ...",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "京成押上線の脱線事故「トンネルの中で脱線が始まっていた ...",
+     "title_en": null,
+     "url": "https://news.yahoo.co.jp/articles/35cd5ae0de08eecbd60e0d5c14db4d4603eb3067/images/000",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-23T02:52:00Z"
+    }
+   ]
+  },
   {
    "id": 259,
    "date": "2026-12-23T00:56:00Z",
@@ -56,6 +174,66 @@
      "outlet": "JM Madeira",
      "lang": "pt",
      "published": "2026-12-23T00:41:00Z"
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "date": "2026-12-22T23:59:00Z",
+   "last_update": "2026-12-22T23:59:00Z",
+   "country": "Canada",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident dans le tunnel La Fontaine: une voie fermée en direction de Montréal",
+   "headline_original": "Accident dans le tunnel La Fontaine: une voie fermée en direction de Montréal",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Accident dans le tunnel La Fontaine: une voie fermée en direction de Montréal",
+     "title_en": null,
+     "url": "https://www.journaldemontreal.com/2026/12/23/accident-dans-le-tunnel-la-fontaine-une-voie-fermee-en-direction-de-montreal",
+     "outlet": "Le Journal de Montréal",
+     "lang": "fr",
+     "published": "2026-12-22T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": 263,
+   "date": "2026-12-22T23:05:00Z",
+   "last_update": "2026-12-22T23:05:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash",
+    "flood"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "인천시, 숭인지하차도 관리권 회수 추진…고가교·터널 통합관리",
+   "headline_original": "인천시, 숭인지하차도 관리권 회수 추진…고가교·터널 통합관리",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "인천시, 숭인지하차도 관리권 회수 추진…고가교·터널 통합관리",
+     "title_en": null,
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045102",
+     "outlet": "기호일보",
+     "lang": "ko",
+     "published": "2026-12-22T23:05:00Z"
     }
    ]
   },
@@ -149,7 +327,7 @@
   {
    "id": 258,
    "date": "2026-12-22T18:18:00Z",
-   "last_update": "2026-12-22T18:18:00Z",
+   "last_update": "2026-12-22T21:15:00Z",
    "country": "South Korea",
    "tunnel": null,
    "types": [
@@ -157,10 +335,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
-   "headline_original": "도로공사 전북본부 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+   "headline": "도로공사 전북 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+   "headline_original": "도로공사 전북 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -172,6 +350,43 @@
      "outlet": "전북도민일보",
      "lang": "ko",
      "published": "2026-12-22T18:18:00Z"
+    },
+    {
+     "title": "도로공사 전북 남원지사, 고속도로 최초 ‘터널 안심탈출 패키지’ 도입",
+     "title_en": null,
+     "url": "https://www.jjn.co.kr/news/articleView.html?idxno=1060981",
+     "outlet": "전북중앙",
+     "lang": "ko",
+     "published": "2026-12-22T21:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": 262,
+   "date": "2026-12-22T17:28:00Z",
+   "last_update": "2026-12-22T17:28:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 3,
+   "headline": "Amasya’da Tünelde iki otomobilin çarptığı kaza kamerada; 3 yaralı",
+   "headline_original": "Amasya’da Tünelde iki otomobilin çarptığı kaza kamerada; 3 yaralı",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Amasya’da Tünelde iki otomobilin çarptığı kaza kamerada; 3 yaralı",
+     "title_en": null,
+     "url": "https://www.milliyet.com.tr/yerel-haberler/amasya/merkez/amasyada-tunelde-iki-otomobilin-carptigi-kaza-7727874",
+     "outlet": "Milliyet",
+     "lang": "tr",
+     "published": "2026-12-22T17:28:00Z"
     }
    ]
   },
@@ -1473,18 +1688,19 @@
   {
    "id": 208,
    "date": "2026-12-20T23:46:00Z",
-   "last_update": "2026-12-20T23:46:00Z",
+   "last_update": "2026-12-22T23:16:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
-    "crash"
+    "crash",
+    "rail"
    ],
    "dead": null,
    "injured": null,
-   "headline": "老朽化インフラの維持管理・DXを推進、初開催「第1回 トンネル ...",
-   "headline_original": "老朽化インフラの維持管理・DXを推進、初開催「第1回 トンネル ...",
+   "headline": "京成押上線、あす以降も押上―青砥で見合わせ…トンネル内の枕木 ...",
+   "headline_original": "京成押上線、あす以降も押上―青砥で見合わせ…トンネル内の枕木 ...",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ja"
    ],
@@ -1496,6 +1712,14 @@
      "outlet": "時事ドットコム",
      "lang": "ja",
      "published": "2026-12-20T23:46:00Z"
+    },
+    {
+     "title": "京成押上線、あす以降も押上―青砥で見合わせ…トンネル内の枕木 ...",
+     "title_en": null,
+     "url": "https://www.yomiuri.co.jp/national/incident/20261223-GYT1T00375/",
+     "outlet": "読売新聞オンライン",
+     "lang": "ja",
+     "published": "2026-12-22T23:16:00Z"
     }
    ]
   },
@@ -1590,20 +1814,25 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-20T22:33:00Z",
+   "last_update": "2026-12-23T04:04:00Z",
    "country": "India",
    "tunnel": null,
    "types": [
-    "collapse"
+    "explosion",
+    "crash",
+    "collapse",
+    "flood"
    ],
    "dead": 43,
    "injured": 47,
    "headline": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
    "headline_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
    "translated": true,
-   "source_count": 1,
+   "source_count": 4,
    "languages": [
-    "hi"
+    "fr",
+    "hi",
+    "tr"
    ],
    "sources": [
     {
@@ -1613,6 +1842,30 @@
      "outlet": "पीपुल्स अपडेट",
      "lang": "hi",
      "published": "2026-12-20T22:33:00Z"
+    },
+    {
+     "title": "Amasya'da tünelde iki otomobil kafa kafaya çarptı! 3 kişi yaralandı, anlar kamerada",
+     "title_en": null,
+     "url": "https://www.sondakika.com/guncel/haber-amasya-da-tunelde-iki-otomobil-kafa-kafaya-carpti-20554276/",
+     "outlet": "Son Dakika",
+     "lang": "tr",
+     "published": "2026-12-22T16:55:00Z"
+    },
+    {
+     "title": "होर्मुज स्‍ट्रेट में बारूदी सुरंगों से टकराए दो तेल टैंकर, धमाकों ...",
+     "title_en": null,
+     "url": "https://www.khaskhabar.com/news/world-news/news-two-oil-tankers-strike-sea-mines-in-the-strait-of-hormuz-explosions-trigger-fires-news-hindi-1-870224-KKN.html",
+     "outlet": "खास खबर",
+     "lang": "hi",
+     "published": "2026-12-22T19:41:00Z"
+    },
+    {
+     "title": "Les tunnels inondés prolongent le calvaire des familles après l’explosion meurtrière dans une mine en Inde",
+     "title_en": null,
+     "url": "https://www.zonebourse.com/actualite-bourse/les-tunnels-inondes-prolongent-le-calvaire-des-familles-apres-la-explosion-meurtriere-dans-une-mine-ce7959dadc8bf62d",
+     "outlet": "Zonebourse",
+     "lang": "fr",
+     "published": "2026-12-23T04:04:00Z"
     }
    ]
   },
@@ -6860,6 +7113,22 @@
      "outlet": "66wz",
      "lang": "zh",
      "published": "2026-12-22T16:01:00Z"
+    },
+    {
+     "title": "突发！一江山大道西往东隧道有事故，正在疏通，请走地面辅道通行！",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1118911008_121117449",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-22T18:14:00Z"
+    },
+    {
+     "title": "永州市公路隧道突发事件综合应急演练在双牌举行",
+     "title_en": null,
+     "url": "https://news.qq.com/rain/a/20261223A0EQH100",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-22T19:28:00Z"
     },
     {
      "title": "桌面推演+现场实操，直击望岳路隧道消防综合演练全过程！",
