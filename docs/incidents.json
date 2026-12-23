@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-23T04:11:26Z",
+ "generated": "2026-12-23T07:34:32Z",
  "incidents": [
+  {
+   "id": 256,
+   "date": "2026-12-22T23:00:00Z",
+   "last_update": "2026-12-22T23:00:00Z",
+   "country": "Poland",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Nighttime operation by firefighters in the tunnel of the route to Franowo. Because of a stupid \"joke\"?",
+   "headline_original": "Nocna akcja strażaków w tunelu trasy na Franowo. Przez głupi \"żart\"?",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "pl"
+   ],
+   "sources": [
+    {
+     "title": "Nocna akcja strażaków w tunelu trasy na Franowo. Przez głupi \"żart\"?",
+     "title_en": "Nighttime operation by firefighters in the tunnel of the route to Franowo. Because of a stupid \"joke\"?",
+     "url": "https://epoznan.pl/news-news-183276-nocna_akcja_strazakow_w_tunelu_trasy_na_franowo_przez_glupi_zart",
+     "outlet": "epoznan.pl",
+     "lang": "pl",
+     "published": "2026-12-22T23:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 254,
+   "date": "2026-12-22T20:54:00Z",
+   "last_update": "2026-12-22T20:54:00Z",
+   "country": "Japan",
+   "tunnel": "Soyama Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Sanyo Expressway] Accident involving a passenger car and a truck in the Soyama Tunnel...",
+   "headline_original": "【山陽自動車道】乗用車とトラックが関係する事故 宗谷山トンネル ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【山陽自動車道】乗用車とトラックが関係する事故 宗谷山トンネル ...",
+     "title_en": "[Sanyo Expressway] Accident involving a passenger car and a truck in the Soyama Tunnel...",
+     "url": "https://news.yahoo.co.jp/articles/44bd50f66c61dddba4e40449c36e06dbe5dea2be",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-22T20:54:00Z"
+    }
+   ]
+  },
   {
    "id": 252,
    "date": "2026-12-22T18:27:41Z",
@@ -27,6 +85,64 @@
      "outlet": "전주MBC on MSN",
      "lang": "ko",
      "published": "2026-12-22T18:27:41Z"
+    }
+   ]
+  },
+  {
+   "id": 253,
+   "date": "2026-12-22T15:14:00Z",
+   "last_update": "2026-12-22T15:14:00Z",
+   "country": "South Korea",
+   "tunnel": "Mapo Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "From covering up shoddy construction of the Mapo Tunnel to murder… The 10-year corruption scandal of ‘Crash 2’ is exposed.",
+   "headline_original": "마부터널 부실공사 숨기려 살인까지…‘크래시2’ 10년 비리 밝혀",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "마부터널 부실공사 숨기려 살인까지…‘크래시2’ 10년 비리 밝혀",
+     "title_en": "From covering up shoddy construction of the Mapo Tunnel to murder… The 10-year corruption scandal of ‘Crash 2’ is exposed.",
+     "url": "https://news.jkn.co.kr/post/1188151",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-22T15:14:00Z"
+    }
+   ]
+  },
+  {
+   "id": 255,
+   "date": "2026-12-22T15:08:00Z",
+   "last_update": "2026-12-22T15:08:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Osu 1, Samae 1 and 2 Tunnels' Evacuation Connecting Passages: First 'Safe Escape Package' Introduced on a Highway",
+   "headline_original": "오수1·사매1·2터널 피난연결통로, 고속도로 최초 '안심탈출 패키지' 도입",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "오수1·사매1·2터널 피난연결통로, 고속도로 최초 '안심탈출 패키지' 도입",
+     "title_en": "Osu 1, Samae 1 and 2 Tunnels' Evacuation Connecting Passages: First 'Safe Escape Package' Introduced on a Highway",
+     "url": "https://www.pressian.com/pages/articles/2026122313055049093",
+     "outlet": "프레시안",
+     "lang": "ko",
+     "published": "2026-12-22T15:08:00Z"
     }
    ]
   },
@@ -507,7 +623,7 @@
   {
    "id": 236,
    "date": "2026-12-21T17:52:00Z",
-   "last_update": "2026-12-22T00:09:28Z",
+   "last_update": "2026-12-22T14:17:00Z",
    "country": "South Korea",
    "tunnel": "Changwon Tunnel",
    "types": [
@@ -519,7 +635,7 @@
    "headline": "Car fire inside Changwon Tunnel… Residents evacuated",
    "headline_original": "창원터널 내부 승용차 화재…시민 대피",
    "translated": true,
-   "source_count": 11,
+   "source_count": 12,
    "languages": [
     "ko"
    ],
@@ -627,6 +743,14 @@
      "outlet": "연합뉴스TV on MSN",
      "lang": "ko",
      "published": "2026-12-22T00:09:28Z"
+    },
+    {
+     "title": "창원터널 안 달리던 승용차 불…1시간 정체",
+     "title_en": "Fire in a car that was not driving in the Changwon Tunnel… 1-hour traffic jam",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745846",
+     "outlet": "KBS 뉴스",
+     "lang": "ko",
+     "published": "2026-12-22T14:17:00Z"
     }
    ]
   },
