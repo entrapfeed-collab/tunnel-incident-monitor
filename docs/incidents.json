@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-24T19:08:38Z",
+ "generated": "2026-12-24T22:00:00Z",
  "incidents": [
+  {
+   "id": 285,
+   "date": "2026-12-24T11:12:00Z",
+   "last_update": "2026-12-24T11:12:00Z",
+   "country": "Poland",
+   "tunnel": "PM. S3 TS-26 Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Warning for Lower Silesia 12/24/2026 7:12 PM. S3 TS-26 Tunnel blocked",
+   "headline_original": "Ostrzeżenie dla Dolnośląskiego 24.12.2026 19:12. Zablokowana S3 Tunel TS-26",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "pl"
+   ],
+   "sources": [
+    {
+     "title": "Ostrzeżenie dla Dolnośląskiego 24.12.2026 19:12. Zablokowana S3 Tunel TS-26",
+     "title_en": "Warning for Lower Silesia 12/24/2026 7:12 PM. S3 TS-26 Tunnel blocked",
+     "url": "https://wroclaw.naszemiasto.pl/ostrzezenie-dla-dolnoslaskiego-24-12-2026-19-12-zablokowana-s3-tunel-ts-26/ar/c1p1-19787375",
+     "outlet": "Wrocław Nasze Miasto",
+     "lang": "pl",
+     "published": "2026-12-24T11:12:00Z"
+    }
+   ]
+  },
+  {
+   "id": 283,
+   "date": "2026-12-24T06:11:00Z",
+   "last_update": "2026-12-24T06:11:00Z",
+   "country": "India",
+   "tunnel": "India Dock Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Canning Town Flyover : Woman dies after East India Dock Tunnel crash",
+   "headline_original": "Canning Town Flyover : Woman dies after East India Dock Tunnel crash",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Canning Town Flyover : Woman dies after East India Dock Tunnel crash",
+     "title_en": null,
+     "url": "https://www.london-now.co.uk/news/26846891.canning-town-flyover-woman-dies-east-india-dock-tunnel-crash/",
+     "outlet": "london-now",
+     "lang": "en",
+     "published": "2026-12-24T06:11:00Z"
+    }
+   ]
+  },
   {
    "id": 282,
    "date": "2026-12-24T05:04:14Z",
@@ -61,7 +119,7 @@
   },
   {
    "id": 277,
-   "date": "2026-12-24T02:16:00Z",
+   "date": "2026-12-24T01:07:00Z",
    "last_update": "2026-12-24T05:03:00Z",
    "country": "Portugal",
    "tunnel": "Ceuta Tunnel",
@@ -74,11 +132,19 @@
    "headline": "Six injured in collision in Ceuta Tunnel in Porto",
    "headline_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
    "translated": true,
-   "source_count": 5,
+   "source_count": 6,
    "languages": [
     "pt"
    ],
    "sources": [
+    {
+     "title": "Despiste no Túnel de Ceuta no Porto faz seis feridos",
+     "title_en": "Crash in the Ceuta Tunnel in Porto leaves six injured",
+     "url": "https://www.cmjornal.pt/portugal/detalhe/despiste-no-tunel-de-ceuta-no-porto-faz-seis-feridos",
+     "outlet": "Correio da Manhã",
+     "lang": "pt",
+     "published": "2026-12-24T01:07:00Z"
+    },
     {
      "title": "Despiste no Túnel de Ceuta, no Porto, provoca seis feridos, dois em estado grave",
      "title_en": "Crash in the Ceuta Tunnel in Porto leaves six injured, two in serious condition",
@@ -310,6 +376,37 @@
      "outlet": "내외뉴스통신",
      "lang": "ko",
      "published": "2026-12-23T18:20:00Z"
+    }
+   ]
+  },
+  {
+   "id": 284,
+   "date": "2026-12-23T12:24:00Z",
+   "last_update": "2026-12-23T12:24:00Z",
+   "country": "Taiwan",
+   "tunnel": "Nantong City Conducts Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Focusing on the Challenges of Tunnel Fires to Strengthen the Defense Line for Coordinated Response | Nantong City Conducts Tunnel Fire Extinguishing and Rescue Operations...",
+   "headline_original": "聚焦隧道火灾难点 筑牢联动处置防线｜南通市开展隧道火灾灭火救援 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "聚焦隧道火灾难点 筑牢联动处置防线｜南通市开展隧道火灾灭火救援 ...",
+     "title_en": "Focusing on the Challenges of Tunnel Fires to Strengthen the Defense Line for Coordinated Response | Nantong City Conducts Tunnel Fire Extinguishing and Rescue Operations...",
+     "url": "https://www.sohu.com/a/1118902817_121106832",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-23T12:24:00Z"
     }
    ]
   },
