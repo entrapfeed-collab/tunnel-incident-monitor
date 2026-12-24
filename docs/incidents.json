@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T04:17:38Z",
+ "generated": "2026-12-24T07:39:49Z",
  "incidents": [
   {
    "id": 274,
@@ -151,9 +151,9 @@
   {
    "id": 267,
    "date": "2026-12-23T06:57:00Z",
-   "last_update": "2026-12-23T06:57:00Z",
+   "last_update": "2026-12-23T21:55:00Z",
    "country": "Japan",
-   "tunnel": null,
+   "tunnel": "Sagamihara-Hachioji Tunnel",
    "types": [
     "crash",
     "rail"
@@ -163,7 +163,7 @@
    "headline": "\"Derailment in a tunnel\" What? Seats came loose, resulting in serious injuries... Keisei Line \"derailment\"...",
    "headline_original": "“トンネル内で脱線”何が？座席が外れ重傷者も…京成線“脱線 ...",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ja"
    ],
@@ -175,6 +175,22 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-23T06:57:00Z"
+    },
+    {
+     "title": "【圏央道】相模原八王子トンネル内で事故 外回り車線規制続く（24 ...",
+     "title_en": "[Ken-O Expressway] Accident in the Sagamihara-Hachioji Tunnel. Outer lane restrictions continue (24...",
+     "url": "https://www.chiba-tv.com/plus/detail/2026122352267",
+     "outlet": "チバテレ｜千葉テレビ放送株式会社",
+     "lang": "ja",
+     "published": "2026-12-23T09:44:00Z"
+    },
+    {
+     "title": "京成押上線の脱線事故「トンネルの中で脱線が始まっていた」 枕木 ...",
+     "title_en": "Keisei Oshiage Line derailment accident: \"The derailment began in the tunnel\" Sleepers...",
+     "url": "https://news.yahoo.co.jp/articles/3444a52f1a5cda88b9cf6b0a545e8fa523f8e0c7",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-23T21:55:00Z"
     }
    ]
   },
@@ -2110,11 +2126,12 @@
    ],
    "dead": 43,
    "injured": 47,
-   "headline": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
-   "headline_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
-   "translated": true,
-   "source_count": 8,
+   "headline": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
+   "headline_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
+   "translated": false,
+   "source_count": 9,
    "languages": [
+    "en",
     "fr",
     "hi",
     "nl",
@@ -2128,6 +2145,14 @@
      "outlet": "पीपुल्स अपडेट",
      "lang": "hi",
      "published": "2026-12-20T22:33:00Z"
+    },
+    {
+     "title": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
+     "title_en": null,
+     "url": "https://happygamer.com/defilade-v0-1-261-patch-notes-tunnel-barracks-direct-fire-199611/",
+     "outlet": "HappyGamer",
+     "lang": "en",
+     "published": "2026-12-21T13:34:00Z"
     },
     {
      "title": "Amasya'da tünelde iki otomobil kafa kafaya çarptı! 3 kişi yaralandı, anlar kamerada",
