@@ -1,6 +1,109 @@
 {
- "generated": "2026-12-24T10:11:51Z",
+ "generated": "2026-12-24T13:25:50Z",
  "incidents": [
+  {
+   "id": 278,
+   "date": "2026-12-24T04:30:00Z",
+   "last_update": "2026-12-24T04:30:00Z",
+   "country": "United Kingdom",
+   "tunnel": "Huguenot Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Strong winds cause truck to overturn on N1 viaduct near Huguenot Tunnel",
+   "headline_original": "Strong winds cause truck to overturn on N1 viaduct near Huguenot Tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Strong winds cause truck to overturn on N1 viaduct near Huguenot Tunnel",
+     "title_en": null,
+     "url": "https://novanews.co.za/strong-winds-cause-truck-to-overturn-on-n1-viaduct-near-huguenot-tunnel/",
+     "outlet": "novanews",
+     "lang": "en",
+     "published": "2026-12-24T04:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": 277,
+   "date": "2026-12-24T02:16:00Z",
+   "last_update": "2026-12-24T02:33:00Z",
+   "country": "Portugal",
+   "tunnel": "Ceuta Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Six injured in collision in Ceuta Tunnel in Porto",
+   "headline_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
+   "translated": true,
+   "source_count": 3,
+   "languages": [
+    "pt"
+   ],
+   "sources": [
+    {
+     "title": "Despiste no Túnel de Ceuta, no Porto, provoca seis feridos, dois em estado grave",
+     "title_en": "Crash in the Ceuta Tunnel in Porto leaves six injured, two in serious condition",
+     "url": "https://www.ojogo.pt/extra/artigo/despiste-no-tunel-de-ceuta-no-porto-provoca-seis-feridos-dois-em-estado-grave/18162400",
+     "outlet": "O Jogo",
+     "lang": "pt",
+     "published": "2026-12-24T02:16:00Z"
+    },
+    {
+     "title": "Seis feridos em colisão no Túnel de Ceuta no Porto",
+     "title_en": "Six injured in collision in Ceuta Tunnel in Porto",
+     "url": "https://www.jn.pt/pais/artigo/seis-feridos-em-colisao-no-tunel-de-ceuta-no-porto/18162406",
+     "outlet": "Jornal de Notícias",
+     "lang": "pt",
+     "published": "2026-12-24T02:31:00Z"
+    },
+    {
+     "title": "Porto. Acidente no Túnel de Ceuta deixa oito feridos e paralisa trânsito",
+     "title_en": "Porto. Accident in the Ceuta Tunnel leaves eight injured and brings traffic to a standstill",
+     "url": "https://www.noticiasaominuto.com/pais/3104746/acidente-no-tunel-de-ceuta-deixa-oito-feridos-e-paralisa-transito-no-porto",
+     "outlet": "Notícias ao Minuto",
+     "lang": "pt",
+     "published": "2026-12-24T02:33:00Z"
+    }
+   ]
+  },
+  {
+   "id": 279,
+   "date": "2026-12-23T23:19:00Z",
+   "last_update": "2026-12-23T23:19:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "ACCIDENT ON THE SS 36 AT THE EXIT OF THE S. MARTINO TUNNEL, 53-YEAR-OLD MAN INJURED",
+   "headline_original": "INCIDENTE IN SS 36 ALL’USCITA DELLA GALLERIA S. MARTINO, FERITO UN 53ENNE",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "INCIDENTE IN SS 36 ALL’USCITA DELLA GALLERIA S. MARTINO, FERITO UN 53ENNE",
+     "title_en": "ACCIDENT ON THE SS 36 AT THE EXIT OF THE S. MARTINO TUNNEL, 53-YEAR-OLD MAN INJURED",
+     "url": "https://www.lecconews.news/news/ss36-incidente-alluscita-della-galleria-san-martino-ferito-un-53enne-472058/",
+     "outlet": "Lecco News",
+     "lang": "it",
+     "published": "2026-12-23T23:19:00Z"
+    }
+   ]
+  },
   {
    "id": 274,
    "date": "2026-12-23T14:34:32Z",
@@ -4946,7 +5049,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-22T08:17:29Z",
+   "last_update": "2026-12-24T03:01:32Z",
    "country": "United States",
    "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
@@ -5047,6 +5150,14 @@
      "outlet": "Bass Fishing Productions on MSN",
      "lang": "en",
      "published": "2026-12-22T08:17:29Z"
+    },
+    {
+     "title": "Chicago paved over a 1,890-foot tunnel in 1952 – watch what’s hidden beneath the streets 74 years later",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/travel/general/chicago-paved-over-a-1-890-foot-tunnel-in-1952-watch-what-s-hidden-beneath-the-streets-74-years-later/vi-AA2kgEBY",
+     "outlet": "IT'S HISTORY on MSN",
+     "lang": "en",
+     "published": "2026-12-24T03:01:32Z"
     }
    ]
   },
@@ -5926,7 +6037,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-23T08:19:01Z",
+   "last_update": "2026-12-24T03:17:19Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -6009,6 +6120,14 @@
      "outlet": "Amazon S3 on MSN",
      "lang": "en",
      "published": "2026-12-23T08:19:01Z"
+    },
+    {
+     "title": "A man entered a treasure tunnel 1,300 years ago and never came out... his skeleton revealed it was no accident",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/news/other/a-man-entered-a-treasure-tunnel-1300-years-ago-and-never-came-out-his-skeleton-revealed-it-was-no-accident/vi-AA2kgpvP",
+     "outlet": "Origins Explained on MSN",
+     "lang": "en",
+     "published": "2026-12-24T03:17:19Z"
     }
    ]
   },
