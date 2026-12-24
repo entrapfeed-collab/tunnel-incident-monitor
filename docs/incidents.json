@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-23T22:02:02Z",
+ "generated": "2026-12-24T01:27:59Z",
  "incidents": [
+  {
+   "id": 272,
+   "date": "2026-12-23T11:15:00Z",
+   "last_update": "2026-12-23T11:15:00Z",
+   "country": "Spain",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "POLICE AND FIREFIGHTERS MOBILIZED DUE TO FIRE IN UNDERGROUND TUNNEL ON AVENIDA COLÓN",
+   "headline_original": "MOVILIZA A POLICÍAS Y BOMBEROS INCENDIO EN TÚNEL SUBTERRÁNEO DE LA AVENIDA COLÓN",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "MOVILIZA A POLICÍAS Y BOMBEROS INCENDIO EN TÚNEL SUBTERRÁNEO DE LA AVENIDA COLÓN",
+     "title_en": "POLICE AND FIREFIGHTERS MOBILIZED DUE TO FIRE IN UNDERGROUND TUNNEL ON AVENIDA COLÓN",
+     "url": "https://enblancoynegro.com.mx/2026/12/23/moviliza-a-policias-y-bomberos-incendio-en-tunel-subterraneo-de-la-avenida-colon/",
+     "outlet": "enblancoynegro",
+     "lang": "es",
+     "published": "2026-12-23T11:15:00Z"
+    }
+   ]
+  },
   {
    "id": 270,
    "date": "2026-12-23T10:00:00Z",
@@ -2001,10 +2030,11 @@
    "headline": "Tunnel collapses at Sudan's Al-Wahsh gold mine, killing 43 workers; 47 injured",
    "headline_original": "सूडान की अल-वहश सोना खदान में सुरंग ढही, 43 मजदूरों की मौत; 47 घायल",
    "translated": true,
-   "source_count": 7,
+   "source_count": 8,
    "languages": [
     "fr",
     "hi",
+    "nl",
     "tr"
    ],
    "sources": [
@@ -2046,6 +2076,14 @@
      "url": "https://www.zonebourse.com/actualite-bourse/les-tunnels-inondes-prolongent-le-calvaire-des-familles-apres-la-explosion-meurtriere-dans-une-mine-ce7959dadc8bf62d",
      "outlet": "Zonebourse",
      "lang": "fr",
+     "published": "2026-12-23T04:04:00Z"
+    },
+    {
+     "title": "Ondergelopen tunnels verlengen het leed van families na dodelijke mijnexplosie in India",
+     "title_en": "Flooded tunnels prolong the suffering of families following a fatal mine explosion in India",
+     "url": "https://nl.marketscreener.com/beursnieuws/ondergelopen-tunnels-verlengen-het-leed-van-families-na-dodelijke-mijnexplosie-in-india-ce7959dadc8bf62d",
+     "outlet": "MarketScreener",
+     "lang": "nl",
      "published": "2026-12-23T04:04:00Z"
     },
     {
