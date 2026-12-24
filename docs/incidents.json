@@ -1,6 +1,65 @@
 {
- "generated": "2026-12-24T01:27:59Z",
+ "generated": "2026-12-24T04:17:38Z",
  "incidents": [
+  {
+   "id": 274,
+   "date": "2026-12-23T14:34:32Z",
+   "last_update": "2026-12-23T14:34:32Z",
+   "country": "Japan",
+   "tunnel": "Futamata Tunnel",
+   "types": [
+    "explosion",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The third \"atomic bomb\" tragedy for posterity: The Futamata Tunnel explosion accident in Soeda Town, Fukuoka Prefecture...",
+   "headline_original": "三発目の〝原爆〟悲劇後世に 福岡・添田町の二又トンネル爆発事故 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "三発目の〝原爆〟悲劇後世に 福岡・添田町の二又トンネル爆発事故 ...",
+     "title_en": "The third \"atomic bomb\" tragedy for posterity: The Futamata Tunnel explosion accident in Soeda Town, Fukuoka Prefecture...",
+     "url": "https://www.msn.com/ja-jp/news/other/%E4%B8%89%E7%99%BA%E7%9B%AE%E3%81%AE-%E5%8E%9F%E7%88%86-%E6%82%B2%E5%8A%87%E5%BE%8C%E4%B8%96%E3%81%AB-%E7%A6%8F%E5%B2%A1-%E6%B7%BB%E7%94%B0%E7%94%BA%E3%81%AE%E4%BA%8C%E5%8F%88%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E7%88%86%E7%99%BA%E4%BA%8B%E6%95%85-%E8%AA%9E%E3%82%8A%E9%83%A8%E3%81%AE%E8%87%AA%E7%AD%86%E5%8E%9F%E7%A8%BF-%E7%94%BA%E3%81%AB%E5%AF%84%E8%B4%88/ar-AA2kf1v9",
+     "outlet": "西日本新聞 on MSN",
+     "lang": "ja",
+     "published": "2026-12-23T14:34:32Z"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "date": "2026-12-23T13:15:00Z",
+   "last_update": "2026-12-23T13:15:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
+   "headline_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
+     "title_en": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
+     "url": "https://www.khan.co.kr/article/202612241115001",
+     "outlet": "경향신문",
+     "lang": "ko",
+     "published": "2026-12-23T13:15:00Z"
+    }
+   ]
+  },
   {
    "id": 272,
    "date": "2026-12-23T11:15:00Z",
@@ -240,7 +299,7 @@
   {
    "id": 269,
    "date": "2026-12-23T02:00:00Z",
-   "last_update": "2026-12-23T02:00:00Z",
+   "last_update": "2026-12-23T19:28:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -249,10 +308,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Five people seriously or lightly injured in \"train derailment\" on the Keisei Oshiage Line. \"Signs of derailment in the tunnel...\"",
-   "headline_original": "京成押上線の“列車脱線”で5人重軽傷 「トンネルの中に脱線痕 ...",
+   "headline": "Derailment on the Keisei Line leaves five people seriously or lightly injured. The derailment began inside a tunnel.",
+   "headline_original": "京成線で脱線 5人が重軽傷 トンネルの中から脱線始まる",
    "translated": true,
-   "source_count": 1,
+   "source_count": 4,
    "languages": [
     "ja"
    ],
@@ -264,6 +323,30 @@
      "outlet": "Infoseekニュース",
      "lang": "ja",
      "published": "2026-12-23T02:00:00Z"
+    },
+    {
+     "title": "京成線で脱線 5人が重軽傷 トンネルの中から脱線始まる",
+     "title_en": "Derailment on the Keisei Line leaves five people seriously or lightly injured. The derailment began inside a tunnel.",
+     "url": "https://www.nagoyatv.com/news/syakai.html?id=000557561",
+     "outlet": "名古屋テレビ【メ～テレ】",
+     "lang": "ja",
+     "published": "2026-12-23T14:07:00Z"
+    },
+    {
+     "title": "京成電鉄の運転士「押上駅で特異な引き継ぎなし」 170m先トンネル ...",
+     "title_en": "Keisei Electric Railway train driver: \"No unusual handover at Oshiage Station.\" 170 meters ahead, a tunnel...",
+     "url": "https://www.fnn.jp/articles/-/1177885",
+     "outlet": "FNNプライムオンライン",
+     "lang": "ja",
+     "published": "2026-12-23T16:00:00Z"
+    },
+    {
+     "title": "京成線で脱線 5人が重軽傷 トンネルの中から脱線始まる最新の社会 ...",
+     "title_en": "Five people seriously or lightly injured in a derailment on the Keisei Line. The latest news on the derailment that started inside a tunnel...",
+     "url": "https://abema.tv/video/episode/89-42_s0_p557561",
+     "outlet": "ABEMA",
+     "lang": "ja",
+     "published": "2026-12-23T19:28:00Z"
     }
    ]
   },
