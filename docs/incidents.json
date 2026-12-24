@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:08:01Z",
+ "generated": "2026-12-24T19:08:38Z",
  "incidents": [
   {
    "id": 282,
@@ -74,7 +74,7 @@
    "headline": "Six injured in collision in Ceuta Tunnel in Porto",
    "headline_original": "Seis feridos em colisão no Túnel de Ceuta no Porto",
    "translated": true,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "pt"
    ],
@@ -102,6 +102,14 @@
      "outlet": "Notícias ao Minuto",
      "lang": "pt",
      "published": "2026-12-24T02:33:00Z"
+    },
+    {
+     "title": "Despiste no Túnel de Ceuta, no Porto, faz seis feridos. Veículo seguia com um passageiro a mais",
+     "title_en": "Crash in the Ceuta Tunnel in Porto leaves six injured. The vehicle was carrying one extra passenger.",
+     "url": "https://novumcanal.pt/2026/12/despiste-no-tunel-de-ceuta-no-porto-faz-seis-feridos-veiculo-seguia-com-um-passageiro-a-mais/",
+     "outlet": "Novum Canal",
+     "lang": "pt",
+     "published": "2026-12-24T04:01:00Z"
     },
     {
      "title": "Seis feridos em despiste no Túnel de Ceuta, no Porto",
