@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:39:49Z",
+ "generated": "2026-12-24T10:11:51Z",
  "incidents": [
   {
    "id": 274,
@@ -32,20 +32,50 @@
    ]
   },
   {
+   "id": 276,
+   "date": "2026-12-23T14:27:00Z",
+   "last_update": "2026-12-23T14:27:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Fatal accident at the tunnel exit: A car overturned!",
+   "headline_original": "Tünel çıkışında feci kaza: Otomobil takla attı!",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Tünel çıkışında feci kaza: Otomobil takla attı!",
+     "title_en": "Fatal accident at the tunnel exit: A car overturned!",
+     "url": "https://www.pusulagazetesi.com.tr/tunel-cikisinda-feci-kaza-otomobil-takla-atti",
+     "outlet": "Pusula Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-23T14:27:00Z"
+    }
+   ]
+  },
+  {
    "id": 273,
    "date": "2026-12-23T13:15:00Z",
-   "last_update": "2026-12-23T13:15:00Z",
+   "last_update": "2026-12-23T18:20:00Z",
    "country": "South Korea",
    "tunnel": null,
    "types": [
-    "fire"
+    "fire",
+    "crash"
    ],
    "dead": null,
    "injured": null,
    "headline": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
    "headline_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -57,6 +87,14 @@
      "outlet": "경향신문",
      "lang": "ko",
      "published": "2026-12-23T13:15:00Z"
+    },
+    {
+     "title": "부천소방서, 지하 20m 터널 공사현장 끼임 사고… 크레인 활용해 작업자 구조",
+     "title_en": "Bucheon Fire Department: Worker trapped in a 20-meter-deep tunnel construction site… Rescued using a crane.",
+     "url": "https://www.nbnnews.co.kr/news/articleView.html?idxno=1080322",
+     "outlet": "내외뉴스통신",
+     "lang": "ko",
+     "published": "2026-12-23T18:20:00Z"
     }
    ]
   },
@@ -942,6 +980,35 @@
      "outlet": "Portal Samorządowy",
      "lang": "pl",
      "published": "2026-12-22T06:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": 275,
+   "date": "2026-12-22T06:45:00Z",
+   "last_update": "2026-12-22T06:45:00Z",
+   "country": "Germany",
+   "tunnel": "Josef-Deimer Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Landshut: Road closure on the Josef-Deimer Tunnel in Achdorf today, December 22, 2026",
+   "headline_original": "Landshut: Straßensperrung auf Josef-Deimer-Tunnel in Achdorf heute, am 22.12.2026",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Landshut: Straßensperrung auf Josef-Deimer-Tunnel in Achdorf heute, am 22.12.2026",
+     "title_en": "Landshut: Road closure on the Josef-Deimer Tunnel in Achdorf today, December 22, 2026",
+     "url": "https://www.news.de/auto/860292547/verkehrsmeldung-landshut-zur-verkehrsstoerung-wegen-unfall-am-22-12-2026-einschraenkungen-im-verkehr-staugefahr-in-landshut-plz-84036-achdorf-auf-las14-auf-josef-deimer-tunnel/1/",
+     "outlet": "news.de",
+     "lang": "de",
+     "published": "2026-12-22T06:45:00Z"
     }
    ]
   },
