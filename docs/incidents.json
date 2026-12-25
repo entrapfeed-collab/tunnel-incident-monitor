@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-25T07:36:19Z",
+ "generated": "2026-12-25T10:04:53Z",
  "incidents": [
+  {
+   "id": 294,
+   "date": "2026-12-24T23:42:00Z",
+   "last_update": "2026-12-24T23:42:00Z",
+   "country": "United States",
+   "tunnel": "Menora Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Two-trailer crash near Menora Tunnel causes massive 20km crawl",
+   "headline_original": "Two-trailer crash near Menora Tunnel causes massive 20km crawl",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Two-trailer crash near Menora Tunnel causes massive 20km crawl",
+     "title_en": null,
+     "url": "https://thesun.my/news/two-trailer-crash-near-menora-tunnel-causes-massive-20km-crawl/",
+     "outlet": "theSun",
+     "lang": "en",
+     "published": "2026-12-24T23:42:00Z"
+    }
+   ]
+  },
   {
    "id": 289,
    "date": "2026-12-24T23:29:00Z",
@@ -147,9 +176,38 @@
    ]
   },
   {
+   "id": 295,
+   "date": "2026-12-24T16:00:00Z",
+   "last_update": "2026-12-24T16:00:00Z",
+   "country": "Poland",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Christmas Eve fire in the S3 tunnel. The fire stopped drivers.",
+   "headline_original": "Wigilijny pożar w tunelu na S3. Ogień zatrzymał kierowców",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "pl"
+   ],
+   "sources": [
+    {
+     "title": "Wigilijny pożar w tunelu na S3. Ogień zatrzymał kierowców",
+     "title_en": "Christmas Eve fire in the S3 tunnel. The fire stopped drivers.",
+     "url": "https://pulslegnicy.pl/wigilijny-pozar-w-tunelu-na-s3-ogien-zatrzymal-kierowcow/60876/",
+     "outlet": "pulslegnicy",
+     "lang": "pl",
+     "published": "2026-12-24T16:00:00Z"
+    }
+   ]
+  },
+  {
    "id": 287,
    "date": "2026-12-24T13:20:00Z",
-   "last_update": "2026-12-24T13:20:00Z",
+   "last_update": "2026-12-24T19:22:00Z",
    "country": "South Korea",
    "tunnel": "Namyangju Tunnel",
    "types": [
@@ -157,10 +215,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Bus crash in Namyangju Tunnel on Christmas morning… All 19 passengers injured",
-   "headline_original": "성탄절 아침 남양주 터널서 버스 충돌 사고…탑승자 19명 전원 부상",
+   "headline": "In Gyeonggi Province's Namyangju, a bus crashed into a tunnel wall... 19 people suffered serious injuries.",
+   "headline_original": "경기 남양주에서 버스가 터널 벽 들이받아... 19명 중경상",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -172,6 +230,14 @@
      "outlet": "위키트리",
      "lang": "ko",
      "published": "2026-12-24T13:20:00Z"
+    },
+    {
+     "title": "경기 남양주에서 버스가 터널 벽 들이받아... 19명 중경상",
+     "title_en": "In Gyeonggi Province's Namyangju, a bus crashed into a tunnel wall... 19 people suffered serious injuries.",
+     "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EA%B8%B0-%EB%82%A8%EC%96%91%EC%A3%BC%EC%97%90%EC%84%9C-%EB%B2%84%EC%8A%A4%EA%B0%80-%ED%84%B0%EB%84%90-%EB%B2%BD-%EB%93%A4%EC%9D%B4%EB%B0%9B%EC%95%8419%EB%AA%85-%EC%A4%91%EA%B2%BD%EC%83%81/ar-AA2kjQpp",
+     "outlet": "YTN on MSN",
+     "lang": "ko",
+     "published": "2026-12-24T19:22:00Z"
     }
    ]
   },
@@ -2846,7 +2912,7 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-24T01:27:00Z",
+   "last_update": "2026-12-25T00:37:00Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
@@ -2861,7 +2927,7 @@
    "headline": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "headline_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "translated": false,
-   "source_count": 10,
+   "source_count": 12,
    "languages": [
     "en",
     "fr",
@@ -2949,6 +3015,22 @@
      "outlet": "thedailyjagran.com",
      "lang": "en",
      "published": "2026-12-24T01:27:00Z"
+    },
+    {
+     "title": "सुरंग हादसा, परिसीमन विवाद और भूस्खलन: सिक्किम के लिए चुनौतीपूर्ण ...",
+     "title_en": "Tunnel accident, boundary dispute and landslides: Challenges for Sikkim...",
+     "url": "https://hindi.theprint.in/india/tunnel-accident-delimitation-dispute-and-landslide-2026-will-be-a-challenging-year-for-sikkim/1105470/",
+     "outlet": "ThePrint हिंदी",
+     "lang": "hi",
+     "published": "2026-12-25T00:35:00Z"
+    },
+    {
+     "title": "धमाके से सुरंग में दूर जा गिरा था विनोद, मौत को छूकर लौटा... ओवरटाइम ...",
+     "title_en": "Vinod had fallen into the tunnel due to the explosion, came back after brushing with death... Overtime...",
+     "url": "https://www.indiatv.in/west-bengal/asansol-chinakuri-coal-mine-blast-survivor-vinod-bauri-trauma-2026-12-25-1261516",
+     "outlet": "इंडिया टीवी हिंदी",
+     "lang": "hi",
+     "published": "2026-12-25T00:37:00Z"
     }
    ]
   },
