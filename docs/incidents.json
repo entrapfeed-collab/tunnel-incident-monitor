@@ -1,6 +1,67 @@
 {
- "generated": "2026-12-25T10:04:53Z",
+ "generated": "2026-12-25T13:17:44Z",
  "incidents": [
+  {
+   "id": 298,
+   "date": "2026-12-25T02:56:00Z",
+   "last_update": "2026-12-25T02:56:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "PHOTO. Three-car crash in a tunnel on the Malpensa highway: woman extricated from the vehicle by firefighters",
+   "headline_original": "FOTO. Schianto tra tre auto in galleria sulla superstrada di Malpensa: donna estratta dall'abitacolo dai vigili del fuoco",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "FOTO. Schianto tra tre auto in galleria sulla superstrada di Malpensa: donna estratta dall'abitacolo dai vigili del fuoco",
+     "title_en": "PHOTO. Three-car crash in a tunnel on the Malpensa highway: woman extricated from the vehicle by firefighters",
+     "url": "https://www.ilbustese.it/2026/12/25/leggi-notizia/argomenti/cronaca-26/articolo/foto-schianto-tra-tre-auto-in-galleria-sulla-superstrada-di-malpensa-donna-estratta-dallabitacolo-1.html",
+     "outlet": "ilbustese",
+     "lang": "it",
+     "published": "2026-12-25T02:56:00Z"
+    }
+   ]
+  },
+  {
+   "id": 296,
+   "date": "2026-12-25T02:54:00Z",
+   "last_update": "2026-12-25T02:54:00Z",
+   "country": "China",
+   "tunnel": "Maluan Mountain Extra-Long Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Shenzhen Fire Department Conducts Live Firefighting and Rescue Drill in Maluan Mountain Extra-Long Tunnel",
+   "headline_original": "深圳消防在马峦山特长隧道开展灭火救援实战演练",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "深圳消防在马峦山特长隧道开展灭火救援实战演练",
+     "title_en": "Shenzhen Fire Department Conducts Live Firefighting and Rescue Drill in Maluan Mountain Extra-Long Tunnel",
+     "url": "https://app.xinhuanet.com/news/article.html?articleId=20261225096c491b3ec74abb9fb743237e614032",
+     "outlet": "新华网客户端",
+     "lang": "zh",
+     "published": "2026-12-25T02:54:00Z"
+    }
+   ]
+  },
   {
    "id": 294,
    "date": "2026-12-24T23:42:00Z",
@@ -85,6 +146,36 @@
      "outlet": "Rodi.nl",
      "lang": "nl",
      "published": "2026-12-24T23:03:00Z"
+    }
+   ]
+  },
+  {
+   "id": 297,
+   "date": "2026-12-24T21:11:00Z",
+   "last_update": "2026-12-24T21:11:00Z",
+   "country": "Taiwan",
+   "tunnel": "Maintenance Center Conducts Tunnel",
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Xiaojin Highway Maintenance Center Conducts Tunnel Fire Emergency Drill",
+   "headline_original": "小金公路养护中心开展隧道火灾应急演练",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "小金公路养护中心开展隧道火灾应急演练",
+     "title_en": "Xiaojin Highway Maintenance Center Conducts Tunnel Fire Emergency Drill",
+     "url": "https://www.sohu.com/a/1119878330_121106884",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-24T21:11:00Z"
     }
    ]
   },
@@ -207,14 +298,14 @@
   {
    "id": 287,
    "date": "2026-12-24T13:20:00Z",
-   "last_update": "2026-12-24T19:22:00Z",
+   "last_update": "2026-12-25T02:21:14Z",
    "country": "South Korea",
    "tunnel": "Namyangju Tunnel",
    "types": [
     "crash"
    ],
    "dead": null,
-   "injured": null,
+   "injured": 19,
    "headline": "In Gyeonggi Province's Namyangju, a bus crashed into a tunnel wall... 19 people suffered serious injuries.",
    "headline_original": "경기 남양주에서 버스가 터널 벽 들이받아... 19명 중경상",
    "translated": true,
@@ -238,6 +329,14 @@
      "outlet": "YTN on MSN",
      "lang": "ko",
      "published": "2026-12-24T19:22:00Z"
+    },
+    {
+     "title": "버스가 터널 벽 들이받아 19명 부상…중앙선 넘은 만취운전에 참변",
+     "title_en": "19 people injured as bus crashes into tunnel wall… Tragedy caused by drunk driver crossing the center line",
+     "url": "https://www.msn.com/ko-kr/news/other/%EB%B2%84%EC%8A%A4%EA%B0%80-%ED%84%B0%EB%84%90-%EB%B2%BD-%EB%93%A4%EC%9D%B4%EB%B0%9B%EC%95%84-19%EB%AA%85-%EB%B6%80%EC%83%81-%EC%A4%91%EC%95%99%EC%84%A0-%EB%84%98%EC%9D%80-%EB%A7%8C%EC%B7%A8%EC%9A%B4%EC%A0%84%EC%97%90-%EC%B0%B8%EB%B3%80/vi-AA2kjsm3",
+     "outlet": "연합뉴스TV on MSN",
+     "lang": "ko",
+     "published": "2026-12-25T02:21:14Z"
     }
    ]
   },
@@ -2912,12 +3011,13 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-25T00:37:00Z",
+   "last_update": "2026-12-25T04:20:00Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
     "fire",
     "explosion",
+    "hazmat",
     "crash",
     "collapse",
     "flood"
@@ -2927,7 +3027,7 @@
    "headline": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "headline_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "translated": false,
-   "source_count": 12,
+   "source_count": 13,
    "languages": [
     "en",
     "fr",
@@ -3031,6 +3131,14 @@
      "outlet": "इंडिया टीवी हिंदी",
      "lang": "hi",
      "published": "2026-12-25T00:37:00Z"
+    },
+    {
+     "title": "होर्मुज जलडमरूमध्य के पास नौसैनिक बारूदी सुरंगों की चपेट में आने ...",
+     "title_en": "Falling victim to naval mines near the Strait of Hormuz...",
+     "url": "https://www.lokmatnews.in/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-a001-w01/",
+     "outlet": "लोकमत न्यूज हिन्दी",
+     "lang": "hi",
+     "published": "2026-12-25T04:20:00Z"
     }
    ]
   },
@@ -8182,7 +8290,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-24T10:51:00Z",
+   "last_update": "2026-12-24T20:17:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -8360,6 +8468,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-24T10:51:00Z"
+    },
+    {
+     "title": "【交通快讯】以练促防 以演备战——腾冲多部门联合开展隧道交通 ...",
+     "title_en": "【Traffic News Flash】Training for Prevention, Drills for Preparedness – Multiple Departments in Tengchong Collaborate on Tunnel Traffic...",
+     "url": "https://www.sohu.com/a/1119877496_121106902",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-24T20:17:00Z"
     }
    ]
   },
