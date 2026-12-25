@@ -1,6 +1,151 @@
 {
- "generated": "2026-12-25T04:18:57Z",
+ "generated": "2026-12-25T07:36:19Z",
  "incidents": [
+  {
+   "id": 289,
+   "date": "2026-12-24T23:29:00Z",
+   "last_update": "2026-12-24T23:29:00Z",
+   "country": "Japan",
+   "tunnel": "Shin-Wada Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Nagano's \"Shin-Wada Tunnel\" temporarily closed due to vehicles getting stuck and an accident...",
+   "headline_original": "長野の「新和田トンネル」が一時通行止めに スタックと事故が発生 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "長野の「新和田トンネル」が一時通行止めに スタックと事故が発生 ...",
+     "title_en": "Nagano's \"Shin-Wada Tunnel\" temporarily closed due to vehicles getting stuck and an accident...",
+     "url": "https://news.yahoo.co.jp/articles/9f77b25348fd8467a367392d334084f797a52ef8",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-24T23:29:00Z"
+    }
+   ]
+  },
+  {
+   "id": 291,
+   "date": "2026-12-24T23:03:00Z",
+   "last_update": "2026-12-24T23:03:00Z",
+   "country": "Netherlands",
+   "tunnel": "Benelux Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Emergency repair to guardrail following accident on A20 towards Benelux Tunnel",
+   "headline_original": "Spoedreparatie aan vangrail na ongeval op A20 richting Beneluxtunnel",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Spoedreparatie aan vangrail na ongeval op A20 richting Beneluxtunnel",
+     "title_en": "Emergency repair to guardrail following accident on A20 towards Benelux Tunnel",
+     "url": "https://www.rodi.nl/schiedam/112-nieuws/125306/spoedreparatie-aan-vangrail-na-ongeval-op-a20-richting-beneluxtunnel",
+     "outlet": "Rodi.nl",
+     "lang": "nl",
+     "published": "2026-12-24T23:03:00Z"
+    }
+   ]
+  },
+  {
+   "id": 288,
+   "date": "2026-12-24T16:00:00Z",
+   "last_update": "2026-12-24T16:00:00Z",
+   "country": "Japan",
+   "tunnel": "Heavy Snow Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Nagano's \"Heavy Snow Tunnel\" temporarily closed to traffic! Stuck vehicles and accidents...",
+   "headline_original": "長野の「豪雪地トンネル」が一時通行止めに！ スタック車と事故が ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "長野の「豪雪地トンネル」が一時通行止めに！ スタック車と事故が ...",
+     "title_en": "Nagano's \"Heavy Snow Tunnel\" temporarily closed to traffic! Stuck vehicles and accidents...",
+     "url": "https://kuruma-news.jp/post/1162511",
+     "outlet": "くるまのニュース",
+     "lang": "ja",
+     "published": "2026-12-24T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 290,
+   "date": "2026-12-24T16:00:00Z",
+   "last_update": "2026-12-24T16:00:00Z",
+   "country": "Japan",
+   "tunnel": "Kukaibashi Tunnel",
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Trailer breakdown in the Kukaibashi Tunnel, part of National Route 106 closed",
+   "headline_original": "区界トンネルでトレーラー故障、国道106号の一部通行止め",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "区界トンネルでトレーラー故障、国道106号の一部通行止め",
+     "title_en": "Trailer breakdown in the Kukaibashi Tunnel, part of National Route 106 closed",
+     "url": "https://www.iwate-np.co.jp/article/2026/12/25/199694",
+     "outlet": "岩手日報",
+     "lang": "ja",
+     "published": "2026-12-24T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 292,
+   "date": "2026-12-24T16:00:00Z",
+   "last_update": "2026-12-24T16:00:00Z",
+   "country": "Japan",
+   "tunnel": "Matsuyamadō Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "In the Matsuyamadō Tunnel in Saijō, a compact car collided with a truck and overturned...",
+   "headline_original": "西条の松山道トンネル内で軽乗用車がトラックなどに衝突し横転 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "西条の松山道トンネル内で軽乗用車がトラックなどに衝突し横転 ...",
+     "title_en": "In the Matsuyamadō Tunnel in Saijō, a compact car collided with a truck and overturned...",
+     "url": "https://www.fnn.jp/articles/-/1178773",
+     "outlet": "FNNプライムオンライン",
+     "lang": "ja",
+     "published": "2026-12-24T16:00:00Z"
+    }
+   ]
+  },
   {
    "id": 287,
    "date": "2026-12-24T13:20:00Z",
@@ -373,7 +518,7 @@
   {
    "id": 273,
    "date": "2026-12-23T13:15:00Z",
-   "last_update": "2026-12-24T16:00:00Z",
+   "last_update": "2026-12-24T17:05:00Z",
    "country": "South Korea",
    "tunnel": "Deokneung Tunnel",
    "types": [
@@ -385,7 +530,7 @@
    "headline": "City Bus Crashes at Deokneung Tunnel in Namyangju, Injuring 19",
    "headline_original": "City Bus Crashes at Deokneung Tunnel in Namyangju, Injuring 19",
    "translated": false,
-   "source_count": 12,
+   "source_count": 14,
    "languages": [
     "en",
     "ko"
@@ -496,12 +641,28 @@
      "published": "2026-12-24T14:40:00Z"
     },
     {
+     "title": "성탄절 아침 남양주 덕릉터널서 버스 사고…19명 부상",
+     "title_en": "Bus accident in Deokneung Tunnel, Namyangju, on Christmas morning… 19 people injured",
+     "url": "https://www.seoul.co.kr/news/society/2026/12/25/20261225500105",
+     "outlet": "서울신문",
+     "lang": "ko",
+     "published": "2026-12-24T15:58:00Z"
+    },
+    {
      "title": "경기 남양주에서 버스가 터널 벽 들이받아...19명 중경상",
      "title_en": "In Namyangju, Gyeonggi Province, a bus crashed into a tunnel wall... 19 people seriously injured.",
      "url": "https://www.ytn.co.kr/_ln/0103_202612251222127213",
      "outlet": "YTN",
      "lang": "ko",
      "published": "2026-12-24T16:00:00Z"
+    },
+    {
+     "title": "남양주시 덕릉터널서 마을버스 단독사고…19명 부상",
+     "title_en": "A single-vehicle accident involving a village bus in Deokneung Tunnel, Namyangju-si… 19 people injured",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045186",
+     "outlet": "기호일보",
+     "lang": "ko",
+     "published": "2026-12-24T17:05:00Z"
     }
    ]
   },
@@ -533,6 +694,35 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-23T12:24:00Z"
+    }
+   ]
+  },
+  {
+   "id": 293,
+   "date": "2026-12-23T11:24:00Z",
+   "last_update": "2026-12-23T11:24:00Z",
+   "country": "Hong Kong",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "What should you do if a vehicle catches fire in a tunnel? Two cases show you the right way to do it.",
+   "headline_original": "隧道内车辆起火该怎么做？两个案例告诉你正确做法",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "隧道内车辆起火该怎么做？两个案例告诉你正确做法",
+     "title_en": "What should you do if a vehicle catches fire in a tunnel? Two cases show you the right way to do it.",
+     "url": "https://feng.ifeng.com/c/8z62nz32q5y",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-23T11:24:00Z"
     }
    ]
   },
