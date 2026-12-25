@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:00:00Z",
+ "generated": "2026-12-25T01:28:51Z",
  "incidents": [
   {
    "id": 285,
@@ -344,19 +344,19 @@
   {
    "id": 273,
    "date": "2026-12-23T13:15:00Z",
-   "last_update": "2026-12-23T18:20:00Z",
+   "last_update": "2026-12-24T12:24:00Z",
    "country": "South Korea",
-   "tunnel": null,
+   "tunnel": "Deokneung Tunnel",
    "types": [
     "fire",
     "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "Volunteer firefighter who has served 12,500 hours and fought tunnel fires rings the \"New Year's Eve Bell.\"",
-   "headline_original": "1만2500시간 봉사자, 터널 화재 진압 의용소방대원 ‘제야의 종’ 울린다",
+   "headline": "A single-vehicle bus accident in the Deokneung Tunnel, Namyangju… three people seriously injured",
+   "headline_original": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
    "translated": true,
-   "source_count": 2,
+   "source_count": 4,
    "languages": [
     "ko"
    ],
@@ -376,6 +376,22 @@
      "outlet": "내외뉴스통신",
      "lang": "ko",
      "published": "2026-12-23T18:20:00Z"
+    },
+    {
+     "title": "남양주 덕릉터널 서울방향 초입 교통사고…차량 이동·접근 제한",
+     "title_en": "Traffic accident at the entrance of Deokneung Tunnel in Namyangju, heading towards Seoul… Vehicle movement and access restricted",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792870",
+     "outlet": "국제뉴스",
+     "lang": "ko",
+     "published": "2026-12-24T11:43:00Z"
+    },
+    {
+     "title": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
+     "title_en": "A single-vehicle bus accident in the Deokneung Tunnel, Namyangju… three people seriously injured",
+     "url": "https://www.yna.co.kr/view/AKR20261225024400060",
+     "outlet": "연합뉴스",
+     "lang": "ko",
+     "published": "2026-12-24T12:24:00Z"
     }
    ]
   },
@@ -465,6 +481,35 @@
      "outlet": "Thüringer Allgemeine",
      "lang": "de",
      "published": "2026-12-23T10:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 286,
+   "date": "2026-12-23T09:10:00Z",
+   "last_update": "2026-12-23T09:10:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident on the SS 85 Venafrana near the tunnel, two cars involved and two people injured",
+   "headline_original": "Incidente sulla SS 85 Venafrana nei pressi della galleria, due auto coinvolte e due feriti",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Incidente sulla SS 85 Venafrana nei pressi della galleria, due auto coinvolte e due feriti",
+     "title_en": "Accident on the SS 85 Venafrana near the tunnel, two cars involved and two people injured",
+     "url": "https://www.molisenetwork.net/2026/12/23/incidente-ss-85-venafrana-galleria-auto-feriti/",
+     "outlet": "Molise Network",
+     "lang": "it",
+     "published": "2026-12-23T09:10:00Z"
     }
    ]
   },
@@ -6262,7 +6307,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-24T03:17:19Z",
+   "last_update": "2026-12-24T10:44:00Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -6353,6 +6398,14 @@
      "outlet": "Origins Explained on MSN",
      "lang": "en",
      "published": "2026-12-24T03:17:19Z"
+    },
+    {
+     "title": "26人遇难后，全国多地紧急行动！隧道火灾应急培训全面加强",
+     "title_en": "Following the tragic loss of 26 lives, emergency measures have been implemented across multiple regions nationwide! Comprehensive Strengthening of Tunnel Fire Emergency Response Training",
+     "url": "https://www.sohu.com/a/1119077470_122997278",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-24T10:44:00Z"
     }
    ]
   },
@@ -7747,11 +7800,12 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-23T00:45:00Z",
+   "last_update": "2026-12-24T10:51:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
     "fire",
+    "hazmat",
     "crash",
     "drill"
    ],
@@ -7916,6 +7970,14 @@
      "outlet": "feng.ifeng.com",
      "lang": "zh",
      "published": "2026-12-23T00:45:00Z"
+    },
+    {
+     "title": "龙岩市举行高速公路隧道危化品运输车辆事故应急演练",
+     "title_en": "Longyan City Holds Emergency Drill for Hazardous Chemical Transport Vehicle Accidents in Highway Tunnels",
+     "url": "https://www.sohu.com/a/1119549343_121123851",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-24T10:51:00Z"
     }
    ]
   },
