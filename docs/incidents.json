@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-25T21:57:11Z",
+ "generated": "2026-12-26T01:27:12Z",
  "incidents": [
+  {
+   "id": 302,
+   "date": "2026-12-25T11:52:00Z",
+   "last_update": "2026-12-25T11:52:00Z",
+   "country": "South Korea",
+   "tunnel": "Charyeong Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "At the entrance of the Charyeong Tunnel, a passenger car skidded on an icy road and collided with a structure.",
+   "headline_original": "차령터널 입구서 승용차 눈길에 미끄러져 구조물 충돌",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "차령터널 입구서 승용차 눈길에 미끄러져 구조물 충돌",
+     "title_en": "At the entrance of the Charyeong Tunnel, a passenger car skidded on an icy road and collided with a structure.",
+     "url": "https://news.jkn.co.kr/post/1197368",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-25T11:52:00Z"
+    }
+   ]
+  },
   {
    "id": 301,
    "date": "2026-12-25T07:01:15Z",
@@ -125,7 +154,7 @@
   {
    "id": 289,
    "date": "2026-12-24T23:29:00Z",
-   "last_update": "2026-12-24T23:29:00Z",
+   "last_update": "2026-12-25T15:25:00Z",
    "country": "Japan",
    "tunnel": "Shin-Wada Tunnel",
    "types": [
@@ -136,9 +165,10 @@
    "headline": "Nagano's \"Shin-Wada Tunnel\" temporarily closed due to vehicles getting stuck and an accident...",
    "headline_original": "長野の「新和田トンネル」が一時通行止めに スタックと事故が発生 ...",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
-    "ja"
+    "ja",
+    "pt"
    ],
    "sources": [
     {
@@ -148,6 +178,14 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-24T23:29:00Z"
+    },
+    {
+     "title": "Acidente com neve fecha túnel Shin-Wada em Nagano",
+     "title_en": "Snow accident closes Shin-Wada Tunnel in Nagano",
+     "url": "https://alternativa.co.jp/noticias/japao/203827/acidente-com-neve-fecha-tunel-shin-wada-em-nagano/",
+     "outlet": "alternativa",
+     "lang": "pt",
+     "published": "2026-12-25T15:25:00Z"
     }
    ]
   },
