@@ -1,10 +1,39 @@
 {
- "generated": "2026-12-26T04:08:39Z",
+ "generated": "2026-12-26T07:27:03Z",
  "incidents": [
+  {
+   "id": 305,
+   "date": "2026-12-25T16:01:00Z",
+   "last_update": "2026-12-25T16:01:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A passenger car and a road bike collided in a tunnel. A man in his 50s was unconscious...",
+   "headline_original": "トンネル内で乗用車とロードバイクが衝突 50代くらいの男性が意識 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "トンネル内で乗用車とロードバイクが衝突 50代くらいの男性が意識 ...",
+     "title_en": "A passenger car and a road bike collided in a tunnel. A man in his 50s was unconscious...",
+     "url": "https://www.fnn.jp/articles/-/1179394",
+     "outlet": "FNNプライムオンライン",
+     "lang": "ja",
+     "published": "2026-12-25T16:01:00Z"
+    }
+   ]
+  },
   {
    "id": 303,
    "date": "2026-12-25T14:23:00Z",
-   "last_update": "2026-12-25T14:25:00Z",
+   "last_update": "2026-12-25T20:48:00Z",
    "country": "South Korea",
    "tunnel": "Seongnam Yeosu Tunnel",
    "types": [
@@ -12,10 +41,10 @@
    ],
    "dead": null,
    "injured": 4,
-   "headline": "Four people injured in a series of rear-end collisions within an hour at the Seongnam Yeosu Tunnel",
-   "headline_original": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
+   "headline": "A series of traffic accidents in Seongnam Yeosu Tunnel… 4 people injured",
+   "headline_original": "성남 여수터널서 잇단 교통사고…4명 부상",
    "translated": true,
-   "source_count": 2,
+   "source_count": 5,
    "languages": [
     "ko"
    ],
@@ -35,6 +64,38 @@
      "outlet": "경기일보",
      "lang": "ko",
      "published": "2026-12-25T14:25:00Z"
+    },
+    {
+     "title": "성남 여수터널서 잇단 교통사고…4명 부상",
+     "title_en": "A series of traffic accidents in Seongnam Yeosu Tunnel… 4 people injured",
+     "url": "https://www.fnnews.com/news/202612261321451119",
+     "outlet": "파이낸셜뉴스",
+     "lang": "ko",
+     "published": "2026-12-25T15:22:00Z"
+    },
+    {
+     "title": "성남 여수터널서 1시간 만에 또 추돌사고...4명 부상",
+     "title_en": "Another rear-end collision in the Seongnam Yeosu Tunnel within an hour... 4 people injured",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612261616314688",
+     "outlet": "YTN",
+     "lang": "ko",
+     "published": "2026-12-25T16:01:00Z"
+    },
+    {
+     "title": "성남 여수터널에서 잇단 교통사고…4명 부상",
+     "title_en": "A series of traffic accidents in the Seongnam Yeosu Tunnel… 4 people injured",
+     "url": "https://www.yna.co.kr/view/MYH20261226008500038",
+     "outlet": "연합뉴스",
+     "lang": "ko",
+     "published": "2026-12-25T17:07:00Z"
+    },
+    {
+     "title": "성남 여수터널서 1시간 새 4중·6중 추돌사고…4명 부상",
+     "title_en": "Four- and six-vehicle pileups within an hour at Seongnam Yeosu Tunnel… Four people injured",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B1%EB%82%A8-%EC%97%AC%EC%88%98%ED%84%B0%EB%84%90%EC%84%9C-1%EC%8B%9C%EA%B0%84-%EC%83%88-4%EC%A4%91-6%EC%A4%91-%EC%B6%94%EB%8F%8C%EC%82%AC%EA%B3%A0-4%EB%AA%85-%EB%B6%80%EC%83%81/ar-AA2klSca",
+     "outlet": "데일리안 on MSN",
+     "lang": "ko",
+     "published": "2026-12-25T20:48:00Z"
     }
    ]
   },
@@ -64,6 +125,35 @@
      "outlet": "재경일보",
      "lang": "ko",
      "published": "2026-12-25T11:52:00Z"
+    }
+   ]
+  },
+  {
+   "id": 304,
+   "date": "2026-12-25T11:11:00Z",
+   "last_update": "2026-12-25T11:11:00Z",
+   "country": "Russia",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "In Sochi, a person died in a traffic accident involving a shuttle minibus at the entrance to a tunnel.",
+   "headline_original": "В Сочи человек погиб в ДТП с вахтовым микроавтобусом на въезде в тоннель",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ru"
+   ],
+   "sources": [
+    {
+     "title": "В Сочи человек погиб в ДТП с вахтовым микроавтобусом на въезде в тоннель",
+     "title_en": "In Sochi, a person died in a traffic accident involving a shuttle minibus at the entrance to a tunnel.",
+     "url": "https://rg.ru/2026/12/26/reg-ufo/v-sochi-chelovek-pogib-v-dtp-s-vahtovym-mikroavtobusom-na-vezde-v-tonnel.html",
+     "outlet": "Российская газета",
+     "lang": "ru",
+     "published": "2026-12-25T11:11:00Z"
     }
    ]
   },
@@ -6963,7 +7053,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-24T10:44:00Z",
+   "last_update": "2026-12-25T12:44:00Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -6973,13 +7063,14 @@
    ],
    "dead": 26,
    "injured": 10,
-   "headline": "Silver sedan swerves and hits guardrail at tunnel exit in Zhejiang",
-   "headline_original": "Silver sedan swerves and hits guardrail at tunnel exit in Zhejiang",
+   "headline": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
+   "headline_original": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
    "translated": false,
-   "source_count": 5,
+   "source_count": 6,
    "languages": [
     "en",
     "es",
+    "ru",
     "zh"
    ],
    "sources": [
@@ -7062,6 +7153,22 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-24T10:44:00Z"
+    },
+    {
+     "title": "В Китае при пожаре в автомобильном тоннеле погибли 26 человек",
+     "title_en": "26 people died in a fire in a road tunnel in China",
+     "url": "https://report.az/ru/drugie-strany/v-kitae-pri-pozhare-v-avtomobilnom-tonnele-pogibli-26-chelovek",
+     "outlet": "Report.az",
+     "lang": "ru",
+     "published": "2026-12-25T11:08:00Z"
+    },
+    {
+     "title": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
+     "title_en": null,
+     "url": "https://report.az/en/other-countries/26-dead-10-injured-in-tunnel-fire-in-china-s-fujian-province",
+     "outlet": "Report.az",
+     "lang": "en",
+     "published": "2026-12-25T12:44:00Z"
     }
    ]
   },
@@ -8456,7 +8563,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-24T20:17:00Z",
+   "last_update": "2026-12-25T16:07:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -8642,6 +8749,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-24T20:17:00Z"
+    },
+    {
+     "title": "“一路多方”提升应急能力，实战演练筑牢隧道安全防线",
+     "title_en": "\"Multiple parties along the way\" enhance emergency response capabilities, and real-world drills strengthen the tunnel safety defense line",
+     "url": "https://news.qq.com/rain/a/20261226A0AY8600",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-25T16:07:00Z"
     }
    ]
   },
