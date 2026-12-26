@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-26T15:51:55Z",
+ "generated": "2026-12-26T19:09:43Z",
  "incidents": [
+  {
+   "id": 316,
+   "date": "2026-12-26T08:02:00Z",
+   "last_update": "2026-12-26T08:02:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Morcate",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Varenna: Car overturns on Provincial Road 72 – Panic in the Morcate tunnel",
+   "headline_original": "Varenna, auto si ribalta sulla Provinciale 72: paura nella galleria di Morcate",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Varenna, auto si ribalta sulla Provinciale 72: paura nella galleria di Morcate",
+     "title_en": "Varenna: Car overturns on Provincial Road 72 – Panic in the Morcate tunnel",
+     "url": "https://www.laprovinciaunicatv.it/stories/lecco/lago/varenna-auto-si-ribalta-sulla-provinciale-72-paura-nella-galleria-di-morcate-o_4022226_11/",
+     "outlet": "La Provincia Unica Tv",
+     "lang": "it",
+     "published": "2026-12-26T08:02:00Z"
+    }
+   ]
+  },
   {
    "id": 313,
    "date": "2026-12-26T06:49:00Z",
@@ -60,6 +90,35 @@
    ]
   },
   {
+   "id": 314,
+   "date": "2026-12-26T01:37:00Z",
+   "last_update": "2026-12-26T01:37:00Z",
+   "country": "China",
+   "tunnel": "Tsiken Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": 26,
+   "injured": 10,
+   "headline": "26 dead, 10 injured in China highway tunnel fire",
+   "headline_original": "26 dead, 10 injured in China highway tunnel fire",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "26 dead, 10 injured in China highway tunnel fire",
+     "title_en": null,
+     "url": "https://operativmm.az/en/post/26-dead-10-injured-in-china-highway-tunnel-fire/94339",
+     "outlet": "operativmm",
+     "lang": "en",
+     "published": "2026-12-26T01:37:00Z"
+    }
+   ]
+  },
+  {
    "id": 308,
    "date": "2026-12-26T00:23:03Z",
    "last_update": "2026-12-26T00:23:03Z",
@@ -85,6 +144,35 @@
      "outlet": "YouTube on MSN",
      "lang": "sv",
      "published": "2026-12-26T00:23:03Z"
+    }
+   ]
+  },
+  {
+   "id": 315,
+   "date": "2026-12-25T23:41:00Z",
+   "last_update": "2026-12-25T23:41:00Z",
+   "country": "United States",
+   "tunnel": "Botale Tunnel",
+   "types": [
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Train derails near Botale Tunnel on main line",
+   "headline_original": "Train derails near Botale Tunnel on main line",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Train derails near Botale Tunnel on main line",
+     "title_en": null,
+     "url": "https://www.dailymirror.lk/breaking-news/Train-derails-near-Botale-Tunnel-on-main-line/108-358065",
+     "outlet": "Daily Mirror",
+     "lang": "en",
+     "published": "2026-12-25T23:41:00Z"
     }
    ]
   },
@@ -286,7 +374,7 @@
    "headline": "A series of traffic accidents in Seongnam Yeosu Tunnel… 4 people injured",
    "headline_original": "성남 여수터널서 잇단 교통사고…4명 부상",
    "translated": true,
-   "source_count": 6,
+   "source_count": 7,
    "languages": [
     "ko"
    ],
@@ -354,6 +442,14 @@
      "outlet": "인사이트 on MSN",
      "lang": "ko",
      "published": "2026-12-25T23:45:17Z"
+    },
+    {
+     "title": "성남 여수터널 4중·6중 잇단 추돌…4명 부상",
+     "title_en": "Four- and six-vehicle pileups in Seongnam Yeosu Tunnel… Four people injured",
+     "url": "https://www.theonetv.kr/news/articleView.html?idxno=258445",
+     "outlet": "OBC",
+     "lang": "ko",
+     "published": "2026-12-26T00:26:00Z"
     },
     {
      "title": "시흥·포천 공장에서 화재...터널 안 추돌 사고도 잇달아 / YTN",
@@ -3557,7 +3653,7 @@
    "headline": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "headline_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "translated": false,
-   "source_count": 16,
+   "source_count": 17,
    "languages": [
     "en",
     "fr",
@@ -3693,6 +3789,14 @@
      "outlet": "Mid-Day on MSN",
      "lang": "en",
      "published": "2026-12-25T23:25:00Z"
+    },
+    {
+     "title": "Mumbai-Pune Expressway crash: 83-year-old woman killed, driver seriously injured inside Missing Link tunnel",
+     "title_en": null,
+     "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-pune-expressway-crash-83-year-old-woman-killed-driver-seriously-injured-inside-missing-link-tunnel-23665644",
+     "outlet": "Mid-Day",
+     "lang": "en",
+     "published": "2026-12-26T00:35:00Z"
     },
     {
      "title": "Elderly woman dies in bus crash in Missing Link tunnel on Mumbai-Pune Expressway",
@@ -6371,7 +6475,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-24T03:01:32Z",
+   "last_update": "2026-12-26T08:14:40Z",
    "country": "United States",
    "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
@@ -6383,8 +6487,8 @@
    ],
    "dead": 36,
    "injured": null,
-   "headline": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
-   "headline_original": "Man Charged After I-80 Tunnel Crash Deaths Enters Not Guilty Pleas",
+   "headline": "Snakeheads in flooded tunnel puddles",
+   "headline_original": "Snakeheads in flooded tunnel puddles",
    "translated": false,
    "source_count": 7,
    "languages": [
@@ -6480,6 +6584,14 @@
      "outlet": "IT'S HISTORY on MSN",
      "lang": "en",
      "published": "2026-12-24T03:01:32Z"
+    },
+    {
+     "title": "Snakeheads in flooded tunnel puddles",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/news/other/snakeheads-in-flooded-tunnel-puddles/vi-AA2knnF0",
+     "outlet": "Bass Fishing Productions on MSN",
+     "lang": "en",
+     "published": "2026-12-26T08:14:40Z"
     }
    ]
   },
