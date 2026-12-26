@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-26T07:27:03Z",
+ "generated": "2026-12-26T09:59:25Z",
  "incidents": [
+  {
+   "id": 308,
+   "date": "2026-12-26T00:23:03Z",
+   "last_update": "2026-12-26T00:23:03Z",
+   "country": "Sweden",
+   "tunnel": null,
+   "types": [
+    "flood"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Explorers enter a tunnel system beneath the city",
+   "headline_original": "Explorers enter a tunnel system beneath the city",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "sv"
+   ],
+   "sources": [
+    {
+     "title": "Explorers enter a tunnel system beneath the city",
+     "title_en": "Explorers enter a tunnel system beneath the city",
+     "url": "https://www.msn.com/en-au/news/other/explorers-enter-a-tunnel-system-beneath-the-city/vi-AA2kmfDH",
+     "outlet": "YouTube on MSN",
+     "lang": "sv",
+     "published": "2026-12-26T00:23:03Z"
+    }
+   ]
+  },
+  {
+   "id": 306,
+   "date": "2026-12-25T17:02:00Z",
+   "last_update": "2026-12-25T17:02:00Z",
+   "country": "South Korea",
+   "tunnel": "Seongnam's Yeosu Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Four-Vehicle and Six-Vehicle Collisions Occur Sequentially in Seongnam's Yeosu Tunnel, Leaving Four Injured",
+   "headline_original": "Four-Vehicle and Six-Vehicle Collisions Occur Sequentially in Seongnam's Yeosu Tunnel, Leaving Four Injured",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Four-Vehicle and Six-Vehicle Collisions Occur Sequentially in Seongnam's Yeosu Tunnel, Leaving Four Injured",
+     "title_en": null,
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910463",
+     "outlet": "SBS News",
+     "lang": "en",
+     "published": "2026-12-25T17:02:00Z"
+    }
+   ]
+  },
   {
    "id": 305,
    "date": "2026-12-25T16:01:00Z",
@@ -31,9 +89,38 @@
    ]
   },
   {
+   "id": 307,
+   "date": "2026-12-25T16:01:00Z",
+   "last_update": "2026-12-25T16:01:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car and bicycle accident in a tunnel in Ryujin Village, Tanabe City/Wakayama",
+   "headline_original": "田辺市龍神村のトンネルで乗用車と自転車の事故/和歌山",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "田辺市龍神村のトンネルで乗用車と自転車の事故/和歌山",
+     "title_en": "Car and bicycle accident in a tunnel in Ryujin Village, Tanabe City/Wakayama",
+     "url": "https://news.wbs.co.jp/222769",
+     "outlet": "news.wbs",
+     "lang": "ja",
+     "published": "2026-12-25T16:01:00Z"
+    }
+   ]
+  },
+  {
    "id": 303,
    "date": "2026-12-25T14:23:00Z",
-   "last_update": "2026-12-25T20:48:00Z",
+   "last_update": "2026-12-25T23:45:17Z",
    "country": "South Korea",
    "tunnel": "Seongnam Yeosu Tunnel",
    "types": [
@@ -44,7 +131,7 @@
    "headline": "A series of traffic accidents in Seongnam Yeosu Tunnel… 4 people injured",
    "headline_original": "성남 여수터널서 잇단 교통사고…4명 부상",
    "translated": true,
-   "source_count": 5,
+   "source_count": 6,
    "languages": [
     "ko"
    ],
@@ -74,6 +161,14 @@
      "published": "2026-12-25T15:22:00Z"
     },
     {
+     "title": "성남 여수터널 안팎서 추돌 잇따라…차량 10대·4명 부상",
+     "title_en": "A series of rear-end collisions inside and outside the Seongnam Yeosu Tunnel… 10 vehicles and 4 people injured",
+     "url": "https://news.jkn.co.kr/post/1197977",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-25T15:34:00Z"
+    },
+    {
      "title": "성남 여수터널서 1시간 만에 또 추돌사고...4명 부상",
      "title_en": "Another rear-end collision in the Seongnam Yeosu Tunnel within an hour... 4 people injured",
      "url": "https://www.ytn.co.kr/_ln/0103_202612261616314688",
@@ -96,6 +191,14 @@
      "outlet": "데일리안 on MSN",
      "lang": "ko",
      "published": "2026-12-25T20:48:00Z"
+    },
+    {
+     "title": "성남 여수터널서 4중 추돌 사고 났는데... 1시간 뒤 80m 옆에서 또 6중 추돌",
+     "title_en": "There was a four-car pileup in the Seongnam Yeosu Tunnel... and an hour later, another six-car pileup occurred 80 meters away.",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B1%EB%82%A8-%EC%97%AC%EC%88%98%ED%84%B0%EB%84%90%EC%84%9C-4%EC%A4%91-%EC%B6%94%EB%8F%8C-%EC%82%AC%EA%B3%A0-%EB%82%AC%EB%8A%94%EB%8D%B0-1%EC%8B%9C%EA%B0%84-%EB%92%A4-80m-%EC%98%86%EC%97%90%EC%84%9C-%EB%98%90-6%EC%A4%91-%EC%B6%94%EB%8F%8C/ar-AA2kmOQb",
+     "outlet": "인사이트 on MSN",
+     "lang": "ko",
+     "published": "2026-12-25T23:45:17Z"
     }
    ]
   },
@@ -3267,7 +3370,7 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-25T04:20:00Z",
+   "last_update": "2026-12-26T00:59:00Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
@@ -3283,7 +3386,7 @@
    "headline": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "headline_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "translated": false,
-   "source_count": 13,
+   "source_count": 15,
    "languages": [
     "en",
     "fr",
@@ -3395,6 +3498,22 @@
      "outlet": "लोकमत न्यूज हिन्दी",
      "lang": "hi",
      "published": "2026-12-25T04:20:00Z"
+    },
+    {
+     "title": "Mumbai-Pune Expressway: Woman killed as car crashes inside Missing Link tunnel",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/news/other/mumbai-pune-expressway-woman-killed-as-car-crashes-inside-missing-link-tunnel/ar-AA2km8HL",
+     "outlet": "Mid-Day on MSN",
+     "lang": "en",
+     "published": "2026-12-25T23:25:00Z"
+    },
+    {
+     "title": "Elderly woman dies in bus crash in Missing Link tunnel on Mumbai-Pune Expressway",
+     "title_en": null,
+     "url": "https://indianexpress.com/article/cities/pune/mumbai-pune-expressway-missing-link-tunnel-bus-crash-woman-killed-11021785/",
+     "outlet": "The Indian Express",
+     "lang": "en",
+     "published": "2026-12-26T00:59:00Z"
     }
    ]
   },
