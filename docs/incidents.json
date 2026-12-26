@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-26T13:07:26Z",
+ "generated": "2026-12-26T15:51:55Z",
  "incidents": [
+  {
+   "id": 313,
+   "date": "2026-12-26T06:49:00Z",
+   "last_update": "2026-12-26T06:49:00Z",
+   "country": "Belgium",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Saorge tunnels closed after an accident; the Roya Valley cut off from traffic on the RD 6204",
+   "headline_original": "Les tunnels de Saorge fermés après un accident, la vallée de la Roya coupée à la circulation sur la RD 6204",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Les tunnels de Saorge fermés après un accident, la vallée de la Roya coupée à la circulation sur la RD 6204",
+     "title_en": "The Saorge tunnels closed after an accident; the Roya Valley cut off from traffic on the RD 6204",
+     "url": "https://www.nicematin.com/info-trafic/les-tunnels-de-saorge-fermes-apres-un-accident-la-vallee-de-la-roya-coupee-a-la-circulation-sur-la-rd-6204-10781645",
+     "outlet": "Nice-Matin",
+     "lang": "fr",
+     "published": "2026-12-26T06:49:00Z"
+    }
+   ]
+  },
   {
    "id": 311,
    "date": "2026-12-26T03:01:00Z",
@@ -62,7 +91,7 @@
   {
    "id": 310,
    "date": "2026-12-25T23:07:00Z",
-   "last_update": "2026-12-25T23:07:00Z",
+   "last_update": "2026-12-26T00:16:00Z",
    "country": "South Korea",
    "tunnel": "Banggok Tunnel",
    "types": [
@@ -73,7 +102,7 @@
    "headline": "Car fire in Banggok Tunnel on the Iksan-Jangsu Expressway… No casualties",
    "headline_original": "익산장수고속도로 방곡터널 승용차 화재…인명피해 없어",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -85,6 +114,14 @@
      "outlet": "파이낸셜뉴스",
      "lang": "ko",
      "published": "2026-12-25T23:07:00Z"
+    },
+    {
+     "title": "익산장수고속도로 방곡터널서 차량 화재···570만 원 피해",
+     "title_en": "Vehicle fire in Banggok Tunnel on the Iksan-Jangsu Expressway··· 5.7 million KRW in damages",
+     "url": "https://www.jjan.kr/article/20261226500119",
+     "outlet": "전북일보",
+     "lang": "ko",
+     "published": "2026-12-26T00:16:00Z"
     }
    ]
   },
@@ -115,6 +152,35 @@
      "outlet": "北國新聞",
      "lang": "ja",
      "published": "2026-12-25T23:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": 312,
+   "date": "2026-12-25T22:40:00Z",
+   "last_update": "2026-12-25T22:40:00Z",
+   "country": "South Korea",
+   "tunnel": "Jangsu Banggok Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car fire in Jangsu Banggok Tunnel… extinguished in 15 minutes",
+   "headline_original": "장수 방곡터널서 승용차 화재…15분 만에 진화",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "장수 방곡터널서 승용차 화재…15분 만에 진화",
+     "title_en": "Car fire in Jangsu Banggok Tunnel… extinguished in 15 minutes",
+     "url": "https://news.jkn.co.kr/post/1198611",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-25T22:40:00Z"
     }
    ]
   },
@@ -3491,7 +3557,7 @@
    "headline": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "headline_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
    "translated": false,
-   "source_count": 15,
+   "source_count": 16,
    "languages": [
     "en",
     "fr",
@@ -3597,12 +3663,28 @@
      "published": "2026-12-25T00:37:00Z"
     },
     {
+     "title": "हरमुज जलडमरुमध्य के पास नौसैनिक बारूदी सुरंगों से टकराकर दो और ...",
+     "title_en": "Two more ships hit naval mines near the Strait of Hormuz and...",
+     "url": "https://www.lokmatnews.in/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-a001-w02/",
+     "outlet": "लोकमत न्यूज हिन्दी",
+     "lang": "hi",
+     "published": "2026-12-25T03:31:00Z"
+    },
+    {
      "title": "होर्मुज जलडमरूमध्य के पास नौसैनिक बारूदी सुरंगों की चपेट में आने ...",
      "title_en": "Falling victim to naval mines near the Strait of Hormuz...",
      "url": "https://www.lokmatnews.in/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc-a001-w01/",
      "outlet": "लोकमत न्यूज हिन्दी",
      "lang": "hi",
      "published": "2026-12-25T04:20:00Z"
+    },
+    {
+     "title": "एक्सप्रेसवे की सुरंग में दर्दनाक दुर्घटना, महिला की मौत से हड़कंप",
+     "title_en": "Fatal accident in expressway tunnel, woman's death causes panic",
+     "url": "https://jantaserishta.com/local/maharashtra/tragic-accident-in-expressway-tunnel-womans-death-causes-a-stir-4969952",
+     "outlet": "जनता से रिश्ता",
+     "lang": "hi",
+     "published": "2026-12-25T23:18:00Z"
     },
     {
      "title": "Mumbai-Pune Expressway: Woman killed as car crashes inside Missing Link tunnel",
