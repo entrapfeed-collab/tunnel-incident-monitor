@@ -1,6 +1,51 @@
 {
- "generated": "2026-12-26T19:09:43Z",
+ "generated": "2026-12-26T21:55:24Z",
  "incidents": [
+  {
+   "id": 317,
+   "date": "2026-12-26T13:03:00Z",
+   "last_update": "2026-12-26T13:39:00Z",
+   "country": "Spain",
+   "tunnel": "Túnel Cerrado",
+   "types": [
+    "crash"
+   ],
+   "dead": 1,
+   "injured": null,
+   "headline": "One person killed in a traffic accident in the Cerrado de Calderón tunnel in the city of Málaga",
+   "headline_original": "Un muerto en un accidente de tráfico en el túnel de Cerrado de Calderón, en Málaga capital",
+   "translated": true,
+   "source_count": 3,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Un fallecido en un grave accidente de tráfico en la entrada del túnel de Cerrado de Calderón de Málaga",
+     "title_en": "One person killed in a serious traffic accident at the entrance to the Cerrado de Calderón tunnel in Málaga",
+     "url": "https://www.diariosur.es/sucesos/fallecido-grave-accidente-trafico-entrada-tunel-cerrado-20261226220347-nt.html",
+     "outlet": "Diario Sur",
+     "lang": "es",
+     "published": "2026-12-26T13:03:00Z"
+    },
+    {
+     "title": "Un hombre fallece en un accidente entre dos vehículos en la A-7 a la entrada del túnel de Cerrado de Calderón",
+     "title_en": "Man dies in a collision between two vehicles on the A-7 at the entrance to the Cerrado de Calderón tunnel",
+     "url": "https://www.axarquiaplus.es/un-hombre-fallece-en-un-accidente-entre-dos-vehiculos-en-la-a-7-a-la-entrada-del-tunel-de-cerrado-de-calderon/",
+     "outlet": "AxarquiaPlus",
+     "lang": "es",
+     "published": "2026-12-26T13:17:00Z"
+    },
+    {
+     "title": "Un muerto en un accidente de tráfico en el túnel de Cerrado de Calderón, en Málaga capital",
+     "title_en": "One person killed in a traffic accident in the Cerrado de Calderón tunnel in the city of Málaga",
+     "url": "https://www.malagahoy.es/malaga/muerto-accidente-trafico-tunel-cerrado-calderon-malaga-capital_0_2008823175.html",
+     "outlet": "Málaga Hoy",
+     "lang": "es",
+     "published": "2026-12-26T13:39:00Z"
+    }
+   ]
+  },
   {
    "id": 316,
    "date": "2026-12-26T08:02:00Z",
@@ -7471,7 +7516,7 @@
   {
    "id": 98,
    "date": "2026-12-16T09:20:00Z",
-   "last_update": "2026-12-25T12:44:00Z",
+   "last_update": "2026-12-25T16:01:00Z",
    "country": "China",
    "tunnel": "Jikeng Tunnel",
    "types": [
@@ -7481,10 +7526,10 @@
    ],
    "dead": 26,
    "injured": 10,
-   "headline": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
-   "headline_original": "26 dead, 10 injured in tunnel fire in China's Fujian Province",
+   "headline": "Fire in a road tunnel in China kills 26 people",
+   "headline_original": "Fire in a road tunnel in China kills 26 people",
    "translated": false,
-   "source_count": 6,
+   "source_count": 7,
    "languages": [
     "en",
     "es",
@@ -7587,6 +7632,14 @@
      "outlet": "Report.az",
      "lang": "en",
      "published": "2026-12-25T12:44:00Z"
+    },
+    {
+     "title": "Fire in a road tunnel in China kills 26 people",
+     "title_en": null,
+     "url": "https://1news.az/en/news/20261226094004801-Fire-in-a-road-tunnel-in-China-kills-26-people",
+     "outlet": "1news.az",
+     "lang": "en",
+     "published": "2026-12-25T16:01:00Z"
     }
    ]
   },
