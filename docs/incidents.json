@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-26T09:59:25Z",
+ "generated": "2026-12-26T13:07:26Z",
  "incidents": [
+  {
+   "id": 311,
+   "date": "2026-12-26T03:01:00Z",
+   "last_update": "2026-12-26T03:01:00Z",
+   "country": "France",
+   "tunnel": "Tenda Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "ANAS awards the contract for the widening of the Colle di Tenda Tunnel; a €109.4 million contract to the consortium led by Amplia",
+   "headline_original": "Anas aggiudica l'allargamento del Tunnel del Colle di Tenda; appalto da €109,4 milioni al gruppo guidato da Amplia",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Anas aggiudica l'allargamento del Tunnel del Colle di Tenda; appalto da €109,4 milioni al gruppo guidato da Amplia",
+     "title_en": "ANAS awards the contract for the widening of the Colle di Tenda Tunnel; a €109.4 million contract to the consortium led by Amplia",
+     "url": "https://www.ilgiornaleditalia.it/news/mondo-imprese/847045/anas-aggiudica-l-allargamento-del-tunnel-del-colle-di-tenda-appalto-da-109-4-milioni-al-gruppo-guidato-da-amplia.html",
+     "outlet": "Il Giornale d'Italia",
+     "lang": "it",
+     "published": "2026-12-26T03:01:00Z"
+    }
+   ]
+  },
   {
    "id": 308,
    "date": "2026-12-26T00:23:03Z",
@@ -27,6 +56,65 @@
      "outlet": "YouTube on MSN",
      "lang": "sv",
      "published": "2026-12-26T00:23:03Z"
+    }
+   ]
+  },
+  {
+   "id": 310,
+   "date": "2026-12-25T23:07:00Z",
+   "last_update": "2026-12-25T23:07:00Z",
+   "country": "South Korea",
+   "tunnel": "Banggok Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car fire in Banggok Tunnel on the Iksan-Jangsu Expressway… No casualties",
+   "headline_original": "익산장수고속도로 방곡터널 승용차 화재…인명피해 없어",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "익산장수고속도로 방곡터널 승용차 화재…인명피해 없어",
+     "title_en": "Car fire in Banggok Tunnel on the Iksan-Jangsu Expressway… No casualties",
+     "url": "https://www.fnnews.com/news/202612262107392811",
+     "outlet": "파이낸셜뉴스",
+     "lang": "ko",
+     "published": "2026-12-25T23:07:00Z"
+    }
+   ]
+  },
+  {
+   "id": 309,
+   "date": "2026-12-25T23:01:00Z",
+   "last_update": "2026-12-25T23:01:00Z",
+   "country": "Japan",
+   "tunnel": "Genpei Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident and fire near the Genpei Tunnel on National Route 8, resulting in a complete road closure. Oyabe, Anrakuji.",
+   "headline_original": "国道8号源平トンネル付近で事故、出火 全面通行止め 小矢部・安楽寺",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "国道8号源平トンネル付近で事故、出火 全面通行止め 小矢部・安楽寺",
+     "title_en": "Accident and fire near the Genpei Tunnel on National Route 8, resulting in a complete road closure. Oyabe, Anrakuji.",
+     "url": "https://www.hokkoku.co.jp/articles/-/2334045",
+     "outlet": "北國新聞",
+     "lang": "ja",
+     "published": "2026-12-25T23:01:00Z"
     }
    ]
   },
@@ -120,10 +208,11 @@
   {
    "id": 303,
    "date": "2026-12-25T14:23:00Z",
-   "last_update": "2026-12-25T23:45:17Z",
+   "last_update": "2026-12-26T02:59:00Z",
    "country": "South Korea",
    "tunnel": "Seongnam Yeosu Tunnel",
    "types": [
+    "fire",
     "crash"
    ],
    "dead": null,
@@ -199,6 +288,22 @@
      "outlet": "인사이트 on MSN",
      "lang": "ko",
      "published": "2026-12-25T23:45:17Z"
+    },
+    {
+     "title": "시흥·포천 공장에서 화재...터널 안 추돌 사고도 잇달아 / YTN",
+     "title_en": "Fires at Siheung and Pocheon factories... followed by a series of rear-end collisions in tunnels / YTN",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%8B%9C%ED%9D%A5-%ED%8F%AC%EC%B2%9C-%EA%B3%B5%EC%9E%A5%EC%97%90%EC%84%9C-%ED%99%94%EC%9E%AC%ED%84%B0%EB%84%90-%EC%95%88-%EC%B6%94%EB%8F%8C-%EC%82%AC%EA%B3%A0%EB%8F%84-%EC%9E%87%EB%8B%AC%EC%95%84-ytn/vi-AA2kmKJv",
+     "outlet": "YTN on MSN",
+     "lang": "ko",
+     "published": "2026-12-26T02:08:18Z"
+    },
+    {
+     "title": "시흥·포천 공장에서 화재...터널 안 추돌 사고도 잇달아",
+     "title_en": "Fires at Siheung and Pocheon factories... followed by a series of rear-end collisions in tunnels",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612261959272304",
+     "outlet": "YTN",
+     "lang": "ko",
+     "published": "2026-12-26T02:59:00Z"
     }
    ]
   },
