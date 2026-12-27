@@ -1,21 +1,50 @@
 {
- "generated": "2026-12-27T19:10:08Z",
+ "generated": "2026-12-27T21:55:39Z",
  "incidents": [
   {
-   "id": 333,
-   "date": "2026-12-27T09:47:00Z",
-   "last_update": "2026-12-27T09:47:00Z",
-   "country": "France",
-   "tunnel": "Siaix Tunnel",
+   "id": 337,
+   "date": "2026-12-27T13:47:00Z",
+   "last_update": "2026-12-27T13:47:00Z",
+   "country": "Canada",
+   "tunnel": "Karnaphuli Tunnel",
    "types": [
     "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "Savoie: Nearly 40 firefighters mobilized for a fatal accident in the Siaix Tunnel",
-   "headline_original": "Savoie : près de 40 pompiers mobilisés pour un accident mortel dans le tunnel du Siaix",
-   "translated": true,
+   "headline": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
+   "headline_original": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
+   "translated": false,
    "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
+     "title_en": null,
+     "url": "https://www.observerbd.com/news/616698",
+     "outlet": "The Daily Observer",
+     "lang": "en",
+     "published": "2026-12-27T13:47:00Z"
+    }
+   ]
+  },
+  {
+   "id": 333,
+   "date": "2026-12-27T09:47:00Z",
+   "last_update": "2026-12-27T11:41:00Z",
+   "country": "France",
+   "tunnel": "Siaix Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": 1,
+   "injured": null,
+   "headline": "One dead and four seriously injured in a head-on collision in the Siaix Tunnel",
+   "headline_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
+   "translated": true,
+   "source_count": 2,
    "languages": [
     "fr"
    ],
@@ -27,6 +56,14 @@
      "outlet": "ici",
      "lang": "fr",
      "published": "2026-12-27T09:47:00Z"
+    },
+    {
+     "title": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
+     "title_en": "One dead and four seriously injured in a head-on collision in the Siaix Tunnel",
+     "url": "https://www.savoie-news.fr/reportages/societe/article/un-mort-et-quatre-blesses-graves-dans-une-collision-frontale-au-tunnel-du-siaix",
+     "outlet": "savoie-news",
+     "lang": "fr",
+     "published": "2026-12-27T11:41:00Z"
     }
    ]
   },
@@ -148,6 +185,43 @@
    ]
   },
   {
+   "id": 335,
+   "date": "2026-12-27T00:37:00Z",
+   "last_update": "2026-12-27T05:30:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Bertè",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
+   "headline_original": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
+     "title_en": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
+     "url": "https://www.ilsecoloxix.it/genova/news/auto-fuoco-galleria-paura-a26-k9h3necc/",
+     "outlet": "Il Secolo XIX",
+     "lang": "it",
+     "published": "2026-12-27T00:37:00Z"
+    },
+    {
+     "title": "Auto a Gpl in fiamme nella galleria Bertè, A26 bloccata verso Gravellona Toce. Quattro chilometri di coda",
+     "title_en": "LPG-powered car on fire in the Bertè tunnel, A26 blocked towards Gravellona Toce. Two-and-a-half-mile tailback",
+     "url": "https://genovaquotidiana.com/2026/12/27/auto-a-gpl-in-fiamme-nella-galleria-berte-a26-bloccata-verso-gravellona-toce-quattro-chilometri-di-coda/",
+     "outlet": "GenovaQuotidiana",
+     "lang": "it",
+     "published": "2026-12-27T05:30:00Z"
+    }
+   ]
+  },
+  {
    "id": 325,
    "date": "2026-12-26T23:18:00Z",
    "last_update": "2026-12-26T23:18:00Z",
@@ -235,9 +309,38 @@
    ]
   },
   {
+   "id": 336,
+   "date": "2026-12-26T18:21:00Z",
+   "last_update": "2026-12-26T18:21:00Z",
+   "country": "United States",
+   "tunnel": "Caldecott Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Berkeley Hills, CA – Rider Seriously Injured in Motorcycle Crash on SR-24 in Caldecott Tunnel",
+   "headline_original": "Berkeley Hills, CA – Rider Seriously Injured in Motorcycle Crash on SR-24 in Caldecott Tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Berkeley Hills, CA – Rider Seriously Injured in Motorcycle Crash on SR-24 in Caldecott Tunnel",
+     "title_en": null,
+     "url": "https://www.pacificattorneygroup.com/accident-news/berkeley-hills-ca-rider-seriously-injured-in-motorcycle-crash-on-sr-24-in-caldecott-tunnel/",
+     "outlet": "Pacific Attorney Group",
+     "lang": "en",
+     "published": "2026-12-26T18:21:00Z"
+    }
+   ]
+  },
+  {
    "id": 324,
    "date": "2026-12-26T17:13:00Z",
-   "last_update": "2026-12-26T17:13:00Z",
+   "last_update": "2026-12-27T05:08:00Z",
    "country": "India",
    "tunnel": "Mandi Bypass Tunnel",
    "types": [
@@ -245,11 +348,12 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Chaos due to fire in the Mandi Bypass Tunnel; fire brigade team brings it under control",
-   "headline_original": "मंडी बाईपास की सुरंग में आग से अफरातफरी, दमकल टीम ने पाया काबू",
-   "translated": true,
-   "source_count": 1,
+   "headline": "Car Catches Fire Inside Mandi Bypass Tunnel, All Occupants Safe; Traffic Restored",
+   "headline_original": "Car Catches Fire Inside Mandi Bypass Tunnel, All Occupants Safe; Traffic Restored",
+   "translated": false,
+   "source_count": 2,
    "languages": [
+    "en",
     "hi"
    ],
    "sources": [
@@ -260,6 +364,14 @@
      "outlet": "जनता से रिश्ता",
      "lang": "hi",
      "published": "2026-12-26T17:13:00Z"
+    },
+    {
+     "title": "Car Catches Fire Inside Mandi Bypass Tunnel, All Occupants Safe; Traffic Restored",
+     "title_en": null,
+     "url": "https://thenewshimachal.com/2026/12/car-catches-fire-inside-mandi-bypass-tunnel-all-occupants-safe-traffic-restored/",
+     "outlet": "The News Himachal",
+     "lang": "en",
+     "published": "2026-12-27T05:08:00Z"
     }
    ]
   },
@@ -813,7 +925,7 @@
   {
    "id": 310,
    "date": "2026-12-25T23:07:00Z",
-   "last_update": "2026-12-26T22:41:00Z",
+   "last_update": "2026-12-27T12:42:00Z",
    "country": "Germany",
    "tunnel": "Banggok Tunnel",
    "types": [
@@ -822,12 +934,13 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Vehicle fire in Banggok Tunnel on the Iksan-Jangsu Expressway… Traffic was temporarily congested",
-   "headline_original": "익산장수고속도로 방곡터널서 차량 화재…한때 정체",
-   "translated": true,
+   "headline": "Car fire in Banggok Tunnel, Jangsu... extinguished in 15 minutes",
+   "headline_original": "Car fire in Banggok Tunnel, Jangsu... extinguished in 15 minutes",
+   "translated": false,
    "source_count": 4,
    "languages": [
     "de",
+    "en",
     "es",
     "fr",
     "ko"
@@ -880,6 +993,14 @@
      "outlet": "JKN News",
      "lang": "fr",
      "published": "2026-12-26T22:41:00Z"
+    },
+    {
+     "title": "Car fire in Banggok Tunnel, Jangsu... extinguished in 15 minutes",
+     "title_en": null,
+     "url": "https://news.jkn.co.kr/editions/english/post/1200962",
+     "outlet": "JKN News",
+     "lang": "en",
+     "published": "2026-12-27T12:42:00Z"
     }
    ]
   },
