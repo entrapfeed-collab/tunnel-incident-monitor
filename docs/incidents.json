@@ -1,6 +1,94 @@
 {
- "generated": "2026-12-27T10:02:56Z",
+ "generated": "2026-12-27T13:14:26Z",
  "incidents": [
+  {
+   "id": 329,
+   "date": "2026-12-27T04:45:00Z",
+   "last_update": "2026-12-27T04:45:00Z",
+   "country": "Turkey",
+   "tunnel": "Bolu Mountain Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "An SUV caught fire near the Bolu Mountain Tunnel and became unusable",
+   "headline_original": "Bolu Dağı Tüneli yakınında cip alev aldı, kullanılamaz hale geldi",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Bolu Dağı Tüneli yakınında cip alev aldı, kullanılamaz hale geldi",
+     "title_en": "An SUV caught fire near the Bolu Mountain Tunnel and became unusable",
+     "url": "https://www.haberkenti.com/bolu-dagi-tuneli-yakininda-cip-alev-aldi-kullanilamaz-hale-geldi",
+     "outlet": "haberkenti.com",
+     "lang": "tr",
+     "published": "2026-12-27T04:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": 328,
+   "date": "2026-12-27T04:35:00Z",
+   "last_update": "2026-12-27T04:35:00Z",
+   "country": "France",
+   "tunnel": "Tunnel Epine",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Savoie Accident in the Épine Tunnel on the A43: Traffic is disrupted",
+   "headline_original": "Savoie Accident dans le tunnel de l'Epine sur l'A43 : la circulation est perturbée",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Savoie Accident dans le tunnel de l'Epine sur l'A43 : la circulation est perturbée",
+     "title_en": "Savoie Accident in the Épine Tunnel on the A43: Traffic is disrupted",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/27/accident-dans-le-tunnel-de-l-epine-sur-l-a43-la-circulation-est-perturbee",
+     "outlet": "Le Dauphiné Libéré",
+     "lang": "fr",
+     "published": "2026-12-27T04:35:00Z"
+    }
+   ]
+  },
+  {
+   "id": 331,
+   "date": "2026-12-27T01:23:00Z",
+   "last_update": "2026-12-27T01:23:00Z",
+   "country": "Spain",
+   "tunnel": "Túnel Málaga",
+   "types": [
+    "crash",
+    "flood"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A man dies after being hit by a car as he got out of his vehicle following an accident in a tunnel in Málaga",
+   "headline_original": "Muere un hombre atropellado al salir de su coche tras un accidente en un túnel de Málaga",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Muere un hombre atropellado al salir de su coche tras un accidente en un túnel de Málaga",
+     "title_en": "A man dies after being hit by a car as he got out of his vehicle following an accident in a tunnel in Málaga",
+     "url": "https://www.lavozdelsur.es/ediciones/malaga/muere-un-hombre-atropellado-al-salir-de-su-coche-tras-un-accidente-en-un-tunel-de-malaga.html",
+     "outlet": "lavozdelsur",
+     "lang": "es",
+     "published": "2026-12-27T01:23:00Z"
+    }
+   ]
+  },
   {
    "id": 327,
    "date": "2026-12-27T01:00:02Z",
@@ -293,7 +381,7 @@
   {
    "id": 317,
    "date": "2026-12-26T12:15:00Z",
-   "last_update": "2026-12-27T01:18:00Z",
+   "last_update": "2026-12-27T03:06:00Z",
    "country": "Spain",
    "tunnel": "Túnel Cerrado",
    "types": [
@@ -304,7 +392,7 @@
    "headline": "One person killed in a traffic accident in a tunnel on the A-7 in Málaga",
    "headline_original": "Un fallecido en un accidente de tráfico en un túnel de la A-7 en Málaga",
    "translated": true,
-   "source_count": 8,
+   "source_count": 9,
    "languages": [
     "es"
    ],
@@ -380,13 +468,21 @@
      "outlet": "AZ Costa del Sol",
      "lang": "es",
      "published": "2026-12-27T01:18:00Z"
+    },
+    {
+     "title": "Muere un hombre en un accidente de tráfico en el túnel del Cerrado de Calderón en la autovía A-7, en Málaga",
+     "title_en": "Man dies in a traffic accident in the Cerrado de Calderón tunnel on the A-7 highway in Málaga",
+     "url": "https://www.europapress.es/andalucia/malaga-00356/noticia-muere-hombre-accidente-trafico-tunel-cerrado-calderon-autovia-malaga-20261227101528.html",
+     "outlet": "Europa Press",
+     "lang": "es",
+     "published": "2026-12-27T03:06:00Z"
     }
    ]
   },
   {
    "id": 316,
    "date": "2026-12-26T08:02:00Z",
-   "last_update": "2026-12-26T08:02:00Z",
+   "last_update": "2026-12-27T03:12:10Z",
    "country": "Italy",
    "tunnel": "Galleria Morcate",
    "types": [
@@ -395,10 +491,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Varenna: Car overturns on Provincial Road 72 – Panic in the Morcate tunnel",
-   "headline_original": "Varenna, auto si ribalta sulla Provinciale 72: paura nella galleria di Morcate",
+   "headline": "Car overturns on the SP72 near the Morcate tunnel",
+   "headline_original": "Auto si ribalta sulla SP72 nei pressi della galleria di Morcate",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "it"
    ],
@@ -410,6 +506,14 @@
      "outlet": "La Provincia Unica Tv",
      "lang": "it",
      "published": "2026-12-26T08:02:00Z"
+    },
+    {
+     "title": "Auto si ribalta sulla SP72 nei pressi della galleria di Morcate",
+     "title_en": "Car overturns on the SP72 near the Morcate tunnel",
+     "url": "https://www.msn.com/it-it/notizie/other/auto-si-ribalta-sulla-sp72-nei-pressi-della-galleria-di-morcate/ar-AA2kpDQD",
+     "outlet": "Lecco Notizie on MSN",
+     "lang": "it",
+     "published": "2026-12-27T03:12:10Z"
     }
    ]
   },
@@ -590,8 +694,8 @@
   {
    "id": 310,
    "date": "2026-12-25T23:07:00Z",
-   "last_update": "2026-12-26T09:16:00Z",
-   "country": "South Korea",
+   "last_update": "2026-12-26T22:41:00Z",
+   "country": "Germany",
    "tunnel": "Banggok Tunnel",
    "types": [
     "fire",
@@ -602,8 +706,10 @@
    "headline": "Vehicle fire in Banggok Tunnel on the Iksan-Jangsu Expressway… Traffic was temporarily congested",
    "headline_original": "익산장수고속도로 방곡터널서 차량 화재…한때 정체",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
+    "de",
+    "es",
     "ko"
    ],
    "sources": [
@@ -630,6 +736,22 @@
      "outlet": "KBS 뉴스",
      "lang": "ko",
      "published": "2026-12-26T09:16:00Z"
+    },
+    {
+     "title": "Pkw-Brand im Banggok-Tunnel in Jangsu nach 15 Minuten gelöscht",
+     "title_en": "Car fire in the Banggok Tunnel in Jangsu extinguished after 15 minutes",
+     "url": "https://news.jkn.co.kr/editions/german/post/1200967",
+     "outlet": "JKN News",
+     "lang": "de",
+     "published": "2026-12-26T22:41:00Z"
+    },
+    {
+     "title": "Incendio de un turismo en el túnel de Banggok en Jangsu... extinguido en 15 minutos",
+     "title_en": "Car fire in the Banggok Tunnel in Jangsu... extinguished in 15 minutes",
+     "url": "https://news.jkn.co.kr/editions/spanish/post/1200965",
+     "outlet": "JKN News",
+     "lang": "es",
+     "published": "2026-12-26T22:41:00Z"
     }
    ]
   },
@@ -1344,6 +1466,35 @@
      "title_en": null,
      "url": "https://telanganatoday.com/tag/slbc-tunnel-collapse",
      "outlet": "Telangana Today",
+     "lang": "en",
+     "published": "2026-12-24T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 330,
+   "date": "2026-12-24T16:00:00Z",
+   "last_update": "2026-12-24T16:00:00Z",
+   "country": "United Kingdom",
+   "tunnel": "Two-trailer Crash Near Menora Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Two-trailer Crash Near Menora Tunnel Causes Massive 20km Crawl",
+   "headline_original": "Two-trailer Crash Near Menora Tunnel Causes Massive 20km Crawl",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Two-trailer Crash Near Menora Tunnel Causes Massive 20km Crawl",
+     "title_en": null,
+     "url": "https://www.bernama.com/en/news.php?id=2651858",
+     "outlet": "BERNAMA",
      "lang": "en",
      "published": "2026-12-24T16:00:00Z"
     }
@@ -4065,7 +4216,7 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-27T00:56:00Z",
+   "last_update": "2026-12-27T05:08:00Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
@@ -4081,7 +4232,7 @@
    "headline": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "headline_original": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "translated": false,
-   "source_count": 23,
+   "source_count": 24,
    "languages": [
     "en",
     "fr",
@@ -4297,6 +4448,14 @@
      "outlet": "himachaldastak",
      "lang": "hi",
      "published": "2026-12-27T00:56:00Z"
+    },
+    {
+     "title": "मेघालय खदान हादसा: मौत की सुरंग में फिर उतरी NDRF, CM संगमा ने दिए सख्त ...",
+     "title_en": "Meghalaya mine accident: NDRF enters the tunnel of death again, CM Sangma issues strict...",
+     "url": "https://www.timesnowhindi.com/india/meghalaya-mining-disaster-ndrf-searches-125-foot-deep-mine-death-toll-climbs-to-10-article-156729931",
+     "outlet": "Times Now Navbharat",
+     "lang": "hi",
+     "published": "2026-12-27T05:08:00Z"
     }
    ]
   },
@@ -7092,6 +7251,14 @@
      "outlet": "The Tribune on MSN",
      "lang": "en",
      "published": "2026-12-26T21:28:19Z"
+    },
+    {
+     "title": "Breaking! NHAI informs of car fire inside Tunnel-7 on Mandi bypass, all passengers safe",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/news/other/breaking-nhai-informs-of-car-fire-inside-tunnel-7-on-mandi-bypass-all-passengers-safe/vi-AA2kpc1b",
+     "outlet": "Asian News International on MSN",
+     "lang": "en",
+     "published": "2026-12-27T01:30:46Z"
     },
     {
      "title": "Man dies after being hit by vehicle in Malaga motorway tunnel",
