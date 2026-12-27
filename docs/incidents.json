@@ -1,10 +1,68 @@
 {
- "generated": "2026-12-26T21:55:24Z",
+ "generated": "2026-12-27T01:30:45Z",
  "incidents": [
+  {
+   "id": 320,
+   "date": "2026-12-26T14:59:00Z",
+   "last_update": "2026-12-26T14:59:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "An accident during a race? A car and a road bike collided in a tunnel, resulting in a man...",
+   "headline_original": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性 ...",
+     "title_en": "An accident during a race? A car and a road bike collided in a tunnel, resulting in a man...",
+     "url": "https://www.asahi.co.jp/webnews/pages/abc_64385.html",
+     "outlet": "朝日放送テレビ",
+     "lang": "ja",
+     "published": "2026-12-26T14:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": 318,
+   "date": "2026-12-26T14:37:00Z",
+   "last_update": "2026-12-26T14:37:00Z",
+   "country": "United States",
+   "tunnel": "Fort McHenry Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Pair exits without injury after car fire in Fort McHenry tunnel",
+   "headline_original": "Pair exits without injury after car fire in Fort McHenry tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Pair exits without injury after car fire in Fort McHenry tunnel",
+     "title_en": null,
+     "url": "https://www.cbsnews.com/baltimore/news/pair-exits-without-injury-after-car-fire-in-fort-mchenry-tunnel/",
+     "outlet": "CBS News",
+     "lang": "en",
+     "published": "2026-12-26T14:37:00Z"
+    }
+   ]
+  },
   {
    "id": 317,
    "date": "2026-12-26T13:03:00Z",
-   "last_update": "2026-12-26T13:39:00Z",
+   "last_update": "2026-12-26T14:18:39Z",
    "country": "Spain",
    "tunnel": "Túnel Cerrado",
    "types": [
@@ -12,10 +70,10 @@
    ],
    "dead": 1,
    "injured": null,
-   "headline": "One person killed in a traffic accident in the Cerrado de Calderón tunnel in the city of Málaga",
-   "headline_original": "Un muerto en un accidente de tráfico en el túnel de Cerrado de Calderón, en Málaga capital",
+   "headline": "A man dies after being hit by a car following an accident in an A-7 tunnel in Málaga",
+   "headline_original": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "es"
    ],
@@ -43,6 +101,14 @@
      "outlet": "Málaga Hoy",
      "lang": "es",
      "published": "2026-12-26T13:39:00Z"
+    },
+    {
+     "title": "Un hombre muere atropellado tras sufrir un accidente en un túnel de la A-7 en Málaga",
+     "title_en": "A man dies after being hit by a car following an accident in an A-7 tunnel in Málaga",
+     "url": "https://www.msn.com/es-es/noticias/otras/un-hombre-muere-atropellado-tras-sufrir-un-accidente-en-un-t%C3%BAnel-de-la-a-7-en-m%C3%A1laga/ar-AA2ko8kX",
+     "outlet": "20 minutos on MSN",
+     "lang": "es",
+     "published": "2026-12-26T14:18:39Z"
     }
    ]
   },
@@ -73,6 +139,35 @@
      "outlet": "La Provincia Unica Tv",
      "lang": "it",
      "published": "2026-12-26T08:02:00Z"
+    }
+   ]
+  },
+  {
+   "id": 319,
+   "date": "2026-12-26T07:47:00Z",
+   "last_update": "2026-12-26T07:47:00Z",
+   "country": "United Kingdom",
+   "tunnel": null,
+   "types": [
+    "collapse"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "SLBC tunnel deaths: KTR questions Rahul Gandhi’s silence",
+   "headline_original": "SLBC tunnel deaths: KTR questions Rahul Gandhi’s silence",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "SLBC tunnel deaths: KTR questions Rahul Gandhi’s silence",
+     "title_en": null,
+     "url": "https://hyderabadmail.com/ktr-rahul-gandhi-meghalaya-mine-deaths-slbc-collapse/",
+     "outlet": "hyderabadmail",
+     "lang": "en",
+     "published": "2026-12-26T07:47:00Z"
     }
    ]
   },
