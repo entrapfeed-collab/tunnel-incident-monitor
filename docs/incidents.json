@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-27T04:11:16Z",
+ "generated": "2026-12-27T07:22:56Z",
  "incidents": [
+  {
+   "id": 322,
+   "date": "2026-12-26T22:34:00Z",
+   "last_update": "2026-12-26T22:34:00Z",
+   "country": "India",
+   "tunnel": "Bindrabani Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+   "headline_original": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Five escape as SUV catches fire inside tunnel on Himachal's Kiratpur-Manali highway",
+     "title_en": null,
+     "url": "https://www.newindianexpress.com/india/2026/Dec/27/five-escape-as-suv-catches-fire-inside-tunnel-on-himachals-kiratpur-manali-highway",
+     "outlet": "The New Indian Express",
+     "lang": "en",
+     "published": "2026-12-26T22:34:00Z"
+    }
+   ]
+  },
+  {
+   "id": 323,
+   "date": "2026-12-26T15:30:00Z",
+   "last_update": "2026-12-26T15:30:00Z",
+   "country": "Singapore",
+   "tunnel": "Woodsville Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Motorcyclist turns part-time traffic marshal after van skids and crashes near Woodsville Tunnel",
+   "headline_original": "Motorcyclist turns part-time traffic marshal after van skids and crashes near Woodsville Tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Motorcyclist turns part-time traffic marshal after van skids and crashes near Woodsville Tunnel",
+     "title_en": null,
+     "url": "https://www.asiaone.com/singapore/woodsville-tunnel-van-accident-motorcycle-traffic-marshal",
+     "outlet": "AsiaOne",
+     "lang": "en",
+     "published": "2026-12-26T15:30:00Z"
+    }
+   ]
+  },
   {
    "id": 320,
    "date": "2026-12-26T14:59:00Z",
@@ -109,6 +167,36 @@
      "outlet": "20 minutos on MSN",
      "lang": "es",
      "published": "2026-12-26T14:18:39Z"
+    }
+   ]
+  },
+  {
+   "id": 321,
+   "date": "2026-12-26T13:00:00Z",
+   "last_update": "2026-12-26T13:00:00Z",
+   "country": "South Korea",
+   "tunnel": "Samcheok Wolcheon Tunnel",
+   "types": [
+    "hazmat",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Tanker truck crashes near Samcheok Wolcheon Tunnel… Driver in his 20s killed",
+   "headline_original": "삼척 월천터널 인근서 탱크로리 추돌…20대 운전자 숨져",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "삼척 월천터널 인근서 탱크로리 추돌…20대 운전자 숨져",
+     "title_en": "Tanker truck crashes near Samcheok Wolcheon Tunnel… Driver in his 20s killed",
+     "url": "https://news.jkn.co.kr/post/1199836",
+     "outlet": "재경일보",
+     "lang": "ko",
+     "published": "2026-12-26T13:00:00Z"
     }
    ]
   },
@@ -3786,7 +3874,7 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-26T18:10:00Z",
+   "last_update": "2026-12-26T22:01:01Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
@@ -3799,10 +3887,10 @@
    ],
    "dead": 43,
    "injured": 47,
-   "headline": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
-   "headline_original": "Defilade Patch v0.1.261 Adds Tank Direct Fire and Tunnel Barracks",
+   "headline": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
+   "headline_original": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "translated": false,
-   "source_count": 19,
+   "source_count": 22,
    "languages": [
     "en",
     "fr",
@@ -3964,12 +4052,52 @@
      "published": "2026-12-26T11:03:00Z"
     },
     {
+     "title": "SUV catches fire inside tunnel in Himachal’s Mandi, occupants leap out to escape",
+     "title_en": null,
+     "url": "https://telanganatoday.com/suv-catches-fire-inside-tunnel-in-himachal-s-mandi-occupants-leap-out-to-escape",
+     "outlet": "Telangana Today",
+     "lang": "en",
+     "published": "2026-12-26T12:51:00Z"
+    },
+    {
+     "title": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
+     "title_en": null,
+     "url": "https://www.thestatesman.com/india/car-catches-fire-inside-tunnel-in-himachal-pradeshs-mandi-1503679081.html",
+     "outlet": "The Statesman",
+     "lang": "en",
+     "published": "2026-12-26T13:31:00Z"
+    },
+    {
+     "title": "सुरंग के अंदर SUV में लगी आग, यात्रियों ने कूदकर बचाई जान",
+     "title_en": "Fire breaks out in SUV inside tunnel; passengers jump out to save their lives",
+     "url": "https://jantaserishta.com/local/himachal-pradesh/himachal-pradesh-suv-catches-fire-inside-a-tunnel-in-mandi-passengers-escape-by-jumping-out-4970242",
+     "outlet": "जनता से रिश्ता",
+     "lang": "hi",
+     "published": "2026-12-26T16:00:00Z"
+    },
+    {
      "title": "Woman killed, bus driver injured in accident at Missing Link tunnel",
      "title_en": null,
      "url": "https://www.hindustantimes.com/cities/pune-news/woman-killed-bus-driver-injured-in-accident-at-missing-link-tunnel-101798311899580.html",
      "outlet": "Hindustan Times",
      "lang": "en",
      "published": "2026-12-26T18:10:00Z"
+    },
+    {
+     "title": "हिमाचल प्रदेश मंडी में सुरंग के अंदर एसयूवी में लगी आग, यात्रियों ...",
+     "title_en": "Fire breaks out in an SUV inside a tunnel in Mandi, Himachal Pradesh. Passengers…",
+     "url": "https://www.bhaskarhindi.com/other/hindi-suv-catches-fire-inside-tunnel-in-himachals-mandi-occupants-leap-out-to-escape-20261227103231-1412944",
+     "outlet": "दैनिक भास्कर हिंदी",
+     "lang": "hi",
+     "published": "2026-12-26T21:33:00Z"
+    },
+    {
+     "title": "Car catches fire inside tunnel in Himachal Pradesh's Mandi",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/autos/suvs/car-catches-fire-inside-tunnel-in-himachal-pradesh-s-mandi/ar-AA2kpkHx",
+     "outlet": "The Statesman on MSN",
+     "lang": "en",
+     "published": "2026-12-26T22:01:01Z"
     }
    ]
   },
@@ -6640,7 +6768,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-26T08:14:40Z",
+   "last_update": "2026-12-26T21:28:19Z",
    "country": "United States",
    "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
@@ -6757,6 +6885,14 @@
      "outlet": "Bass Fishing Productions on MSN",
      "lang": "en",
      "published": "2026-12-26T08:14:40Z"
+    },
+    {
+     "title": "Mandi tunnel fire: Moving SUV goes up in flames, occupants jump to safety",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/news/other/mandi-tunnel-fire-moving-suv-goes-up-in-flames-occupants-jump-to-safety/ar-AA2kpagD",
+     "outlet": "The Tribune on MSN",
+     "lang": "en",
+     "published": "2026-12-26T21:28:19Z"
     }
    ]
   },
