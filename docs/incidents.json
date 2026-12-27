@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-27T15:54:26Z",
+ "generated": "2026-12-27T19:10:08Z",
  "incidents": [
+  {
+   "id": 333,
+   "date": "2026-12-27T09:47:00Z",
+   "last_update": "2026-12-27T09:47:00Z",
+   "country": "France",
+   "tunnel": "Siaix Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Savoie: Nearly 40 firefighters mobilized for a fatal accident in the Siaix Tunnel",
+   "headline_original": "Savoie : près de 40 pompiers mobilisés pour un accident mortel dans le tunnel du Siaix",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Savoie : près de 40 pompiers mobilisés pour un accident mortel dans le tunnel du Siaix",
+     "title_en": "Savoie: Nearly 40 firefighters mobilized for a fatal accident in the Siaix Tunnel",
+     "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/savoie-pres-de-40-pompiers-mobilises-pour-un-accident-mortel-dans-le-tunnel-du-siaix-1038169",
+     "outlet": "ici",
+     "lang": "fr",
+     "published": "2026-12-27T09:47:00Z"
+    }
+   ]
+  },
   {
    "id": 329,
    "date": "2026-12-27T04:45:00Z",
@@ -144,6 +173,35 @@
      "outlet": "The Print",
      "lang": "en",
      "published": "2026-12-26T23:18:00Z"
+    }
+   ]
+  },
+  {
+   "id": 334,
+   "date": "2026-12-26T22:41:00Z",
+   "last_update": "2026-12-26T22:41:00Z",
+   "country": "China",
+   "tunnel": "Changshui Fanggu Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car fire breaks out in Changshui Fanggu Tunnel... extinguished after 15 minutes",
+   "headline_original": "长水防谷隧道内发生轿车火灾……15分钟后被扑灭",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "长水防谷隧道内发生轿车火灾……15分钟后被扑灭",
+     "title_en": "Car fire breaks out in Changshui Fanggu Tunnel... extinguished after 15 minutes",
+     "url": "https://news.jkn.co.kr/editions/chinese/post/1200964",
+     "outlet": "JKN News",
+     "lang": "zh",
+     "published": "2026-12-26T22:41:00Z"
     }
    ]
   },
@@ -362,7 +420,7 @@
   {
    "id": 322,
    "date": "2026-12-26T12:24:00Z",
-   "last_update": "2026-12-27T01:19:27Z",
+   "last_update": "2026-12-27T06:01:00Z",
    "country": "India",
    "tunnel": "Bindrabani Tunnel",
    "types": [
@@ -371,10 +429,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "SUV catches fire inside tunnel in Himachal's Mandi, occupants leap out to escape",
-   "headline_original": "SUV catches fire inside tunnel in Himachal's Mandi, occupants leap out to escape",
+   "headline": "Fortuner catches fire inside Mandi tunnel; five occupants escape",
+   "headline_original": "Fortuner catches fire inside Mandi tunnel; five occupants escape",
    "translated": false,
-   "source_count": 4,
+   "source_count": 6,
    "languages": [
     "en",
     "es",
@@ -412,13 +470,29 @@
      "outlet": "ThePrint हिंदी on MSN",
      "lang": "hi",
      "published": "2026-12-27T01:19:27Z"
+    },
+    {
+     "title": "Fortuner catches fire inside Mandi tunnel; five occupants escape",
+     "title_en": null,
+     "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1340082",
+     "outlet": "Daijiworld",
+     "lang": "en",
+     "published": "2026-12-27T05:05:00Z"
+    },
+    {
+     "title": "Himachal: Car catches fire inside Tunnel-7 on Mandi Bypass, all occupants safe",
+     "title_en": null,
+     "url": "https://firstindia.co.in/news/himachal-pradesh/himachal-car-catches-fire-inside-tunnel-7-on-mandi-bypass-all-occupants-safe-1798360302",
+     "outlet": "First India",
+     "lang": "en",
+     "published": "2026-12-27T06:01:00Z"
     }
    ]
   },
   {
    "id": 317,
    "date": "2026-12-26T12:15:00Z",
-   "last_update": "2026-12-27T03:06:00Z",
+   "last_update": "2026-12-27T08:08:00Z",
    "country": "Spain",
    "tunnel": "Túnel Cerrado",
    "types": [
@@ -429,7 +503,7 @@
    "headline": "One person killed in a traffic accident in a tunnel on the A-7 in Málaga",
    "headline_original": "Un fallecido en un accidente de tráfico en un túnel de la A-7 en Málaga",
    "translated": true,
-   "source_count": 9,
+   "source_count": 10,
    "languages": [
     "es"
    ],
@@ -513,6 +587,14 @@
      "outlet": "Europa Press",
      "lang": "es",
      "published": "2026-12-27T03:06:00Z"
+    },
+    {
+     "title": "Fallece un hombre de 56 años en un accidente de tráfico en el túnel del Cerrado de Calderón de la autovía A-7",
+     "title_en": "A 56-year-old man dies in a traffic accident in the Cerrado de Calderón tunnel on the A-7 highway",
+     "url": "https://www.eldiarioalerta.com/articulo/sucesos/fallece-un-hombre-de-56-anos-en-un-accidente-de-trafico-en-el-tunel-del-cerrado-de-calderon-de-la-autovia-a-7/20261227160811588488.html",
+     "outlet": "ALERTA El Diario de Cantabria",
+     "lang": "es",
+     "published": "2026-12-27T08:08:00Z"
     }
    ]
   },
