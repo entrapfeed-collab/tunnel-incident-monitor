@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:14:26Z",
+ "generated": "2026-12-27T15:54:26Z",
  "incidents": [
   {
    "id": 329,
@@ -206,6 +206,35 @@
    ]
   },
   {
+   "id": 332,
+   "date": "2026-12-26T16:00:00Z",
+   "last_update": "2026-12-26T16:00:00Z",
+   "country": "Japan",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": 1,
+   "injured": null,
+   "headline": "Car and bicycle collide in prefectural road tunnel, one person killed/Wakayama",
+   "headline_original": "県道トンネルで、車と自転車が衝突、1人死亡／和歌山",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "県道トンネルで、車と自転車が衝突、1人死亡／和歌山",
+     "title_en": "Car and bicycle collide in prefectural road tunnel, one person killed/Wakayama",
+     "url": "https://news.wbs.co.jp/222782",
+     "outlet": "news.wbs",
+     "lang": "ja",
+     "published": "2026-12-26T16:00:00Z"
+    }
+   ]
+  },
+  {
    "id": 323,
    "date": "2026-12-26T15:30:00Z",
    "last_update": "2026-12-26T15:30:00Z",
@@ -295,7 +324,7 @@
   {
    "id": 321,
    "date": "2026-12-26T13:00:00Z",
-   "last_update": "2026-12-26T13:00:00Z",
+   "last_update": "2026-12-26T19:59:00Z",
    "country": "South Korea",
    "tunnel": "Samcheok Wolcheon Tunnel",
    "types": [
@@ -307,7 +336,7 @@
    "headline": "Tanker truck crashes near Samcheok Wolcheon Tunnel… Driver in his 20s killed",
    "headline_original": "삼척 월천터널 인근서 탱크로리 추돌…20대 운전자 숨져",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ko"
    ],
@@ -319,6 +348,14 @@
      "outlet": "재경일보",
      "lang": "ko",
      "published": "2026-12-26T13:00:00Z"
+    },
+    {
+     "title": "삼척 월천터널 인근 사고 후 정차 승용차, 탱크로리에 들이받혀...20대 숨져",
+     "title_en": "A stopped car after an accident near the Samcheok Wolcheon Tunnel was hit by a tanker truck... A person in their 20s died.",
+     "url": "https://www.kado.net/news/articleView.html?idxno=2093865",
+     "outlet": "강원도민일보",
+     "lang": "ko",
+     "published": "2026-12-26T19:59:00Z"
     }
    ]
   },
@@ -710,6 +747,7 @@
    "languages": [
     "de",
     "es",
+    "fr",
     "ko"
    ],
    "sources": [
@@ -751,6 +789,14 @@
      "url": "https://news.jkn.co.kr/editions/spanish/post/1200965",
      "outlet": "JKN News",
      "lang": "es",
+     "published": "2026-12-26T22:41:00Z"
+    },
+    {
+     "title": "Incendie d'une voiture dans le tunnel de Banggok à Jangsu... éteint en 15 minutes",
+     "title_en": "Car fire in the Banggok Tunnel in Jangsu... extinguished in 15 minutes",
+     "url": "https://news.jkn.co.kr/editions/french/post/1200966",
+     "outlet": "JKN News",
+     "lang": "fr",
      "published": "2026-12-26T22:41:00Z"
     }
    ]
