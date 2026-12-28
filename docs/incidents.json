@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:55:39Z",
+ "generated": "2026-12-28T01:40:00Z",
  "incidents": [
   {
    "id": 337,
@@ -187,7 +187,7 @@
   {
    "id": 335,
    "date": "2026-12-27T00:37:00Z",
-   "last_update": "2026-12-27T05:30:00Z",
+   "last_update": "2026-12-27T16:00:00Z",
    "country": "Italy",
    "tunnel": "Galleria Bertè",
    "types": [
@@ -198,7 +198,7 @@
    "headline": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
    "headline_original": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "it"
    ],
@@ -218,6 +218,14 @@
      "outlet": "GenovaQuotidiana",
      "lang": "it",
      "published": "2026-12-27T05:30:00Z"
+    },
+    {
+     "title": "Auto a GPL in fiamme nella galleria Bertè sull’A26, intossicati e autostrada bloccata",
+     "title_en": "LPG car on fire in the Bertè tunnel on the A26, people overcome by fumes and highway blocked",
+     "url": "https://www.ligurianotizie.it/auto-a-gpl-in-fiamme-nella-galleria-berte-sulla26-intossicati-e-autostrada-bloccata/2026/12/28/1292426/",
+     "outlet": "LiguriaNotizie.it",
+     "lang": "it",
+     "published": "2026-12-27T16:00:00Z"
     }
    ]
   },
@@ -7375,7 +7383,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-27T01:34:00Z",
+   "last_update": "2026-12-27T16:13:55Z",
    "country": "United States",
    "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
@@ -7390,7 +7398,7 @@
    "headline": "Snakeheads in flooded tunnel puddles",
    "headline_original": "Snakeheads in flooded tunnel puddles",
    "translated": false,
-   "source_count": 8,
+   "source_count": 9,
    "languages": [
     "en",
     "ko",
@@ -7516,6 +7524,22 @@
      "outlet": "SUR in English",
      "lang": "en",
      "published": "2026-12-27T01:34:00Z"
+    },
+    {
+     "title": "SUV catches fire inside tunnel on Kiratpur-Manali highway",
+     "title_en": null,
+     "url": "https://timesofindia.indiatimes.com/city/chandigarh/suv-catches-fire-inside-tunnel-on-kiratpur-manali-highway/articleshow/137089605.cms",
+     "outlet": "The Times of India",
+     "lang": "en",
+     "published": "2026-12-27T13:36:00Z"
+    },
+    {
+     "title": "Midnight purple Nissan GT-R Spec-V flames and tunnel sounds",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/news/other/midnight-purple-nissan-gt-r-spec-v-flames-and-tunnel-sounds/vi-AA2kqIuT",
+     "outlet": "CarSpotterQVS on MSN",
+     "lang": "en",
+     "published": "2026-12-27T16:13:55Z"
     }
    ]
   },
