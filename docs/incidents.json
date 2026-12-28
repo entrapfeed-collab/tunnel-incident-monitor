@@ -1,11 +1,40 @@
 {
- "generated": "2026-12-28T01:40:00Z",
+ "generated": "2026-12-28T04:26:58Z",
  "incidents": [
   {
+   "id": 338,
+   "date": "2026-12-27T18:13:00Z",
+   "last_update": "2026-12-27T18:13:00Z",
+   "country": "India",
+   "tunnel": "Atal Tunnel",
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+   "headline_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
+     "outlet": "Hindustan Times on MSN",
+     "lang": "en",
+     "published": "2026-12-27T18:13:00Z"
+    }
+   ]
+  },
+  {
    "id": 337,
-   "date": "2026-12-27T13:47:00Z",
+   "date": "2026-12-27T13:36:00Z",
    "last_update": "2026-12-27T13:47:00Z",
-   "country": "Canada",
+   "country": "India",
    "tunnel": "Karnaphuli Tunnel",
    "types": [
     "crash"
@@ -15,11 +44,19 @@
    "headline": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
    "headline_original": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "en"
    ],
    "sources": [
+    {
+     "title": "Two workers killed as pickup truck overturns inside Karnaphuli Tunnel",
+     "title_en": null,
+     "url": "https://tob.news/two-workers-killed-as-pickup-truck-overturns-inside-karnaphuli-tunnel/",
+     "outlet": "tob",
+     "lang": "en",
+     "published": "2026-12-27T13:36:00Z"
+    },
     {
      "title": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
      "title_en": null,
@@ -7383,7 +7420,7 @@
   {
    "id": 126,
    "date": "2026-12-17T07:05:25Z",
-   "last_update": "2026-12-27T16:13:55Z",
+   "last_update": "2026-12-27T18:57:00Z",
    "country": "United States",
    "tunnel": "Man Charged After I-80 Tunnel",
    "types": [
@@ -7398,7 +7435,7 @@
    "headline": "Snakeheads in flooded tunnel puddles",
    "headline_original": "Snakeheads in flooded tunnel puddles",
    "translated": false,
-   "source_count": 9,
+   "source_count": 11,
    "languages": [
     "en",
     "ko",
@@ -7540,6 +7577,22 @@
      "outlet": "CarSpotterQVS on MSN",
      "lang": "en",
      "published": "2026-12-27T16:13:55Z"
+    },
+    {
+     "title": "SUV catches fire inside Mandi tunnel",
+     "title_en": null,
+     "url": "https://www.hindustantimes.com/cities/chandigarh-news/suv-catches-fire-inside-mandi-tunnel-101798397717761.html",
+     "outlet": "Hindustan Times",
+     "lang": "en",
+     "published": "2026-12-27T18:12:00Z"
+    },
+    {
+     "title": "Occupants escape unhurt as SUV catches fire inside Mandi tunnel",
+     "title_en": null,
+     "url": "https://www.tribuneindia.com/news/himachal/occupants-escape-unhurt-as-suv-catches-fire-inside-mandi-tunnel/",
+     "outlet": "The Tribune",
+     "lang": "en",
+     "published": "2026-12-27T18:57:00Z"
     }
    ]
   },
