@@ -1,6 +1,131 @@
 {
- "generated": "2026-12-28T10:26:23Z",
+ "generated": "2026-12-28T13:31:41Z",
  "incidents": [
+  {
+   "id": 346,
+   "date": "2026-12-28T04:55:00Z",
+   "last_update": "2026-12-28T04:55:00Z",
+   "country": "Germany",
+   "tunnel": "Lessingtunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Unfall in Hamburg: Brille vergessen – Senior (87) prallt mit Auto gegen Lessingtunnel",
+   "headline_original": "Unfall in Hamburg: Brille vergessen – Senior (87) prallt mit Auto gegen Lessingtunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Unfall in Hamburg: Brille vergessen – Senior (87) prallt mit Auto gegen Lessingtunnel",
+     "title_en": null,
+     "url": "https://www.abendblatt.de/hamburg/altona/article414044195/brille-vergessen-senior-87-prallt-mit-auto-gegen-eingang-des-lessingtunnels.html",
+     "outlet": "Hamburger Abendblatt",
+     "lang": "de",
+     "published": "2026-12-28T04:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": 349,
+   "date": "2026-12-28T04:17:58Z",
+   "last_update": "2026-12-28T04:17:58Z",
+   "country": "New Zealand",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+   "headline_original": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/news/other/vdot-i-664n-at-monitor-merrimac-memorial-bridge-tunnel-reopens-following-incident/ar-AA2ktxiW",
+     "outlet": "WAVY.com on MSN",
+     "lang": "en",
+     "published": "2026-12-28T04:17:58Z"
+    }
+   ]
+  },
+  {
+   "id": 350,
+   "date": "2026-12-28T03:37:00Z",
+   "last_update": "2026-12-28T03:37:00Z",
+   "country": "Spain",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Un 2026 complicado en el Penedès entre el accidente de Gelida, el corte de los Túneles del Garraf y el incendio de Carme",
+   "headline_original": "Un 2026 complicado en el Penedès entre el accidente de Gelida, el corte de los Túneles del Garraf y el incendio de Carme",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Un 2026 complicado en el Penedès entre el accidente de Gelida, el corte de los Túneles del Garraf y el incendio de Carme",
+     "title_en": null,
+     "url": "https://laciutat.cat/es/laciutatdelpenedesgarraf/2026-complicado-en-penedes-entre-accidente-gelida-corte-tuneles-garraf-incendio-carme_908789_102.html",
+     "outlet": "La Ciutat",
+     "lang": "es",
+     "published": "2026-12-28T03:37:00Z"
+    }
+   ]
+  },
+  {
+   "id": 348,
+   "date": "2026-12-28T03:32:00Z",
+   "last_update": "2026-12-28T04:05:00Z",
+   "country": "Germany",
+   "tunnel": "Scheibengipfeltunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Unfall im Scheibengipfeltunnel",
+   "headline_original": "Unfall im Scheibengipfeltunnel",
+   "translated": false,
+   "source_count": 2,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Unfall im Scheibengipfeltunnel: Auto gerät auf Gegenfahrbahn",
+     "title_en": null,
+     "url": "https://www.gea.de/blaulicht_artikel,-unfall-im-scheibengipfeltunnel-auto-ger%C3%A4t-auf-gegenfahrbahn-_arid,7180529.html",
+     "outlet": "Reutlinger General-Anzeiger",
+     "lang": "de",
+     "published": "2026-12-28T03:32:00Z"
+    },
+    {
+     "title": "Unfall im Scheibengipfeltunnel",
+     "title_en": null,
+     "url": "https://www.schwaebische.de/regional/zollernalb/unfall-im-scheibengipfeltunnel-5113797",
+     "outlet": "Schwäbische Zeitung",
+     "lang": "de",
+     "published": "2026-12-28T04:05:00Z"
+    }
+   ]
+  },
   {
    "id": 343,
    "date": "2026-12-28T02:11:00Z",
@@ -186,40 +311,47 @@
    ]
   },
   {
-   "id": 338,
-   "date": "2026-12-27T17:55:00Z",
-   "last_update": "2026-12-27T18:13:00Z",
-   "country": "India",
-   "tunnel": "Atal Tunnel",
+   "id": 347,
+   "date": "2026-12-27T17:42:00Z",
+   "last_update": "2026-12-28T04:47:00Z",
+   "country": "Turkey",
+   "tunnel": null,
    "types": [
-    "fire",
-    "other"
+    "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
-   "headline_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+   "headline": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
+   "headline_original": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
    "translated": false,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
-    "en"
+    "tr"
    ],
    "sources": [
     {
-     "title": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
+     "title": "Cebeci tünelinde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi",
      "title_en": null,
-     "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
-     "outlet": "The Economic Times",
-     "lang": "en",
-     "published": "2026-12-27T17:55:00Z"
+     "url": "https://www.iha.com.tr/istanbul-haberleri/cebeci-tunelinde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-1000022349",
+     "outlet": "İhlas Haber Ajansı",
+     "lang": "tr",
+     "published": "2026-12-27T17:42:00Z"
     },
     {
-     "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+     "title": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
      "title_en": null,
-     "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
-     "outlet": "Hindustan Times on MSN",
-     "lang": "en",
-     "published": "2026-12-27T18:13:00Z"
+     "url": "https://www.yeniakit.com.tr/haber/istanbulda-tunelde-korkunc-kaza-tirin-carptigi-taksi-metrelerce-suruklendi-2041304.html",
+     "outlet": "Yeni Akit",
+     "lang": "tr",
+     "published": "2026-12-27T17:43:00Z"
+    },
+    {
+     "title": "Tünelde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi",
+     "title_en": null,
+     "url": "https://www.medyaege.com.tr/tunelde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-288095h.htm",
+     "outlet": "Medya Ege",
+     "lang": "tr",
+     "published": "2026-12-28T04:47:00Z"
     }
    ]
   },
@@ -479,11 +611,12 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Car on fire in A26 tunnel, people overcome by fumes rescued",
-   "headline_original": "Auto a fuoco in galleria dell'A26, soccorse persone intossicate",
-   "translated": true,
-   "source_count": 5,
+   "headline": "Car on fire in a tunnel on the A26: driver rescued, several people suffering from fume inhalation",
+   "headline_original": "Car on fire in a tunnel on the A26: driver rescued, several people suffering from fume inhalation",
+   "translated": false,
+   "source_count": 6,
    "languages": [
+    "en",
     "it"
    ],
    "sources": [
@@ -502,6 +635,14 @@
      "outlet": "GenovaQuotidiana",
      "lang": "it",
      "published": "2026-12-27T05:30:00Z"
+    },
+    {
+     "title": "Car on fire in a tunnel on the A26: driver rescued, several people suffering from fume inhalation",
+     "title_en": null,
+     "url": "https://genova.repubblica.it/en/news/2026/12/27/news/car_on_fire_in_a_tunnel_on_the_a26_driver_rescued_several_people_suffering_from_fume_inhalation-425829429/",
+     "outlet": "la Repubblica - Genova",
+     "lang": "en",
+     "published": "2026-12-27T14:52:00Z"
     },
     {
      "title": "Auto a GPL in fiamme nella galleria Bertè sull’A26, intossicati e autostrada bloccata",
@@ -526,6 +667,60 @@
      "outlet": "Primocanale",
      "lang": "it",
      "published": "2026-12-27T23:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 338,
+   "date": "2026-12-27T00:30:04Z",
+   "last_update": "2026-12-27T18:13:00Z",
+   "country": "India",
+   "tunnel": "Atal Tunnel",
+   "types": [
+    "fire",
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+   "headline_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+   "translated": false,
+   "source_count": 3,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Himachal: Car catches fire inside Tunnel-7 on Mandi bypass, all occupants safe",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/news/other/himachal-car-catches-fire-inside-tunnel-7-on-mandi-bypass-all-occupants-safe/ar-AA2kp7gY",
+     "outlet": "News18 on MSN",
+     "lang": "en",
+     "published": "2026-12-27T00:30:04Z"
+    },
+    {
+     "title": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
+     "title_en": null,
+     "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
+     "outlet": "The Economic Times",
+     "lang": "en",
+     "published": "2026-12-27T17:55:00Z"
+    },
+    {
+     "title": "Car catches fire inside Mandi Bypass tunnel, all occupants safe",
+     "title_en": null,
+     "url": "https://himachalscape.com/2026/12/28/car-catches-fire-inside-mandi-bypass-tunnel-all-occupants-safe/",
+     "outlet": "Himachal Scape",
+     "lang": "en",
+     "published": "2026-12-27T17:55:00Z"
+    },
+    {
+     "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+     "title_en": null,
+     "url": "https://www.msn.com/en-in/weather/general/himachal-tourists-stranded-in-snow-near-atal-tunnel-rescued/ar-AA2kr7AD",
+     "outlet": "Hindustan Times on MSN",
+     "lang": "en",
+     "published": "2026-12-27T18:13:00Z"
     }
    ]
   },
@@ -1146,20 +1341,23 @@
   {
    "id": 314,
    "date": "2026-12-26T01:37:00Z",
-   "last_update": "2026-12-26T01:37:00Z",
+   "last_update": "2026-12-27T20:07:00Z",
    "country": "China",
    "tunnel": "Tsiken Tunnel",
    "types": [
-    "fire"
+    "fire",
+    "crash",
+    "drill"
    ],
    "dead": 26,
    "injured": 10,
    "headline": "26 dead, 10 injured in China highway tunnel fire",
    "headline_original": "26 dead, 10 injured in China highway tunnel fire",
    "translated": false,
-   "source_count": 1,
+   "source_count": 3,
    "languages": [
-    "en"
+    "en",
+    "zh"
    ],
    "sources": [
     {
@@ -1169,6 +1367,22 @@
      "outlet": "operativmm",
      "lang": "en",
      "published": "2026-12-26T01:37:00Z"
+    },
+    {
+     "title": "舟山消防开展全市隧道火灾处置拉动教学演练",
+     "title_en": null,
+     "url": "https://news.qq.com/rain/a/20261228A0EAH800",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-27T19:29:00Z"
+    },
+    {
+     "title": "26 killed in China after truck catches fire in highway tunnel, police later detain 5 people for investigation",
+     "title_en": null,
+     "url": "https://mustsharenews.com/26-killed-in-china-tunnel/",
+     "outlet": "Must Share News",
+     "lang": "en",
+     "published": "2026-12-27T20:07:00Z"
     }
    ]
   },
@@ -10261,7 +10475,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-27T18:50:00Z",
+   "last_update": "2026-12-27T22:41:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -10275,7 +10489,7 @@
    "headline": "Joint Emergency Drill for Tunnel Fires",
    "headline_original": "隧道火灾联合应急演练",
    "translated": true,
-   "source_count": 8,
+   "source_count": 9,
    "languages": [
     "zh"
    ],
@@ -10471,6 +10685,30 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-27T18:50:00Z"
+    },
+    {
+     "title": "儋州消防开展隧道火灾灭火救援实战演练",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1121007026_121106994",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-27T19:30:00Z"
+    },
+    {
+     "title": "尖扎县消防救援大队联合州、县交通局开展隧道消防安全专项检查",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1120983017_121106869",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-27T19:55:00Z"
+    },
+    {
+     "title": "多方联动！巴万高速这场隧道火灾应急演练全程“实战化”",
+     "title_en": null,
+     "url": "https://bazhong.scol.com.cn/jtlvx/202612/83382803.html",
+     "outlet": "巴中频道",
+     "lang": "zh",
+     "published": "2026-12-27T22:41:00Z"
     }
    ]
   },
