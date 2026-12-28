@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:31:41Z",
+ "generated": "2026-12-28T16:09:22Z",
  "incidents": [
   {
    "id": 346,
@@ -158,7 +158,7 @@
   {
    "id": 342,
    "date": "2026-12-28T01:39:00Z",
-   "last_update": "2026-12-28T01:56:00Z",
+   "last_update": "2026-12-28T05:56:22Z",
    "country": "Japan",
    "tunnel": "Sapporo-Otaru Expressway's Hariusu Tunnel",
    "types": [
@@ -169,7 +169,7 @@
    "headline": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, resulting in injuries to passengers aged between 30 and 90...",
    "headline_original": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代〜90代の ...",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "ja"
    ],
@@ -189,6 +189,14 @@
      "outlet": "楽天Infoseek",
      "lang": "ja",
      "published": "2026-12-28T01:56:00Z"
+    },
+    {
+     "title": "札樽道・張碓トンネルで30代女性運転の車が追突事故、30代～80代の ...",
+     "title_en": "A car driven by a woman in her 30s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, involving people in their 30s to 80s...",
+     "url": "https://www.msn.com/ja-jp/news/other/%E6%9C%AD%E6%A8%BD%E9%81%93-%E5%BC%B5%E7%A2%93%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E3%81%A730%E4%BB%A3%E5%A5%B3%E6%80%A7%E9%81%8B%E8%BB%A2%E3%81%AE%E8%BB%8A%E3%81%8C%E8%BF%BD%E7%AA%81%E4%BA%8B%E6%95%85-30%E4%BB%A3-80%E4%BB%A3%E3%81%AE%E5%A5%B3%E6%80%A74%E4%BA%BA%E8%BB%BD%E5%82%B7-%E5%88%A5%E3%81%AE%E5%8D%98%E7%8B%AC%E4%BA%8B%E6%95%85%E3%81%A7%E6%B8%8B%E6%BB%9E%E3%81%97%E3%81%9F%E8%BB%8A%E5%88%97%E3%81%AE%E4%B8%AD-%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82/ar-AA2ksPJv",
+     "outlet": "TBS NEWS DIG on MSN",
+     "lang": "ja",
+     "published": "2026-12-28T05:56:22Z"
     }
    ]
   },
@@ -313,18 +321,18 @@
   {
    "id": 347,
    "date": "2026-12-27T17:42:00Z",
-   "last_update": "2026-12-28T04:47:00Z",
+   "last_update": "2026-12-28T13:15:00Z",
    "country": "Turkey",
-   "tunnel": null,
+   "tunnel": "Cebeci Tunnel",
    "types": [
     "crash"
    ],
    "dead": null,
    "injured": null,
-   "headline": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
-   "headline_original": "İstanbul’da tünelde korkunç kaza! TIR’ın çarptığı taksi metrelerce sürüklendi",
-   "translated": false,
-   "source_count": 3,
+   "headline": "The taxi hit by a truck in the Cebeci Tunnel was wrecked, and two people were injured.",
+   "headline_original": "Cebeci Tünelinde tırın çarptığı taksi hurdaya döndü , iki kişi yaralandı",
+   "translated": true,
+   "source_count": 5,
    "languages": [
     "tr"
    ],
@@ -352,6 +360,22 @@
      "outlet": "Medya Ege",
      "lang": "tr",
      "published": "2026-12-28T04:47:00Z"
+    },
+    {
+     "title": "Cebeci tünelinde feci kaza: Biri ağır 2 kişi yaralandı, tırın çarptığı taksi kağıt gibi ezildi - İstanbul",
+     "title_en": "Fatal accident in Cebeci Tunnel: Two people injured, one seriously; taxi hit by truck crushed like paper - Istanbul",
+     "url": "https://www.mersinhaber.com/haber-cebeci-tunelinde-feci-kaza-biri-agir-2-kisi-yaralandi-tirin-carptigi-taksi-kagit-gibi-ezildi-istanbul/881788",
+     "outlet": "Mersin Haber",
+     "lang": "tr",
+     "published": "2026-12-28T07:43:00Z"
+    },
+    {
+     "title": "Cebeci Tünelinde tırın çarptığı taksi hurdaya döndü , iki kişi yaralandı",
+     "title_en": "The taxi hit by a truck in the Cebeci Tunnel was wrecked, and two people were injured.",
+     "url": "https://www.haberport.com/haber/cebeci-tunelinde-tirin-carptigi-taksi-hurdaya-dondu-iki-kisi-yaralandi/96539",
+     "outlet": "haberport.com",
+     "lang": "tr",
+     "published": "2026-12-28T13:15:00Z"
     }
    ]
   },
@@ -4995,7 +5019,7 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-27T05:08:00Z",
+   "last_update": "2026-12-28T06:28:00Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
@@ -5003,6 +5027,7 @@
     "explosion",
     "hazmat",
     "crash",
+    "rail",
     "collapse",
     "flood"
    ],
@@ -5011,7 +5036,7 @@
    "headline": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "headline_original": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "translated": false,
-   "source_count": 24,
+   "source_count": 25,
    "languages": [
     "en",
     "fr",
@@ -5235,6 +5260,14 @@
      "outlet": "Times Now Navbharat",
      "lang": "hi",
      "published": "2026-12-27T05:08:00Z"
+    },
+    {
+     "title": "Delhi Metro's Golden Line hits milestone with simultaneous twin-tunnel breakthrough",
+     "title_en": null,
+     "url": "https://www.indiatoday.in/cities/delhi/story/delhi-metro-golden-line-twin-tunnels-simultaneous-breakthrough-ptag-3070219-2026-12-28",
+     "outlet": "India Today",
+     "lang": "en",
+     "published": "2026-12-28T06:28:00Z"
     }
    ]
   },
