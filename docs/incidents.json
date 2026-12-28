@@ -1,13 +1,72 @@
 {
- "generated": "2026-12-28T04:26:58Z",
+ "generated": "2026-12-28T07:55:21Z",
  "incidents": [
   {
+   "id": 340,
+   "date": "2026-12-27T23:48:00Z",
+   "last_update": "2026-12-27T23:48:00Z",
+   "country": "Japan",
+   "tunnel": "Ariu Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Breaking News] Multiple vehicles involved in an accident in the Ariu Tunnel on the Sapporo-Otaru Expressway, leaving three people injured...",
+   "headline_original": "【速報】札樽自動車道・張碓トンネルで複数台絡む事故 3人が負傷 ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【速報】札樽自動車道・張碓トンネルで複数台絡む事故 3人が負傷 ...",
+     "title_en": "[Breaking News] Multiple vehicles involved in an accident in the Ariu Tunnel on the Sapporo-Otaru Expressway, leaving three people injured...",
+     "url": "https://news.yahoo.co.jp/articles/42443c93b6ab1cedb472076cc47b5fec1ffd39f0",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-27T23:48:00Z"
+    }
+   ]
+  },
+  {
+   "id": 341,
+   "date": "2026-12-27T23:48:00Z",
+   "last_update": "2026-12-27T23:48:00Z",
+   "country": "Japan",
+   "tunnel": "Seiryoku Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Sanyo Expressway] Three vehicles involved near the Seiryoku Tunnel in Akaiwa City (southbound)...",
+   "headline_original": "【山陽自動車道】赤磐市の勢力トンネル付近（下り）で車3台が絡む ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【山陽自動車道】赤磐市の勢力トンネル付近（下り）で車3台が絡む ...",
+     "title_en": "[Sanyo Expressway] Three vehicles involved near the Seiryoku Tunnel in Akaiwa City (southbound)...",
+     "url": "https://news.yahoo.co.jp/articles/31f2980a8cd65cdba00b4b773391e17c04101f67",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-27T23:48:00Z"
+    }
+   ]
+  },
+  {
    "id": 338,
-   "date": "2026-12-27T18:13:00Z",
+   "date": "2026-12-27T17:55:00Z",
    "last_update": "2026-12-27T18:13:00Z",
    "country": "India",
    "tunnel": "Atal Tunnel",
    "types": [
+    "fire",
     "other"
    ],
    "dead": null,
@@ -15,11 +74,19 @@
    "headline": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
    "headline_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "en"
    ],
    "sources": [
+    {
+     "title": "NHAI reports car fire inside Tunnel-7 on Mandi Bypass, confirms all passengers safe",
+     "title_en": null,
+     "url": "https://economictimes.indiatimes.com/news/short-videos/nhai-reports-car-fire-inside-tunnel-7-on-mandi-bypass-confirms-all-passengers-safe/videoshow/137098182.cms",
+     "outlet": "The Economic Times",
+     "lang": "en",
+     "published": "2026-12-27T17:55:00Z"
+    },
     {
      "title": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
      "title_en": null,
@@ -31,21 +98,51 @@
    ]
   },
   {
-   "id": 337,
-   "date": "2026-12-27T13:36:00Z",
-   "last_update": "2026-12-27T13:47:00Z",
-   "country": "India",
-   "tunnel": "Karnaphuli Tunnel",
+   "id": 339,
+   "date": "2026-12-27T17:31:00Z",
+   "last_update": "2026-12-27T17:31:00Z",
+   "country": "Japan",
+   "tunnel": "Ariue Tunnel",
    "types": [
     "crash"
    ],
    "dead": null,
    "injured": null,
+   "headline": "[Breaking News] Accident in the Ariue Tunnel on the Sapporo-Otaru Expressway from Sapporo to Otaru...",
+   "headline_original": "【速報】札樽自動車道・張碓トンネル内で事故 札幌から小樽に ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "【速報】札樽自動車道・張碓トンネル内で事故 札幌から小樽に ...",
+     "title_en": "[Breaking News] Accident in the Ariue Tunnel on the Sapporo-Otaru Expressway from Sapporo to Otaru...",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3188606",
+     "outlet": "TBS NEWS DIG",
+     "lang": "ja",
+     "published": "2026-12-27T17:31:00Z"
+    }
+   ]
+  },
+  {
+   "id": 337,
+   "date": "2026-12-27T13:36:00Z",
+   "last_update": "2026-12-27T18:00:00Z",
+   "country": "India",
+   "tunnel": "Karnaphuli Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": 2,
+   "injured": null,
    "headline": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
    "headline_original": "2 workers killed in pickup van accident inside Karnaphuli Tunnel",
    "translated": false,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
+    "be",
     "en"
    ],
    "sources": [
@@ -64,13 +161,21 @@
      "outlet": "The Daily Observer",
      "lang": "en",
      "published": "2026-12-27T13:47:00Z"
+    },
+    {
+     "title": "কর্ণফুলী টানেলে পিকআপ উল্টে নিহত ২",
+     "title_en": "2 killed in a pickup truck overturning in the Karnaphuli Tunnel",
+     "url": "https://www.ntvbd.com/bangladesh/news-1858857",
+     "outlet": "ntvbd.com",
+     "lang": "be",
+     "published": "2026-12-27T18:00:00Z"
     }
    ]
   },
   {
    "id": 333,
    "date": "2026-12-27T09:47:00Z",
-   "last_update": "2026-12-27T11:41:00Z",
+   "last_update": "2026-12-27T23:15:00Z",
    "country": "France",
    "tunnel": "Siaix Tunnel",
    "types": [
@@ -81,7 +186,7 @@
    "headline": "One dead and four seriously injured in a head-on collision in the Siaix Tunnel",
    "headline_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "fr"
    ],
@@ -101,6 +206,14 @@
      "outlet": "savoie-news",
      "lang": "fr",
      "published": "2026-12-27T11:41:00Z"
+    },
+    {
+     "title": "Savoie : le tunnel du Siaix fermé sur la RN90 après un accident , déviation par la RD88 · Libnanews France",
+     "title_en": "Savoie: The Siaix Tunnel on the RN90 closed after an accident, detour via the RD88 · Libnanews France",
+     "url": "https://france.libnanews.com/savoie-tunnel-siaix-rn90-ferme-accident-deviation-27-decembre-2026/",
+     "outlet": "france.libnanews.com",
+     "lang": "fr",
+     "published": "2026-12-27T23:15:00Z"
     }
    ]
   },
@@ -224,7 +337,7 @@
   {
    "id": 335,
    "date": "2026-12-27T00:37:00Z",
-   "last_update": "2026-12-27T16:00:00Z",
+   "last_update": "2026-12-27T23:31:00Z",
    "country": "Italy",
    "tunnel": "Galleria Bertè",
    "types": [
@@ -232,10 +345,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Car on fire in tunnel: fear on the A26 and highway closed. At least 3 people overcome by fumes.",
-   "headline_original": "Auto a fuoco in galleria: paura sull’A26 e autostrada chiusa. Almeno 3 intossicati",
+   "headline": "Car on fire in A26 tunnel, people overcome by fumes rescued",
+   "headline_original": "Auto a fuoco in galleria dell'A26, soccorse persone intossicate",
    "translated": true,
-   "source_count": 3,
+   "source_count": 5,
    "languages": [
     "it"
    ],
@@ -263,6 +376,22 @@
      "outlet": "LiguriaNotizie.it",
      "lang": "it",
      "published": "2026-12-27T16:00:00Z"
+    },
+    {
+     "title": "Auto a fuoco in galleria dell'A26, soccorse persone intossicate",
+     "title_en": "Car on fire in A26 tunnel, people overcome by fumes rescued",
+     "url": "https://www.rainews.it/tgr/liguria/articoli/2026/12/auto-a-fuoco-in-galleria-della26-soccorse-persone-intossicate-444522e9-aaec-431b-ab0c-65181f2ff664.html",
+     "outlet": "Rai News",
+     "lang": "it",
+     "published": "2026-12-27T16:00:00Z"
+    },
+    {
+     "title": "Auto a Gpl in fiamme in galleria: autostrada chiusa e diversi intossicati",
+     "title_en": "LPG car on fire in tunnel: highway closed and several people overcome by fumes",
+     "url": "https://www.primocanale.it/cronaca/75192-auto-gpl-fiamme-galleria-a26-masone.html",
+     "outlet": "Primocanale",
+     "lang": "it",
+     "published": "2026-12-27T23:31:00Z"
     }
    ]
   },
@@ -1148,7 +1277,7 @@
   {
    "id": 305,
    "date": "2026-12-25T16:01:00Z",
-   "last_update": "2026-12-25T16:01:00Z",
+   "last_update": "2026-12-27T14:52:00Z",
    "country": "Japan",
    "tunnel": null,
    "types": [
@@ -1156,10 +1285,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "A passenger car and a road bike collided in a tunnel. A man in his 50s was unconscious...",
-   "headline_original": "トンネル内で乗用車とロードバイクが衝突 50代くらいの男性が意識 ...",
+   "headline": "A man in his 50s riding a road bike died in an accident in a tunnel while driving a car...",
+   "headline_original": "トンネル内事故でロードバイクの50代男性が死亡、車を運転してい ...",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "ja"
    ],
@@ -1171,6 +1300,14 @@
      "outlet": "FNNプライムオンライン",
      "lang": "ja",
      "published": "2026-12-25T16:01:00Z"
+    },
+    {
+     "title": "トンネル内事故でロードバイクの50代男性が死亡、車を運転してい ...",
+     "title_en": "A man in his 50s riding a road bike died in an accident in a tunnel while driving a car...",
+     "url": "https://www.yomiuri.co.jp/local/kansai/incident/20261228-GYO1T00046/",
+     "outlet": "読売新聞オンライン",
+     "lang": "ja",
+     "published": "2026-12-27T14:52:00Z"
     }
    ]
   },
