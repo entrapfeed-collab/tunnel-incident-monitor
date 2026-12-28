@@ -1,6 +1,101 @@
 {
- "generated": "2026-12-28T07:55:21Z",
+ "generated": "2026-12-28T10:26:23Z",
  "incidents": [
+  {
+   "id": 343,
+   "date": "2026-12-28T02:11:00Z",
+   "last_update": "2026-12-28T02:11:00Z",
+   "country": "Germany",
+   "tunnel": "Engelberg Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": ": Engelberg Tunnel: The fire that paralyzed an entire region",
+   "headline_original": ": Engelbergtunnel: Das Feuer, das eine ganze Region lahmlegte",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": ": Engelbergtunnel: Das Feuer, das eine ganze Region lahmlegte",
+     "title_en": ": Engelberg Tunnel: The fire that paralyzed an entire region",
+     "url": "https://www.stuttgarter-zeitung.de/lokales/leonberg/geschichten-des-jahres-engelbergtunnel-das-feuer-das-eine-ganze-region-lahmlegte-79842218.html",
+     "outlet": "Stuttgarter Zeitung",
+     "lang": "de",
+     "published": "2026-12-28T02:11:00Z"
+    }
+   ]
+  },
+  {
+   "id": 342,
+   "date": "2026-12-28T01:39:00Z",
+   "last_update": "2026-12-28T01:56:00Z",
+   "country": "Japan",
+   "tunnel": "Sapporo-Otaru Expressway's Hariusu Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, resulting in injuries to passengers aged between 30 and 90...",
+   "headline_original": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代〜90代の ...",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代〜90代の ...",
+     "title_en": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, resulting in injuries to passengers aged between 30 and 90...",
+     "url": "https://news.yahoo.co.jp/articles/021346c323193eee5f99fecf656e0745c1499850",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2026-12-28T01:39:00Z"
+    },
+    {
+     "title": "札樽道・張碓トンネルで80代女性運転の車が追突事故、30代～90代の ...",
+     "title_en": "A car driven by a woman in her 80s was involved in a rear-end collision in the Sapporo-Otaru Expressway's Hariusu Tunnel, involving people in their 30s to 90s...",
+     "url": "https://news.infoseek.co.jp/article/hbc_1510220310553870867/",
+     "outlet": "楽天Infoseek",
+     "lang": "ja",
+     "published": "2026-12-28T01:56:00Z"
+    }
+   ]
+  },
+  {
+   "id": 345,
+   "date": "2026-12-28T00:58:47Z",
+   "last_update": "2026-12-28T00:58:47Z",
+   "country": "Monaco",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Lamborghini Aventador under the Monaco tunnel lights",
+   "headline_original": "Lamborghini Aventador under Monaco tunnel lights",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "sv"
+   ],
+   "sources": [
+    {
+     "title": "Lamborghini Aventador under Monaco tunnel lights",
+     "title_en": "Lamborghini Aventador under the Monaco tunnel lights",
+     "url": "https://www.msn.com/en-gb/cars/performance-cars/lamborghini-aventador-under-monaco-tunnel-lights/vi-AA2ksMsQ",
+     "outlet": "SOL - Supercars of London on MSN",
+     "lang": "sv",
+     "published": "2026-12-28T00:58:47Z"
+    }
+   ]
+  },
   {
    "id": 340,
    "date": "2026-12-27T23:48:00Z",
@@ -56,6 +151,37 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-27T23:48:00Z"
+    }
+   ]
+  },
+  {
+   "id": 344,
+   "date": "2026-12-27T20:41:00Z",
+   "last_update": "2026-12-27T20:41:00Z",
+   "country": "South Korea",
+   "tunnel": "Yeosu Underwater Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Namhae Fire Station Conducts Joint Fire Drill at the Namhae–Yeosu Underwater Tunnel Construction Site",
+   "headline_original": "남해소방서, 남해~여수 해저터널 공사현장 합동소방훈련 진행",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "남해소방서, 남해~여수 해저터널 공사현장 합동소방훈련 진행",
+     "title_en": "Namhae Fire Station Conducts Joint Fire Drill at the Namhae–Yeosu Underwater Tunnel Construction Site",
+     "url": "https://www.todayscs.com/news/articleView.html?idxno=20396",
+     "outlet": "todayscs",
+     "lang": "ko",
+     "published": "2026-12-27T20:41:00Z"
     }
    ]
   },
@@ -175,7 +301,7 @@
   {
    "id": 333,
    "date": "2026-12-27T09:47:00Z",
-   "last_update": "2026-12-27T23:15:00Z",
+   "last_update": "2026-12-28T00:26:00Z",
    "country": "France",
    "tunnel": "Siaix Tunnel",
    "types": [
@@ -186,7 +312,7 @@
    "headline": "One dead and four seriously injured in a head-on collision in the Siaix Tunnel",
    "headline_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "fr"
    ],
@@ -214,6 +340,14 @@
      "outlet": "france.libnanews.com",
      "lang": "fr",
      "published": "2026-12-27T23:15:00Z"
+    },
+    {
+     "title": "Un mort et quatre blessés graves dans un accident sous le tunnel de Siaix en Savoie",
+     "title_en": "One person dead and four seriously injured in an accident in the Siaix Tunnel in Savoie",
+     "url": "https://www.bfmtv.com/police-justice/faits-divers/un-mort-et-quatre-blesses-graves-dans-un-accident-sous-le-tunnel-de-siaix-en-savoie_AN-202612280170.html",
+     "outlet": "BFMTV",
+     "lang": "fr",
+     "published": "2026-12-28T00:26:00Z"
     }
    ]
   },
@@ -10127,7 +10261,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-27T01:08:00Z",
+   "last_update": "2026-12-27T18:50:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -10329,6 +10463,14 @@
      "outlet": "腾讯视频",
      "lang": "zh",
      "published": "2026-12-27T01:08:00Z"
+    },
+    {
+     "title": "实景砺兵，以练筑防！上虞消防联合多部门开展隧道车辆事故灭火 ...",
+     "title_en": "Training in real-life scenarios to build defenses! The Shangyu Fire Department, in collaboration with multiple agencies, conducted a firefighting exercise for tunnel vehicle accidents...",
+     "url": "https://www.sohu.com/a/1120969144_121106994",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-27T18:50:00Z"
     }
    ]
   },
