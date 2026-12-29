@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T02:12:08Z",
+ "generated": "2026-12-29T05:17:53Z",
  "incidents": [
   {
    "id": 354,
@@ -1534,7 +1534,7 @@
   {
    "id": 314,
    "date": "2026-12-26T01:37:00Z",
-   "last_update": "2026-12-27T20:07:00Z",
+   "last_update": "2026-12-28T13:41:00Z",
    "country": "China",
    "tunnel": "Tsiken Tunnel",
    "types": [
@@ -1547,7 +1547,7 @@
    "headline": "26 dead, 10 injured in China highway tunnel fire",
    "headline_original": "26 dead, 10 injured in China highway tunnel fire",
    "translated": false,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "en",
     "zh"
@@ -1576,6 +1576,14 @@
      "outlet": "Must Share News",
      "lang": "en",
      "published": "2026-12-27T20:07:00Z"
+    },
+    {
+     "title": "沈海高速隧道事故致26人遇难事件舆情分析报告",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1121296091_716901",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-28T13:41:00Z"
     }
    ]
   },
