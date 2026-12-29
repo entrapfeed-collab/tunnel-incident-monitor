@@ -1,6 +1,94 @@
 {
- "generated": "2026-12-29T13:22:52Z",
+ "generated": "2026-12-29T16:10:33Z",
  "incidents": [
+  {
+   "id": 365,
+   "date": "2026-12-29T07:55:00Z",
+   "last_update": "2026-12-29T07:55:00Z",
+   "country": "Germany",
+   "tunnel": "Ettendorf Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Serious accident on the B304 near the Ettendorf Tunnel – likely several people injured and road completely closed",
+   "headline_original": "Schwerer Unfall auf der B304 beim Ettendorfer Tunnel – Wohl mehrere Verletzte und Vollsperrung",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Schwerer Unfall auf der B304 beim Ettendorfer Tunnel – Wohl mehrere Verletzte und Vollsperrung",
+     "title_en": "Serious accident on the B304 near the Ettendorf Tunnel – likely several people injured and road completely closed",
+     "url": "https://www.traunsteiner-tagblatt.de/region/landkreis-traunstein/traunstein_artikel,-schwerer-unfall-auf-der-b304-beim-ettendorfer-tunnel-wohl-mehrere-verletzte-und-vollsperrung-_arid,1033943.html",
+     "outlet": "Traunsteiner Tagblatt",
+     "lang": "de",
+     "published": "2026-12-29T07:55:00Z"
+    }
+   ]
+  },
+  {
+   "id": 364,
+   "date": "2026-12-29T07:17:00Z",
+   "last_update": "2026-12-29T07:17:00Z",
+   "country": "Switzerland",
+   "tunnel": "Tunnel Soumbédioune",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Fake accident, real assault: a suspect neutralized after a series of robberies in the middle of the night at the Soumbédioune tunnel",
+   "headline_original": "Faux accident, vraie agression : un suspect neutralisé après une série de vols en pleine nuit au tunnel de Soumbédioune",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Faux accident, vraie agression : un suspect neutralisé après une série de vols en pleine nuit au tunnel de Soumbédioune",
+     "title_en": "Fake accident, real assault: a suspect neutralized after a series of robberies in the middle of the night at the Soumbédioune tunnel",
+     "url": "https://www.pressafrik.com/Faux-accident-vraie-agression-un-suspect-neutralise-apres-une-serie-de-vols-en-pleine-nuit-au-tunnel-de-Soumbedioune_a316861.html",
+     "outlet": "PRESSAFRIK.COM",
+     "lang": "fr",
+     "published": "2026-12-29T07:17:00Z"
+    }
+   ]
+  },
+  {
+   "id": 367,
+   "date": "2026-12-29T06:14:34Z",
+   "last_update": "2026-12-29T06:14:34Z",
+   "country": "Austria",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "rail"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Volunteer firefighter told passengers to walk toward the flames inside a burning railway tunnel - how his advice saved 12 people in 2000",
+   "headline_original": "Volunteer firefighter told passengers to walk toward the flames inside a burning railway tunnel - how his advice saved 12 people in 2000",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Volunteer firefighter told passengers to walk toward the flames inside a burning railway tunnel - how his advice saved 12 people in 2000",
+     "title_en": null,
+     "url": "https://www.msn.com/en-us/news/other/volunteer-firefighter-told-passengers-to-walk-toward-the-flames-inside-a-burning-railway-tunnel-how-his-advice-saved-12-people-in-2000/vi-AA2kytU4",
+     "outlet": "Dark Records on MSN",
+     "lang": "en",
+     "published": "2026-12-29T06:14:34Z"
+    }
+   ]
+  },
   {
    "id": 359,
    "date": "2026-12-29T04:48:00Z",
@@ -89,6 +177,36 @@
    ]
   },
   {
+   "id": 363,
+   "date": "2026-12-28T21:03:00Z",
+   "last_update": "2026-12-28T21:03:00Z",
+   "country": "Taiwan",
+   "tunnel": "Comprehensive Tunnel",
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Huli District Fire and Rescue Bureau Joins Forces with Multiple Departments for a Comprehensive Tunnel Fire Rescue Drill",
+   "headline_original": "湖里区消防救援局联合多部门开展隧道火灾综合救援实战演练",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "湖里区消防救援局联合多部门开展隧道火灾综合救援实战演练",
+     "title_en": "The Huli District Fire and Rescue Bureau Joins Forces with Multiple Departments for a Comprehensive Tunnel Fire Rescue Drill",
+     "url": "https://www.sohu.com/a/1121561598_121106994",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-28T21:03:00Z"
+    }
+   ]
+  },
+  {
    "id": 358,
    "date": "2026-12-28T19:50:00Z",
    "last_update": "2026-12-28T19:50:00Z",
@@ -114,6 +232,35 @@
      "outlet": "腾讯网",
      "lang": "zh",
      "published": "2026-12-28T19:50:00Z"
+    }
+   ]
+  },
+  {
+   "id": 362,
+   "date": "2026-12-28T18:23:00Z",
+   "last_update": "2026-12-28T18:23:00Z",
+   "country": "France",
+   "tunnel": "Mont-Terri Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Collision in the Mont-Terri Tunnel with No Injuries",
+   "headline_original": "Collision sans blessé dans le tunnel du Mont-Terri",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Collision sans blessé dans le tunnel du Mont-Terri",
+     "title_en": "Collision in the Mont-Terri Tunnel with No Injuries",
+     "url": "https://www.rfj.ch/rfj/Actualite/Region/20261229-Collision-sans-blesse-dans-le-tunnel-du-Mont-Terri.html",
+     "outlet": "RFJ",
+     "lang": "fr",
+     "published": "2026-12-28T18:23:00Z"
     }
    ]
   },
@@ -796,6 +943,35 @@
      "outlet": "ntvbd.com",
      "lang": "be",
      "published": "2026-12-27T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 366,
+   "date": "2026-12-27T13:26:00Z",
+   "last_update": "2026-12-27T13:26:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Advertising leaflets and cardboard boxes set on fire in a small tunnel in Den Dungen",
+   "headline_original": "Reclamefolders en kartonnen dozen in brand gestoken in tunneltje in Den Dungen",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Reclamefolders en kartonnen dozen in brand gestoken in tunneltje in Den Dungen",
+     "title_en": "Advertising leaflets and cardboard boxes set on fire in a small tunnel in Den Dungen",
+     "url": "https://www.bd.nl/sint-michielsgestel/reclamefolders-en-kartonnen-dozen-in-brand-gestoken-in-tunneltje-in-den-dungen~ad6ae010/",
+     "outlet": "Brabants Dagblad",
+     "lang": "nl",
+     "published": "2026-12-27T13:26:00Z"
     }
    ]
   },
