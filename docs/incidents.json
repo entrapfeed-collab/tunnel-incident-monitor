@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:45:38Z",
+ "generated": "2026-12-29T10:10:42Z",
  "incidents": [
   {
    "id": 356,
@@ -29,6 +29,35 @@
      "outlet": "界面新闻",
      "lang": "zh",
      "published": "2026-12-28T15:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": 357,
+   "date": "2026-12-28T12:59:00Z",
+   "last_update": "2026-12-28T12:59:00Z",
+   "country": "Germany",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Major operation on the S 6: Five fire brigades alerted to tunnel",
+   "headline_original": "Großeinsatz auf S 6: Fünf Feuerwehren zu Tunnel alarmiert",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Großeinsatz auf S 6: Fünf Feuerwehren zu Tunnel alarmiert",
+     "title_en": "Major operation on the S 6: Five fire brigades alerted to tunnel",
+     "url": "https://www.5min.at/steiermark/5202612291059/grosseinsatz-auf-s-6-fuenf-feuerwehren-zu-tunnel-alarmiert/",
+     "outlet": "5 Minuten",
+     "lang": "de",
+     "published": "2026-12-28T12:59:00Z"
     }
    ]
   },
@@ -657,7 +686,7 @@
   {
    "id": 333,
    "date": "2026-12-27T09:47:00Z",
-   "last_update": "2026-12-28T00:26:00Z",
+   "last_update": "2026-12-29T00:36:00Z",
    "country": "France",
    "tunnel": "Siaix Tunnel",
    "types": [
@@ -668,7 +697,7 @@
    "headline": "One dead and four seriously injured in a head-on collision in the Siaix Tunnel",
    "headline_original": "Un mort et quatre blessés graves dans une collision frontale au tunnel du Siaix",
    "translated": true,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "fr"
    ],
@@ -704,6 +733,14 @@
      "outlet": "BFMTV",
      "lang": "fr",
      "published": "2026-12-28T00:26:00Z"
+    },
+    {
+     "title": "Un choc frontal mortel dans un tunnel : une jeune femme de 26 ans meurt sur le coup, quatre personnes grièvement blessées",
+     "title_en": "Fatal head-on collision in a tunnel: a 26-year-old woman dies instantly, four people seriously injured",
+     "url": "https://www.midilibre.fr/2026/12/29/un-choc-frontal-mortel-dans-un-tunnel-une-jeune-femme-de-26-ans-meurt-sur-le-coup-quatre-personnes-grievement-blesses-13723628.php",
+     "outlet": "Midi Libre",
+     "lang": "fr",
+     "published": "2026-12-29T00:36:00Z"
     }
    ]
   },
@@ -897,7 +934,7 @@
   {
    "id": 338,
    "date": "2026-12-27T00:30:04Z",
-   "last_update": "2026-12-27T18:13:00Z",
+   "last_update": "2026-12-29T01:15:10Z",
    "country": "India",
    "tunnel": "Atal Tunnel",
    "types": [
@@ -906,12 +943,13 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
-   "headline_original": "Himachal: Tourists stranded in snow near Atal Tunnel rescued",
+   "headline": "Snowfall Turns Deadly in Himachal: Two Killed in Kinnaur, Avalanche Traps Feared in Chamba; Tourists Stranded Near Atal Tunnel",
+   "headline_original": "Snowfall Turns Deadly in Himachal: Two Killed in Kinnaur, Avalanche Traps Feared in Chamba; Tourists Stranded Near Atal Tunnel",
    "translated": false,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
-    "en"
+    "en",
+    "sv"
    ],
    "sources": [
     {
@@ -945,6 +983,22 @@
      "outlet": "Hindustan Times on MSN",
      "lang": "en",
      "published": "2026-12-27T18:13:00Z"
+    },
+    {
+     "title": "Snowfall Turns Deadly in Himachal: Two Killed in Kinnaur, Avalanche Traps Feared in Chamba; Tourists Stranded Near Atal Tunnel",
+     "title_en": null,
+     "url": "https://thenewshimachal.com/2026/12/snowfall-turns-deadly-in-himachal-two-killed-in-kinnaur-avalanche-traps-feared-in-chamba-tourists-stranded-near-atal-tunnel/",
+     "outlet": "The News Himachal",
+     "lang": "en",
+     "published": "2026-12-28T15:59:00Z"
+    },
+    {
+     "title": "Brand-new stomach virus: Chandigarh creator's snow-cooked Maggi at Atal Tunnel goes viral, raises food safety concerns",
+     "title_en": "Brand-new stomach virus: Chandigarh creator's snow-cooked Maggi at Atal Tunnel goes viral, raising food safety concerns",
+     "url": "https://www.msn.com/en-in/news/other/brand-new-stomach-virus-chandigarh-creators-snow-cooked-maggi-at-atal-tunnel-goes-viral-raises-food-safety-concerns/ar-AA2kxgIS",
+     "outlet": "The Tribune on MSN",
+     "lang": "sv",
+     "published": "2026-12-29T01:15:10Z"
     }
    ]
   },
