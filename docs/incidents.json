@@ -1,6 +1,37 @@
 {
- "generated": "2026-12-29T05:17:53Z",
+ "generated": "2026-12-29T07:45:38Z",
  "incidents": [
+  {
+   "id": 356,
+   "date": "2026-12-28T15:59:00Z",
+   "last_update": "2026-12-28T15:59:00Z",
+   "country": "Taiwan",
+   "tunnel": "Bawan Expressway Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Training for combat! The Bawan Expressway Tunnel conducts drills to ensure the safety of drivers and passengers.",
+   "headline_original": "练为战！巴万高速隧道演练护航司乘安全",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "练为战！巴万高速隧道演练护航司乘安全",
+     "title_en": "Training for combat! The Bawan Expressway Tunnel conducts drills to ensure the safety of drivers and passengers.",
+     "url": "https://www.jiemian.com/article/15500063.html",
+     "outlet": "界面新闻",
+     "lang": "zh",
+     "published": "2026-12-28T15:59:00Z"
+    }
+   ]
+  },
   {
    "id": 354,
    "date": "2026-12-28T12:00:00Z",
