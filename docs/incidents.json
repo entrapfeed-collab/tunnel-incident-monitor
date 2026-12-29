@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-28T22:01:22Z",
+ "generated": "2026-12-29T02:12:08Z",
  "incidents": [
+  {
+   "id": 354,
+   "date": "2026-12-28T12:00:00Z",
+   "last_update": "2026-12-28T12:00:00Z",
+   "country": "Turkey",
+   "tunnel": "Sultangazi Cebeci Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A truck collided with a taxi that had broken down in the Sultangazi Cebeci Tunnel, injuring two people, one seriously.",
+   "headline_original": "Sultangazi Cebeci Tünelinde arızalanan taksiye tır çarptı , 1  i ağır 2 kişi yaralandı",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Sultangazi Cebeci Tünelinde arızalanan taksiye tır çarptı , 1  i ağır 2 kişi yaralandı",
+     "title_en": "A truck collided with a taxi that had broken down in the Sultangazi Cebeci Tunnel, injuring two people, one seriously.",
+     "url": "https://www.haberler.com/guncel/sultangazi-cebeci-tuneli-nde-arizalanan-taksiye-20569030-haberi/",
+     "outlet": "haberler.com",
+     "lang": "tr",
+     "published": "2026-12-28T12:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 353,
+   "date": "2026-12-28T07:30:00Z",
+   "last_update": "2026-12-28T07:30:00Z",
+   "country": "Russia",
+   "tunnel": "Novo-Ilyinsky Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "In Novokuznetsk, an accident above the Novo-Ilyinsky Tunnel blocked traffic (PHOTOS, VIDEOS)",
+   "headline_original": "В Новокузнецке ДТП над новоильинским тоннелем перекрыло движение транспорта (ФОТО, ВИДЕО)",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ru"
+   ],
+   "sources": [
+    {
+     "title": "В Новокузнецке ДТП над новоильинским тоннелем перекрыло движение транспорта (ФОТО, ВИДЕО)",
+     "title_en": "In Novokuznetsk, an accident above the Novo-Ilyinsky Tunnel blocked traffic (PHOTOS, VIDEOS)",
+     "url": "https://www.city-n.ru/view/487753.html",
+     "outlet": "Сити-н",
+     "lang": "ru",
+     "published": "2026-12-28T07:30:00Z"
+    }
+   ]
+  },
   {
    "id": 352,
    "date": "2026-12-28T07:00:00Z",
@@ -100,10 +158,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
-   "headline_original": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
+   "headline": "VDOT: I-664N closed at Monitor-Merrimac Memorial Bridge-Tunnel due to 'incident'",
+   "headline_original": "VDOT: I-664N closed at Monitor-Merrimac Memorial Bridge-Tunnel due to 'incident'",
    "translated": false,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "en"
    ],
@@ -115,6 +173,14 @@
      "outlet": "WAVY.com",
      "lang": "en",
      "published": "2026-12-28T03:34:00Z"
+    },
+    {
+     "title": "VDOT: I-664N closed at Monitor-Merrimac Memorial Bridge-Tunnel due to 'incident'",
+     "title_en": null,
+     "url": "https://www.yahoo.com/news/videos/vdot-664n-closed-monitor-merrimac-120201962.html",
+     "outlet": "Yahoo",
+     "lang": "en",
+     "published": "2026-12-28T04:02:00Z"
     },
     {
      "title": "VDOT: I-664N at Monitor-Merrimac Memorial Bridge-Tunnel reopens following incident",
@@ -321,6 +387,35 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2026-12-27T23:48:00Z"
+    }
+   ]
+  },
+  {
+   "id": 355,
+   "date": "2026-12-27T22:01:01Z",
+   "last_update": "2026-12-27T22:01:01Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "What happens when a ski slope enters a tunnel?",
+   "headline_original": "Wat gebeurt er als een skipiste een tunnel in loopt?",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Wat gebeurt er als een skipiste een tunnel in loopt?",
+     "title_en": "What happens when a ski slope enters a tunnel?",
+     "url": "https://www.msn.com/nl-nl/reizen/avontuur-reizen/wat-gebeurt-er-als-een-skipiste-een-tunnel-in-loopt/vi-AA2krPn7",
+     "outlet": "Wanderlust Travel Videos on MSN",
+     "lang": "nl",
+     "published": "2026-12-27T22:01:01Z"
     }
    ]
   },
