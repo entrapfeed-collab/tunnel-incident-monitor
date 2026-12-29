@@ -1,6 +1,72 @@
 {
- "generated": "2026-12-29T16:10:33Z",
+ "generated": "2026-12-29T19:20:03Z",
  "incidents": [
+  {
+   "id": 369,
+   "date": "2026-12-29T09:59:00Z",
+   "last_update": "2026-12-29T10:39:00Z",
+   "country": "Belgium",
+   "tunnel": "Leonardtunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Leonardtunnel on Brussels inner ring road reopened after accident",
+   "headline_original": "Leonardtunnel op Brusselse binnenring weer vrij na ongeval",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Leonardtunnel op Brusselse binnenring volledig versperd door ongeval",
+     "title_en": "Leonardtunnel on Brussels inner ring road completely blocked by accident",
+     "url": "https://www.hln.be/brussel/leonardtunnel-op-brusselse-binnenring-volledig-versperd-door-ongeval~a4706bcd/",
+     "outlet": "Het Laatste Nieuws",
+     "lang": "nl",
+     "published": "2026-12-29T09:59:00Z"
+    },
+    {
+     "title": "Leonardtunnel op Brusselse binnenring weer vrij na ongeval",
+     "title_en": "Leonardtunnel on Brussels inner ring road reopened after accident",
+     "url": "https://www.hln.be/brussel/leonardtunnel-op-brusselse-binnenring-weer-vrij-na-ongeval~a4706bcd/",
+     "outlet": "Het Laatste Nieuws",
+     "lang": "nl",
+     "published": "2026-12-29T10:39:00Z"
+    }
+   ]
+  },
+  {
+   "id": 368,
+   "date": "2026-12-29T08:56:00Z",
+   "last_update": "2026-12-29T08:56:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Edolo",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident in the Edolo tunnel: tailbacks, arguments and insults",
+   "headline_original": "Incidente nella galleria di Edolo: code, liti e insulti",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Incidente nella galleria di Edolo: code, liti e insulti",
+     "title_en": "Accident in the Edolo tunnel: tailbacks, arguments and insults",
+     "url": "https://www.gazzettadellevalli.it/valle-camonica/incidente-nella-galleria-di-edolo-code-liti-e-insu-531856",
+     "outlet": "gazzettadellevalli",
+     "lang": "it",
+     "published": "2026-12-29T08:56:00Z"
+    }
+   ]
+  },
   {
    "id": 365,
    "date": "2026-12-29T07:55:00Z",
