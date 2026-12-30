@@ -1,6 +1,111 @@
 {
- "generated": "2026-12-29T22:06:24Z",
+ "generated": "2026-12-30T01:32:11Z",
  "incidents": [
+  {
+   "id": 371,
+   "date": "2026-12-29T15:20:54Z",
+   "last_update": "2026-12-29T15:20:54Z",
+   "country": "South Korea",
+   "tunnel": "Nogosan Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Breaking News] A truck catches fire at the exit of Nogosan Tunnel 1 in Yangju-si, Gyeonggi-do... Traffic congestion during the morning commute / YTN",
+   "headline_original": "[속보] 경기 양주시 노고산1터널 출구서 화물차 화재... 출근길 정체 / YTN",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "[속보] 경기 양주시 노고산1터널 출구서 화물차 화재... 출근길 정체 / YTN",
+     "title_en": "[Breaking News] A truck catches fire at the exit of Nogosan Tunnel 1 in Yangju-si, Gyeonggi-do... Traffic congestion during the morning commute / YTN",
+     "url": "https://www.msn.com/ko-kr/news/news/%EC%86%8D%EB%B3%B4-%EA%B2%BD%EA%B8%B0-%EC%96%91%EC%A3%BC%EC%8B%9C-%EB%85%B8%EA%B3%A0%EC%82%B01%ED%84%B0%EB%84%90-%EC%B6%9C%EA%B5%AC%EC%84%9C-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-ytn/vi-AA2kz3yE",
+     "outlet": "Dailymotion on MSN",
+     "lang": "ko",
+     "published": "2026-12-29T15:20:54Z"
+    }
+   ]
+  },
+  {
+   "id": 370,
+   "date": "2026-12-29T10:53:00Z",
+   "last_update": "2026-12-29T16:00:00Z",
+   "country": "South Korea",
+   "tunnel": "Yangju Nogosan Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A truck catches fire at the exit of the Nogosan 1 Tunnel in Yangju-si, Gyeonggi-do... causing traffic congestion during the morning commute.",
+   "headline_original": "경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "양주 노고산터널 인근서 4.5t 트럭 화재…출근길 일부 차로 통제",
+     "title_en": "Fire in a 4.5-ton truck near the Yangju Nogosan Tunnel… Some lanes closed during the morning commute",
+     "url": "https://www.ajunews.com/view/20261230085315853",
+     "outlet": "아주경제",
+     "lang": "ko",
+     "published": "2026-12-29T10:53:00Z"
+    },
+    {
+     "title": "속보 경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
+     "title_en": "Breaking News: A truck caught fire at the exit of Nogosan 1 Tunnel in Yangju-si, Gyeonggi Province... causing traffic congestion during rush hour.",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612300807395867",
+     "outlet": "YTN",
+     "lang": "ko",
+     "published": "2026-12-29T16:00:00Z"
+    },
+    {
+     "title": "경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
+     "title_en": "A truck catches fire at the exit of the Nogosan 1 Tunnel in Yangju-si, Gyeonggi-do... causing traffic congestion during the morning commute.",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612300825298360",
+     "outlet": "YTN",
+     "lang": "ko",
+     "published": "2026-12-29T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 372,
+   "date": "2026-12-29T10:10:00Z",
+   "last_update": "2026-12-29T10:10:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Breaking News] Truck Fire Accident Near Nogosan 1 Tunnel on the Seoul Ring Expressway",
+   "headline_original": "[속보] 수도권제1순환고속도로 노고산1터널 인근 화물차 화재 사고",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "[속보] 수도권제1순환고속도로 노고산1터널 인근 화물차 화재 사고",
+     "title_en": "[Breaking News] Truck Fire Accident Near Nogosan 1 Tunnel on the Seoul Ring Expressway",
+     "url": "https://www.etoday.co.kr/news/view/2666650",
+     "outlet": "이투데이",
+     "lang": "ko",
+     "published": "2026-12-29T10:10:00Z"
+    }
+   ]
+  },
   {
    "id": 369,
    "date": "2026-12-29T09:59:00Z",
@@ -99,7 +204,7 @@
   {
    "id": 364,
    "date": "2026-12-29T07:17:00Z",
-   "last_update": "2026-12-29T07:17:00Z",
+   "last_update": "2026-12-29T11:26:00Z",
    "country": "Switzerland",
    "tunnel": "Tunnel Soumbédioune",
    "types": [
@@ -107,10 +212,10 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Fake accident, real assault: a suspect neutralized after a series of robberies in the middle of the night at the Soumbédioune tunnel",
-   "headline_original": "Faux accident, vraie agression : un suspect neutralisé après une série de vols en pleine nuit au tunnel de Soumbédioune",
+   "headline": "Dakar Corniche: The fake accident victim from the Soumbédioune Tunnel has been referred to the prosecutor's office",
+   "headline_original": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "fr"
    ],
@@ -122,6 +227,14 @@
      "outlet": "PRESSAFRIK.COM",
      "lang": "fr",
      "published": "2026-12-29T07:17:00Z"
+    },
+    {
+     "title": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
+     "title_en": "Dakar Corniche: The fake accident victim from the Soumbédioune Tunnel has been referred to the prosecutor's office",
+     "url": "https://senego.com/corniche-de-dakar-le-faux-accidente-du-tunnel-de-soumbedioune-defere-au-parquet_2040198.html",
+     "outlet": "Senego",
+     "lang": "fr",
+     "published": "2026-12-29T11:26:00Z"
     }
    ]
   },
