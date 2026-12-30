@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-30T10:11:45Z",
+ "generated": "2026-12-30T13:22:27Z",
  "incidents": [
+  {
+   "id": 382,
+   "date": "2026-12-30T03:00:00Z",
+   "last_update": "2026-12-30T03:00:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Municipality: still no agreements on the tunnel at Eftelingsestraat",
+   "headline_original": "Gemeente: toch geen afspraken over tunnel bij Eftelingsestraat",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Gemeente: toch geen afspraken over tunnel bij Eftelingsestraat",
+     "title_en": "Municipality: still no agreements on the tunnel at Eftelingsestraat",
+     "url": "https://www.bndestem.nl/tilburg/gemeente-toch-geen-afspraken-over-tunnel-bij-eftelingsestraat~a203ef52/",
+     "outlet": "BN DeStem",
+     "lang": "nl",
+     "published": "2026-12-30T03:00:00Z"
+    }
+   ]
+  },
   {
    "id": 376,
    "date": "2026-12-30T00:15:00Z",
@@ -57,6 +86,67 @@
      "outlet": "लोकमत न्यूज हिन्दी",
      "lang": "hi",
      "published": "2026-12-29T23:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": 381,
+   "date": "2026-12-29T19:53:00Z",
+   "last_update": "2026-12-29T19:53:00Z",
+   "country": "Taiwan",
+   "tunnel": "Conducting Tunnel",
+   "types": [
+    "fire",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Banan: Conducting Tunnel Fire Emergency Drills to Enhance Overall Safety Resilience",
+   "headline_original": "巴南：开展隧道火灾应急演练增强安全韧性整体水平",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "巴南：开展隧道火灾应急演练增强安全韧性整体水平",
+     "title_en": "Banan: Conducting Tunnel Fire Emergency Drills to Enhance Overall Safety Resilience",
+     "url": "https://www.sohu.com/a/1121950811_121106884",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-29T19:53:00Z"
+    }
+   ]
+  },
+  {
+   "id": 379,
+   "date": "2026-12-29T19:33:00Z",
+   "last_update": "2026-12-29T19:33:00Z",
+   "country": "China",
+   "tunnel": "Multi-Departmental Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "No script, a real test! Multi-Departmental Tunnel Emergency Drill in Zhoushan",
+   "headline_original": "无脚本、真考验！舟山多部门隧道应急大练兵",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "无脚本、真考验！舟山多部门隧道应急大练兵",
+     "title_en": "No script, a real test! Multi-Departmental Tunnel Emergency Drill in Zhoushan",
+     "url": "https://news.qq.com/rain/a/20261230A0F1A100",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-29T19:33:00Z"
     }
    ]
   },
@@ -360,7 +450,7 @@
   {
    "id": 364,
    "date": "2026-12-29T07:17:00Z",
-   "last_update": "2026-12-29T11:26:00Z",
+   "last_update": "2026-12-30T03:09:00Z",
    "country": "Switzerland",
    "tunnel": "Soumbédioune Tunnel",
    "types": [
@@ -369,11 +459,12 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Dakar Corniche: The fake accident victim from the Soumbédioune Tunnel has been referred to the prosecutor's office",
-   "headline_original": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
-   "translated": true,
-   "source_count": 3,
+   "headline": "Soumbédioune Tunnel: He staged accidents in the middle of the night before pulling out the knife",
+   "headline_original": "Soumbédioune Tunnel: He staged accidents in the middle of the night before pulling out the knife",
+   "translated": false,
+   "source_count": 4,
    "languages": [
+    "en",
     "fr"
    ],
    "sources": [
@@ -400,6 +491,22 @@
      "outlet": "Senego",
      "lang": "fr",
      "published": "2026-12-29T11:26:00Z"
+    },
+    {
+     "title": "Soumbédioune Tunnel: He staged accidents in the middle of the night before pulling out the knife",
+     "title_en": null,
+     "url": "https://www.seneweb.com/en/news/Societe/tunnel-de-soumbedioune-il-simulait-des-accidents-en-pleine-nuit-avant-de-sortir-le-couteau_n_999007800.html",
+     "outlet": "Seneweb",
+     "lang": "en",
+     "published": "2026-12-30T03:09:00Z"
+    },
+    {
+     "title": "Tunnel de Soumbédioune : Il simulait des accidents en pleine nuit avant de sortir le couteau",
+     "title_en": "Soumbédioune Tunnel: He staged accidents in the middle of the night before pulling out a knife",
+     "url": "https://www.seneweb.com/fr/news/Societe/tunnel-de-soumbedioune-il-simulait-des-accidents-en-pleine-nuit-avant-de-sortir-le-couteau_n_999007800.html",
+     "outlet": "Seneweb",
+     "lang": "fr",
+     "published": "2026-12-30T03:09:00Z"
     }
    ]
   },
@@ -546,6 +653,35 @@
      "outlet": "rastavanger",
      "lang": "no",
      "published": "2026-12-29T00:13:00Z"
+    }
+   ]
+  },
+  {
+   "id": 380,
+   "date": "2026-12-28T21:30:00Z",
+   "last_update": "2026-12-28T21:30:00Z",
+   "country": "United States",
+   "tunnel": "Years After Soundproof Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Exclusive: 4 Years After Soundproof Tunnel Fire Killed 5, Second Gyeongin Expressway: 'Weak Initial Response'",
+   "headline_original": "Exclusive: 4 Years After Soundproof Tunnel Fire Killed 5, Second Gyeongin Expressway: 'Weak Initial Response'",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Exclusive: 4 Years After Soundproof Tunnel Fire Killed 5, Second Gyeongin Expressway: 'Weak Initial Response'",
+     "title_en": null,
+     "url": "https://www.news1.kr/en/national/1000024427",
+     "outlet": "News1",
+     "lang": "en",
+     "published": "2026-12-28T21:30:00Z"
     }
    ]
   },
@@ -11460,7 +11596,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-29T19:19:00Z",
+   "last_update": "2026-12-30T04:24:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -11474,7 +11610,7 @@
    "headline": "Joint Emergency Drill for Tunnel Fires",
    "headline_original": "隧道火灾联合应急演练",
    "translated": true,
-   "source_count": 9,
+   "source_count": 10,
    "languages": [
     "zh"
    ],
@@ -11712,12 +11848,28 @@
      "published": "2026-12-29T12:23:00Z"
     },
     {
+     "title": "车在隧道里起火、人员被困，这场演练模拟的是“最坏情况”下快速 ...",
+     "title_en": "A car catches fire in a tunnel, and people are trapped. This drill simulates a rapid response under the \"worst-case scenario\"...",
+     "url": "https://feng.ifeng.com/c/8zHKf2RZp6q",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-29T17:02:00Z"
+    },
+    {
      "title": "直击隧道“火情”！宜春消防联合多部门开展实战演练",
      "title_en": "Tackling a \"fire\" in the tunnel! Yichun Fire Department Conducts Live-Action Drill in Collaboration with Multiple Departments",
      "url": "https://www.sohu.com/a/1121936514_121106832",
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-29T19:19:00Z"
+    },
+    {
+     "title": "隧道里“起火”了，这场救援按实战来",
+     "title_en": "There's a \"fire\" in the tunnel. This rescue operation is being conducted as if it were a real-life scenario.",
+     "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxmka5167796.shtml",
+     "outlet": "新浪财经",
+     "lang": "zh",
+     "published": "2026-12-30T04:24:00Z"
     }
    ]
   },
