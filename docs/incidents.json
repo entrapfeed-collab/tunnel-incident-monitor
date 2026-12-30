@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T04:14:47Z",
+ "generated": "2026-12-30T07:35:10Z",
  "incidents": [
   {
    "id": 371,
@@ -27,6 +27,35 @@
      "outlet": "Dailymotion on MSN",
      "lang": "ko",
      "published": "2026-12-29T15:20:54Z"
+    }
+   ]
+  },
+  {
+   "id": 375,
+   "date": "2026-12-29T11:00:00Z",
+   "last_update": "2026-12-29T11:00:00Z",
+   "country": "Egypt",
+   "tunnel": "Sweileh Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A collision involving three vehicles near the Sweileh Tunnel, resulting in heavy traffic in Amman.",
+   "headline_original": "حادث تصادم بين 3 مركبات قرب نفق صويلح وكثافات مرورية في عمان",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ar"
+   ],
+   "sources": [
+    {
+     "title": "حادث تصادم بين 3 مركبات قرب نفق صويلح وكثافات مرورية في عمان",
+     "title_en": "A collision involving three vehicles near the Sweileh Tunnel, resulting in heavy traffic in Amman.",
+     "url": "https://www.alwakeelnews.com/Section_1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%AD%D8%A7%D8%AF%D8%AB-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D8%A8%D9%8A%D9%86-3-%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D9%82%D8%B1%D8%A8-%D9%86%D9%81%D9%82-%D8%B5%D9%88%D9%8A%D9%84%D8%AD-%D9%88%D9%83%D8%AB%D8%A7%D9%81%D8%A7%D8%AA-%D9%85%D8%B1%D9%88%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D9%85%D8%A7%D9%86_805369",
+     "outlet": "الوكيل الإخباري",
+     "lang": "ar",
+     "published": "2026-12-29T11:00:00Z"
     }
    ]
   },
@@ -243,8 +272,9 @@
    "date": "2026-12-29T07:17:00Z",
    "last_update": "2026-12-29T11:26:00Z",
    "country": "Switzerland",
-   "tunnel": "Tunnel Soumbédioune",
+   "tunnel": "Soumbédioune Tunnel",
    "types": [
+    "fire",
     "crash"
    ],
    "dead": null,
@@ -252,7 +282,7 @@
    "headline": "Dakar Corniche: The fake accident victim from the Soumbédioune Tunnel has been referred to the prosecutor's office",
    "headline_original": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "fr"
    ],
@@ -264,6 +294,14 @@
      "outlet": "PRESSAFRIK.COM",
      "lang": "fr",
      "published": "2026-12-29T07:17:00Z"
+    },
+    {
+     "title": "Il simulait des accidents pour agresser les motocyclistes au tunnel de Soumbédioune : la police met fin à ses agissements présumés",
+     "title_en": "He staged accidents to assault motorcyclists in the Soumbédioune Tunnel: The police have put an end to his alleged actions",
+     "url": "https://www.lactuacho.com/il-simulait-des-accidents-pour-agresser-les-motocyclistes-au-tunnel-de-soumbedioune-la-police-met-fin-a-ses-agissements-presumes/",
+     "outlet": "Lactuacho.com",
+     "lang": "fr",
+     "published": "2026-12-29T08:59:00Z"
     },
     {
      "title": "Corniche de Dakar : le faux accidenté du tunnel de Soumbédioune déféré au parquet",
