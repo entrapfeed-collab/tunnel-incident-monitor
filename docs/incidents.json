@@ -1,6 +1,73 @@
 {
- "generated": "2026-12-30T13:22:27Z",
+ "generated": "2026-12-30T16:13:12Z",
  "incidents": [
+  {
+   "id": 383,
+   "date": "2026-12-30T05:48:00Z",
+   "last_update": "2026-12-30T07:36:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Rear-end collision in a tunnel on the SS38, traffic increasing",
+   "headline_original": "Tamponamento in galleria sulla SS38, traffico in aumento",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Tamponamento in galleria sulla variante di Morbegno: otto persone coinvolte, traffico in aumento",
+     "title_en": "Rear-end collision in a tunnel on the Morbegno bypass: eight people involved, traffic increasing",
+     "url": "https://www.sondriotoday.it/cronaca/tamponamento-in-galleria-sulla-variante-di-morbegno-otto-persone-coinvolte-traffico-in-aumento.html",
+     "outlet": "SondrioToday",
+     "lang": "it",
+     "published": "2026-12-30T05:48:00Z"
+    },
+    {
+     "title": "Tamponamento in galleria sulla SS38, traffico in aumento",
+     "title_en": "Rear-end collision in a tunnel on the SS38, traffic increasing",
+     "url": "https://www.valtellinanotizie.com/sondrio/tamponamento-in-galleria-sulla-ss38-traffico-in-aumento-49904/",
+     "outlet": "valtellinanotizie",
+     "lang": "it",
+     "published": "2026-12-30T07:36:00Z"
+    }
+   ]
+  },
+  {
+   "id": 384,
+   "date": "2026-12-30T05:19:00Z",
+   "last_update": "2026-12-30T05:19:00Z",
+   "country": "Greece",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A semi-trailer truck crossed into the oncoming lane and got \"stuck\" in the tunnel",
+   "headline_original": "Νταλίκα πέρασε στο αντίθετο ρεύμα και «καρφώθηκε» στο τούνελ",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "el"
+   ],
+   "sources": [
+    {
+     "title": "Νταλίκα πέρασε στο αντίθετο ρεύμα και «καρφώθηκε» στο τούνελ",
+     "title_en": "A semi-trailer truck crossed into the oncoming lane and got \"stuck\" in the tunnel",
+     "url": "https://magnesianews.gr/ellada/ntalika-perase-sto-antitheto-reyma-kai-karfothike-sto-toynel.html",
+     "outlet": "magnesianews",
+     "lang": "el",
+     "published": "2026-12-30T05:19:00Z"
+    }
+   ]
+  },
   {
    "id": 382,
    "date": "2026-12-30T03:00:00Z",
@@ -242,7 +309,7 @@
   {
    "id": 370,
    "date": "2026-12-29T10:53:00Z",
-   "last_update": "2026-12-29T16:00:00Z",
+   "last_update": "2026-12-29T22:13:00Z",
    "country": "South Korea",
    "tunnel": "Yangju Nogosan Tunnel",
    "types": [
@@ -254,7 +321,7 @@
    "headline": "A truck catches fire at the exit of the Nogosan 1 Tunnel in Yangju-si, Gyeonggi-do... causing traffic congestion during the morning commute.",
    "headline_original": "경기 양주시 노고산1터널 출구서 화물차 화재...출근길 정체",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "ko"
    ],
@@ -282,6 +349,14 @@
      "outlet": "YTN",
      "lang": "ko",
      "published": "2026-12-29T16:00:00Z"
+    },
+    {
+     "title": "양주 노고산1터널서 4.5톤 화물차 화재…운전자 대피, 인명피해 없어",
+     "title_en": "Fire breaks out in a 4.5-ton truck in Yangju Nogosan Tunnel 1… Driver evacuated, no casualties",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796901",
+     "outlet": "국제뉴스",
+     "lang": "ko",
+     "published": "2026-12-29T22:13:00Z"
     }
    ]
   },
@@ -450,7 +525,7 @@
   {
    "id": 364,
    "date": "2026-12-29T07:17:00Z",
-   "last_update": "2026-12-30T03:09:00Z",
+   "last_update": "2026-12-30T05:08:00Z",
    "country": "Switzerland",
    "tunnel": "Soumbédioune Tunnel",
    "types": [
@@ -462,7 +537,7 @@
    "headline": "Soumbédioune Tunnel: He staged accidents in the middle of the night before pulling out the knife",
    "headline_original": "Soumbédioune Tunnel: He staged accidents in the middle of the night before pulling out the knife",
    "translated": false,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "en",
     "fr"
@@ -507,6 +582,14 @@
      "outlet": "Seneweb",
      "lang": "fr",
      "published": "2026-12-30T03:09:00Z"
+    },
+    {
+     "title": "Tunnel de Soumbédioune : Il simulait des accidents avant de sortir le couteau",
+     "title_en": "Soumbédioune Tunnel: He staged accidents before pulling out the knife",
+     "url": "https://www.senenews.com/actualites/tunnel-de-soumbedioune-il-simulait-des-accidents-avant-de-sortir-le-couteau_610963.html",
+     "outlet": "Senenews",
+     "lang": "fr",
+     "published": "2026-12-30T05:08:00Z"
     }
    ]
   },
