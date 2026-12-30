@@ -1,6 +1,93 @@
 {
- "generated": "2026-12-30T16:13:12Z",
+ "generated": "2026-12-30T19:16:30Z",
  "incidents": [
+  {
+   "id": 387,
+   "date": "2026-12-30T11:01:00Z",
+   "last_update": "2026-12-30T11:01:00Z",
+   "country": "Turkey",
+   "tunnel": "Değirmenağzı Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident in Değirmenağzı Tunnels: Car crashes into wall",
+   "headline_original": "Değirmenağzı Tünelleri’nde kaza: Duvara çarptı",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Değirmenağzı Tünelleri’nde kaza: Duvara çarptı",
+     "title_en": "Accident in Değirmenağzı Tunnels: Car crashes into wall",
+     "url": "https://www.pusulagazetesi.com.tr/degirmenagzi-tunellerinde-kaza-duvara-carpti",
+     "outlet": "Pusula Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-30T11:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": 385,
+   "date": "2026-12-30T08:01:00Z",
+   "last_update": "2026-12-30T08:01:00Z",
+   "country": "Australia",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The past haunts Wellington’s Mount Victoria tunnel, but it also stalks the urban motorway",
+   "headline_original": "The past haunts Wellington’s Mount Victoria tunnel, but it also stalks the urban motorway",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "The past haunts Wellington’s Mount Victoria tunnel, but it also stalks the urban motorway",
+     "title_en": null,
+     "url": "https://thespinoff.co.nz/society/31-12-2026/the-past-haunts-wellingtons-mount-victoria-tunnel-but-it-also-stalks-the-urban-motorway-copy",
+     "outlet": "The Spinoff",
+     "lang": "en",
+     "published": "2026-12-30T08:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": 388,
+   "date": "2026-12-30T07:54:00Z",
+   "last_update": "2026-12-30T07:54:00Z",
+   "country": "Belgium",
+   "tunnel": null,
+   "types": [
+    "flood"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Georges Henri and Stéphanie tunnels are closed due to flooding in Brussels",
+   "headline_original": "Les tunnels Georges Henri et Stéphanie fermés en raison d’inondations à Bruxelles",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Les tunnels Georges Henri et Stéphanie fermés en raison d’inondations à Bruxelles",
+     "title_en": "The Georges Henri and Stéphanie tunnels are closed due to flooding in Brussels",
+     "url": "https://www.7sur7.be/belgique/les-tunnels-georges-henri-et-stephanie-fermes-en-raison-dinondations-a-bruxelles~a8bffd57/",
+     "outlet": "7sur7.be",
+     "lang": "fr",
+     "published": "2026-12-30T07:54:00Z"
+    }
+   ]
+  },
   {
    "id": 383,
    "date": "2026-12-30T05:48:00Z",
@@ -249,18 +336,49 @@
    ]
   },
   {
-   "id": 371,
-   "date": "2026-12-29T15:20:54Z",
-   "last_update": "2026-12-29T15:20:54Z",
-   "country": "South Korea",
-   "tunnel": "Nogosan Tunnel",
+   "id": 386,
+   "date": "2026-12-29T16:00:00Z",
+   "last_update": "2026-12-29T16:00:00Z",
+   "country": "Belgium",
+   "tunnel": "Henritunnel",
    "types": [
-    "fire"
+    "fire",
+    "flood"
    ],
    "dead": null,
    "injured": null,
-   "headline": "[Breaking News] A truck catches fire at the exit of Nogosan Tunnel 1 in Yangju-si, Gyeonggi-do... Traffic congestion during the morning commute / YTN",
-   "headline_original": "[속보] 경기 양주시 노고산1터널 출구서 화물차 화재... 출근길 정체 / YTN",
+   "headline": "Rainy weather gives the Brussels fire brigade a busy day due to flooded tunnels and streets",
+   "headline_original": "Regenweer bezorgt Brusselse brandweer drukke dag door ondergelopen tunnels en straten",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Regenweer bezorgt Brusselse brandweer drukke dag door ondergelopen tunnels en straten",
+     "title_en": "Rainy weather gives the Brussels fire brigade a busy day due to flooded tunnels and streets",
+     "url": "https://www.bruzz.be/actua/mobiliteit/georges-henritunnel-sint-lambrechts-woluwe-gesloten-door-wateroverlast-2026-12-30",
+     "outlet": "BRUZZ",
+     "lang": "nl",
+     "published": "2026-12-29T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 371,
+   "date": "2026-12-29T15:20:54Z",
+   "last_update": "2026-12-30T07:58:17Z",
+   "country": "South Korea",
+   "tunnel": "Nogosan Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Commute delayed due to a truck fire in a tunnel... Fire also broke out at a warehouse in Anseong.",
+   "headline_original": "터널 화물차 화재로 출근길 정체... 안성 창고에서도 불",
    "translated": true,
    "source_count": 1,
    "languages": [
@@ -274,6 +392,22 @@
      "outlet": "Dailymotion on MSN",
      "lang": "ko",
      "published": "2026-12-29T15:20:54Z"
+    },
+    {
+     "title": "터널 화물차 화재로 출근길 정체... 안성 창고에서도 불",
+     "title_en": "Commute delayed due to a truck fire in a tunnel... Fire also broke out at a warehouse in Anseong.",
+     "url": "https://www.msn.com/ko-kr/news/news/%ED%84%B0%EB%84%90-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC%EB%A1%9C-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-%EC%95%88%EC%84%B1-%EC%B0%BD%EA%B3%A0%EC%97%90%EC%84%9C%EB%8F%84-%EB%B6%88/ar-AA2kCshU",
+     "outlet": "YTN on MSN",
+     "lang": "ko",
+     "published": "2026-12-30T07:53:00Z"
+    },
+    {
+     "title": "터널 화물차 화재로 출근길 정체... 안성 창고에서도 불 / YTN",
+     "title_en": "Traffic jam on the way to work due to a truck fire in a tunnel... Fire also broke out at a warehouse in Anseong / YTN",
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%84%B0%EB%84%90-%ED%99%94%EB%AC%BC%EC%B0%A8-%ED%99%94%EC%9E%AC%EB%A1%9C-%EC%B6%9C%EA%B7%BC%EA%B8%B8-%EC%A0%95%EC%B2%B4-%EC%95%88%EC%84%B1-%EC%B0%BD%EA%B3%A0%EC%97%90%EC%84%9C%EB%8F%84-%EB%B6%88-ytn/vi-AA2kBPE9",
+     "outlet": "YTN on MSN",
+     "lang": "ko",
+     "published": "2026-12-30T07:58:17Z"
     }
    ]
   },
@@ -6191,7 +6325,7 @@
    "headline": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "headline_original": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "translated": false,
-   "source_count": 26,
+   "source_count": 27,
    "languages": [
     "en",
     "fr",
@@ -6431,6 +6565,14 @@
      "outlet": "प्रभात खबर on MSN",
      "lang": "hi",
      "published": "2026-12-29T03:05:49Z"
+    },
+    {
+     "title": "आसनसोल कोयला खदान हादसा: 3 टीमें सुरंग के भीतर उतरी, 2 सतह; 304 लोगों ने ...",
+     "title_en": "Asansol Coal Mine Accident: 3 teams entered the tunnel, 2 on the surface; 304 people...",
+     "url": "https://www.prabhatkhabar.com/national/asansol-coal-mine-accident-3-team-under-rescue-operation-304-personnel-deployed",
+     "outlet": "प्रभात खबर",
+     "lang": "hi",
+     "published": "2026-12-29T23:55:00Z"
     },
     {
      "title": "क्यों मौत की सुरंग बनी चिनाकुड़ी खदान?, 68 साल पहले भी हुआ था ऐसा भीषण ...",
