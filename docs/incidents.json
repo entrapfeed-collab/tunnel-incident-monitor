@@ -1,6 +1,96 @@
 {
- "generated": "2026-12-30T07:35:10Z",
+ "generated": "2026-12-30T10:11:45Z",
  "incidents": [
+  {
+   "id": 376,
+   "date": "2026-12-30T00:15:00Z",
+   "last_update": "2026-12-30T00:15:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Baglio",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Messina, rear-end collision in the Baglio tunnel: traffic slowed down on the ring road toward Giostra",
+   "headline_original": "Messina, tamponamento in galleria Baglio: traffico rallentato in tangenziale verso Giostra",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Messina, tamponamento in galleria Baglio: traffico rallentato in tangenziale verso Giostra",
+     "title_en": "Messina, rear-end collision in the Baglio tunnel: traffic slowed down on the ring road toward Giostra",
+     "url": "https://www.eventipress.com/2026/12/30/messina-tamponamento-in-galleria-baglio-traffico-rallentato-in-tangenziale-verso-giostra/",
+     "outlet": "eventipress",
+     "lang": "it",
+     "published": "2026-12-30T00:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": 378,
+   "date": "2026-12-29T23:51:00Z",
+   "last_update": "2026-12-29T23:51:00Z",
+   "country": "Iran",
+   "tunnel": null,
+   "types": [
+    "hazmat",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Iran claims to have been hit by landmines near the Strait of Hormuz...",
+   "headline_original": "ईरान का दावा, होर्मुज जलडमरूमध्य के पास बारूदी सुरंगों की चपेट में ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "ईरान का दावा, होर्मुज जलडमरूमध्य के पास बारूदी सुरंगों की चपेट में ...",
+     "title_en": "Iran claims to have been hit by landmines near the Strait of Hormuz...",
+     "url": "https://www.lokmatnews.in/world/iran-claims-oil-tankers-hit-mines-near-strait-of-hormuz-warns-shipping-firms-a001-w01/",
+     "outlet": "लोकमत न्यूज हिन्दी",
+     "lang": "hi",
+     "published": "2026-12-29T23:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": 377,
+   "date": "2026-12-29T16:50:00Z",
+   "last_update": "2026-12-29T16:50:00Z",
+   "country": "Taiwan",
+   "tunnel": "Maolai Mountain Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Maolai Mountain Tunnel will be temporarily closed, and all lanes from Bishan Urban Area to Daxing Town will be closed to traffic.",
+   "headline_original": "茅莱山隧道将临时封闭，璧山城区至大兴镇方向所有车道禁行",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "茅莱山隧道将临时封闭，璧山城区至大兴镇方向所有车道禁行",
+     "title_en": "The Maolai Mountain Tunnel will be temporarily closed, and all lanes from Bishan Urban Area to Daxing Town will be closed to traffic.",
+     "url": "https://feng.ifeng.com/c/8zHHxCzFzXf",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-29T16:50:00Z"
+    }
+   ]
+  },
   {
    "id": 371,
    "date": "2026-12-29T15:20:54Z",
@@ -5864,7 +5954,7 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-29T03:05:49Z",
+   "last_update": "2026-12-30T00:18:00Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
@@ -5874,14 +5964,15 @@
     "crash",
     "rail",
     "collapse",
-    "flood"
+    "flood",
+    "other"
    ],
    "dead": 43,
    "injured": 47,
    "headline": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "headline_original": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "translated": false,
-   "source_count": 25,
+   "source_count": 26,
    "languages": [
     "en",
     "fr",
@@ -6121,6 +6212,14 @@
      "outlet": "प्रभात खबर on MSN",
      "lang": "hi",
      "published": "2026-12-29T03:05:49Z"
+    },
+    {
+     "title": "क्यों मौत की सुरंग बनी चिनाकुड़ी खदान?, 68 साल पहले भी हुआ था ऐसा भीषण ...",
+     "title_en": "Why did the Chinakudi mine become a tunnel of death?, Even 68 years ago, such a horrific incident had occurred...",
+     "url": "https://dainiksaveratimes.com/national/chinakuri-coal-mine-disaster-west-bengal-68-year-old-tragedy-miners-safety/",
+     "outlet": "दैनिक सवेरा टाइम्स",
+     "lang": "hi",
+     "published": "2026-12-30T00:18:00Z"
     }
    ]
   },
@@ -11361,7 +11460,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-29T12:23:00Z",
+   "last_update": "2026-12-29T19:19:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -11611,6 +11710,14 @@
      "outlet": "腾讯网",
      "lang": "zh",
      "published": "2026-12-29T12:23:00Z"
+    },
+    {
+     "title": "直击隧道“火情”！宜春消防联合多部门开展实战演练",
+     "title_en": "Tackling a \"fire\" in the tunnel! Yichun Fire Department Conducts Live-Action Drill in Collaboration with Multiple Departments",
+     "url": "https://www.sohu.com/a/1121936514_121106832",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-29T19:19:00Z"
     }
    ]
   },
