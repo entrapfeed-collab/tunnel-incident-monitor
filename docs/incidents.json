@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-31T10:12:15Z",
+ "generated": "2026-12-31T13:24:29Z",
  "incidents": [
+  {
+   "id": 397,
+   "date": "2026-12-31T03:51:28Z",
+   "last_update": "2026-12-31T03:51:28Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Supercars accelerating into a tunnel",
+   "headline_original": "Supercars accelerating into a tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Supercars accelerating into a tunnel",
+     "title_en": null,
+     "url": "https://www.msn.com/en-ie/news/other/supercars-accelerating-into-a-tunnel/vi-AA2kG38E",
+     "outlet": "CarSpotterQVS on MSN",
+     "lang": "en",
+     "published": "2026-12-31T03:51:28Z"
+    }
+   ]
+  },
   {
    "id": 396,
    "date": "2026-12-31T01:32:00Z",
@@ -2923,7 +2952,7 @@
   {
    "id": 314,
    "date": "2026-12-26T01:37:00Z",
-   "last_update": "2026-12-29T11:42:00Z",
+   "last_update": "2026-12-30T19:27:00Z",
    "country": "China",
    "tunnel": "Tsiken Tunnel",
    "types": [
@@ -2936,7 +2965,7 @@
    "headline": "26 dead, 10 injured in China highway tunnel fire",
    "headline_original": "26 dead, 10 injured in China highway tunnel fire",
    "translated": false,
-   "source_count": 4,
+   "source_count": 5,
    "languages": [
     "en",
     "zh"
@@ -2981,6 +3010,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-29T11:42:00Z"
+    },
+    {
+     "title": "南京过江隧道实战演练：多部门联合模拟车辆自燃、追尾伤人",
+     "title_en": null,
+     "url": "https://feng.ifeng.com/c/8zJ8Mfdg8ej",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-30T19:27:00Z"
     }
    ]
   },
@@ -12107,7 +12144,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-30T12:47:00Z",
+   "last_update": "2026-12-30T20:14:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -12389,6 +12426,22 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-30T12:47:00Z"
+    },
+    {
+     "title": "隧道火灾怎么处置？德清这场实战演练“先撤人、后灭火”",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1122452801_121106994",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-30T19:33:00Z"
+    },
+    {
+     "title": "嘉峪关市消防救援支队开展高速公路隧道火灾事故处置多部门联合演练",
+     "title_en": null,
+     "url": "https://www.sohu.com/a/1122471576_121106869",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-30T20:14:00Z"
     }
    ]
   },
