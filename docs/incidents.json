@@ -1,6 +1,35 @@
 {
- "generated": "2026-12-31T04:19:12Z",
+ "generated": "2026-12-31T07:37:48Z",
  "incidents": [
+  {
+   "id": 394,
+   "date": "2026-12-30T16:00:00Z",
+   "last_update": "2026-12-30T16:00:00Z",
+   "country": "United Kingdom / France",
+   "tunnel": "Channel Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident at the Channel Tunnel site: the editorial team's little anecdotes",
+   "headline_original": "Accident sur le site du tunnel sous la Manche : les petites anecdotes de la rédaction",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Accident sur le site du tunnel sous la Manche : les petites anecdotes de la rédaction",
+     "title_en": "Accident at the Channel Tunnel site: the editorial team's little anecdotes",
+     "url": "https://www.lavoixdunord.fr/1767832/article/2026-12-31/accident-sur-le-site-du-tunnel-sous-la-manche-les-petites-anecdotes-de-la",
+     "outlet": "La Voix du Nord",
+     "lang": "fr",
+     "published": "2026-12-30T16:00:00Z"
+    }
+   ]
+  },
   {
    "id": 390,
    "date": "2026-12-30T13:30:00Z",
@@ -72,7 +101,7 @@
   {
    "id": 392,
    "date": "2026-12-30T12:10:00Z",
-   "last_update": "2026-12-30T12:10:00Z",
+   "last_update": "2026-12-30T13:41:00Z",
    "country": "Taiwan",
    "tunnel": "Hongshan Road Tunnel",
    "types": [
@@ -84,7 +113,7 @@
    "headline": "A car caught fire in the Hongshan Road Tunnel in Nanjing",
    "headline_original": "南京红山路隧道内一辆轿车失火",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "zh"
    ],
@@ -96,6 +125,14 @@
      "outlet": "极目新闻",
      "lang": "zh",
      "published": "2026-12-30T12:10:00Z"
+    },
+    {
+     "title": "南京红山路隧道内一辆轿车失火；火情已被扑灭，事故暂未造成人员 ...",
+     "title_en": "A car caught fire in the Hongshan Road Tunnel in Nanjing. The fire has been extinguished, and the accident has not yet resulted in any casualties...",
+     "url": "https://feng.ifeng.com/c/8zIlCtmK711",
+     "outlet": "feng.ifeng.com",
+     "lang": "zh",
+     "published": "2026-12-30T13:41:00Z"
     }
    ]
   },
@@ -279,6 +316,35 @@
      "outlet": "BN DeStem",
      "lang": "nl",
      "published": "2026-12-30T03:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 393,
+   "date": "2026-12-30T00:46:00Z",
+   "last_update": "2026-12-30T00:46:00Z",
+   "country": "Canada",
+   "tunnel": "Catches Fire Near Nogosan Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "4.5-Ton Truck Catches Fire Near Nogosan Tunnel in Yangju, Causing Morning Traffic Congestion",
+   "headline_original": "4.5-Ton Truck Catches Fire Near Nogosan Tunnel in Yangju, Causing Morning Traffic Congestion",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "4.5-Ton Truck Catches Fire Near Nogosan Tunnel in Yangju, Causing Morning Traffic Congestion",
+     "title_en": null,
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915705",
+     "outlet": "SBS News",
+     "lang": "en",
+     "published": "2026-12-30T00:46:00Z"
     }
    ]
   },
