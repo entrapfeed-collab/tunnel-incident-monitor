@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:24:29Z",
+ "generated": "2026-12-31T16:07:51Z",
  "incidents": [
   {
    "id": 397,
@@ -32,7 +32,7 @@
   },
   {
    "id": 396,
-   "date": "2026-12-31T01:32:00Z",
+   "date": "2026-12-30T22:42:00Z",
    "last_update": "2026-12-31T01:32:00Z",
    "country": "Iran",
    "tunnel": null,
@@ -46,11 +46,19 @@
    "headline": "Seven oil tankers hit mines in the Strait of Hormuz...",
    "headline_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "hi"
    ],
    "sources": [
+    {
+     "title": "होर्मुज स्‍ट्रेट में बारूदी सुरंगों से टकराकर सात तेल टैंकरों में ...",
+     "title_en": "Seven oil tankers hit mines in the Strait of Hormuz...",
+     "url": "https://www.deshbandhu.co.in/world/seven-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-iran-warns-us-339061",
+     "outlet": "देशबन्धु",
+     "lang": "hi",
+     "published": "2026-12-30T22:42:00Z"
+    },
     {
      "title": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
      "title_en": "Seven oil tankers hit mines in the Strait of Hormuz...",
@@ -58,6 +66,43 @@
      "outlet": "लोकमत न्यूज हिन्दी",
      "lang": "hi",
      "published": "2026-12-31T01:32:00Z"
+    }
+   ]
+  },
+  {
+   "id": 398,
+   "date": "2026-12-30T21:45:00Z",
+   "last_update": "2026-12-31T07:00:00Z",
+   "country": "Germany",
+   "tunnel": "Schorentunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Car crashes into tunnel walls and lands on its roof – driver deemed unfit to drive",
+   "headline_original": "Auto prallt gegen Tunnelwände und landet auf dem Dach – Fahrer als fahrunfähig eingestuft",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Auto prallt gegen Tunnelwände und landet auf dem Dach – Fahrer als fahrunfähig eingestuft",
+     "title_en": "Car crashes into tunnel walls and lands on its roof – driver deemed unfit to drive",
+     "url": "https://polizei.news/2026/12/31/auto-prallt-gegen-tunnelwaende-und-landet-auf-dem-dach-fahrer-als-fahrunfaehig-eingestuft/",
+     "outlet": "polizei",
+     "lang": "de",
+     "published": "2026-12-30T21:45:00Z"
+    },
+    {
+     "title": "Schorentunnel St. Gallen: Auto landet auf dem Dach – Fahrer verliert Ausweis",
+     "title_en": "Schoren Tunnel, St. Gallen: Car ends up on its roof – driver loses his license",
+     "url": "https://www.20min.ch/story/st-gallen-nach-selbstunfall-im-tunnel-landet-auto-auf-dach-ausweis-weg-103694933",
+     "outlet": "20 Minuten",
+     "lang": "de",
+     "published": "2026-12-31T07:00:00Z"
     }
    ]
   },
@@ -12144,7 +12189,7 @@
   {
    "id": 52,
    "date": "2026-12-14T13:15:00Z",
-   "last_update": "2026-12-30T20:14:00Z",
+   "last_update": "2026-12-30T22:24:00Z",
    "country": "Taiwan",
    "tunnel": "Fenghuangling Tunnel",
    "types": [
@@ -12428,6 +12473,14 @@
      "published": "2026-12-30T12:47:00Z"
     },
     {
+     "title": "靖州公路建设养护中心：开展雨雪冰冻天气隧道起火救援综合应急演练",
+     "title_en": "Jingzhou Highway Construction and Maintenance Center: Conducting a Comprehensive Emergency Drill for Tunnel Fire Rescue in Rainy, Snowy, and Icy Weather Conditions",
+     "url": "https://news.qq.com/rain/a/20261230A0I48I00",
+     "outlet": "腾讯网",
+     "lang": "zh",
+     "published": "2026-12-30T13:20:00Z"
+    },
+    {
      "title": "隧道火灾怎么处置？德清这场实战演练“先撤人、后灭火”",
      "title_en": null,
      "url": "https://www.sohu.com/a/1122452801_121106994",
@@ -12442,6 +12495,14 @@
      "outlet": "搜狐",
      "lang": "zh",
      "published": "2026-12-30T20:14:00Z"
+    },
+    {
+     "title": "以练为战！漳州开发区开展隧道交通事故应急演练",
+     "title_en": "Practice makes perfect! Zhangzhou Development Zone Conducts Emergency Drill for Tunnel Traffic Accidents",
+     "url": "https://www.sohu.com/a/1122515836_121123850",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-30T22:24:00Z"
     }
    ]
   },
