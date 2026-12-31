@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:59:25Z",
+ "generated": "2026-12-31T01:28:23Z",
  "incidents": [
   {
    "id": 390,
@@ -35,6 +35,37 @@
      "outlet": "analisisdigital.com.ar",
      "lang": "es",
      "published": "2026-12-30T16:45:00Z"
+    }
+   ]
+  },
+  {
+   "id": 391,
+   "date": "2026-12-30T13:11:00Z",
+   "last_update": "2026-12-30T13:11:00Z",
+   "country": "Hong Kong",
+   "tunnel": "Conduct Tunnel",
+   "types": [
+    "fire",
+    "crash",
+    "drill"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Using Drills to Enhance Prevention and Collaborate in Preparation: The Tunnel Technology Center Joins Forces with Quzhou Fire Department to Conduct Tunnel Firefighting and Rescue Drills",
+   "headline_original": "以练促防 协同备战 隧道技术中心联合衢州消防开展隧道灭火救援演练",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "zh"
+   ],
+   "sources": [
+    {
+     "title": "以练促防 协同备战 隧道技术中心联合衢州消防开展隧道灭火救援演练",
+     "title_en": "Using Drills to Enhance Prevention and Collaborate in Preparation: The Tunnel Technology Center Joins Forces with Quzhou Fire Department to Conduct Tunnel Firefighting and Rescue Drills",
+     "url": "https://www.sohu.com/a/1122021257_121123869",
+     "outlet": "搜狐",
+     "lang": "zh",
+     "published": "2026-12-30T13:11:00Z"
     }
    ]
   },
