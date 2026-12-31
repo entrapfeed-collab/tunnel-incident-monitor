@@ -1,6 +1,74 @@
 {
- "generated": "2026-12-31T07:37:48Z",
+ "generated": "2026-12-31T10:12:15Z",
  "incidents": [
+  {
+   "id": 396,
+   "date": "2026-12-31T01:32:00Z",
+   "last_update": "2026-12-31T01:32:00Z",
+   "country": "Iran",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "hazmat",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Seven oil tankers hit mines in the Strait of Hormuz...",
+   "headline_original": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "होर्मुज जलडमरूमध्य में बारूदी सुरंगों से टकराकर सात तेल टैंकरों ...",
+     "title_en": "Seven oil tankers hit mines in the Strait of Hormuz...",
+     "url": "https://www.lokmatnews.in/world/seven-oil-tankers-catch-fire-after-hitting-mines-in-strait-of-hormuz-says-iranian-navy-a001-w01/",
+     "outlet": "लोकमत न्यूज हिन्दी",
+     "lang": "hi",
+     "published": "2026-12-31T01:32:00Z"
+    }
+   ]
+  },
+  {
+   "id": 395,
+   "date": "2026-12-30T19:10:00Z",
+   "last_update": "2026-12-30T19:10:00Z",
+   "country": "South Korea",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "[Breaking News] Accident on the second lane inside the tunnel on the Pyeongtaek–Hwaseong Expressway [23K] (Suwon–Gwangmyeong)",
+   "headline_original": "[속보] 평택화성고속도로 [23K] 터널 내 2차로 사고발생(수원광명)",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ko"
+   ],
+   "sources": [
+    {
+     "title": "[속보] 평택화성고속도로 [23K] 터널 내 2차로 사고발생(수원광명)",
+     "title_en": "[Breaking News] Accident on the second lane inside the tunnel on the Pyeongtaek–Hwaseong Expressway [23K] (Suwon–Gwangmyeong)",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504363",
+     "outlet": "스페셜타임스",
+     "lang": "ko",
+     "published": "2026-12-30T19:10:00Z"
+    },
+    {
+     "title": "[속보] 평택화성고속도로 [1K] 터널 출구부 갓길 사고처리중(수원광명)",
+     "title_en": "[Breaking News] Accident response underway on the shoulder at the exit of the [1K] tunnel on the Pyeongtaek–Hwaseong Expressway (Suwon–Gwangmyeong)",
+     "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504381",
+     "outlet": "스페셜타임스",
+     "lang": "ko",
+     "published": "2026-12-30T19:10:00Z"
+    }
+   ]
+  },
   {
    "id": 394,
    "date": "2026-12-30T16:00:00Z",
@@ -113,7 +181,7 @@
    "headline": "A car caught fire in the Hongshan Road Tunnel in Nanjing",
    "headline_original": "南京红山路隧道内一辆轿车失火",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "zh"
    ],
@@ -125,6 +193,14 @@
      "outlet": "极目新闻",
      "lang": "zh",
      "published": "2026-12-30T12:10:00Z"
+    },
+    {
+     "title": "江苏南京红山路隧道内一车辆起火，当地交管已发布绕行提示，事故 ...",
+     "title_en": "A vehicle caught fire in the Hongshan Road Tunnel in Nanjing, Jiangsu. Local traffic authorities have issued a detour notice. The accident...",
+     "url": "https://finance.sina.com.cn/wm/2026-12-31/doc-inkfyxmq0983774.shtml",
+     "outlet": "新浪财经",
+     "lang": "zh",
+     "published": "2026-12-30T13:05:00Z"
     },
     {
      "title": "南京红山路隧道内一辆轿车失火；火情已被扑灭，事故暂未造成人员 ...",
@@ -226,9 +302,9 @@
   {
    "id": 383,
    "date": "2026-12-30T05:48:00Z",
-   "last_update": "2026-12-30T07:36:00Z",
+   "last_update": "2026-12-31T00:28:00Z",
    "country": "Italy",
-   "tunnel": null,
+   "tunnel": "Galleria Borbino",
    "types": [
     "fire",
     "crash"
@@ -238,7 +314,7 @@
    "headline": "Rear-end collision in a tunnel on the SS38, traffic increasing",
    "headline_original": "Tamponamento in galleria sulla SS38, traffico in aumento",
    "translated": true,
-   "source_count": 2,
+   "source_count": 3,
    "languages": [
     "it"
    ],
@@ -258,6 +334,14 @@
      "outlet": "valtellinanotizie",
      "lang": "it",
      "published": "2026-12-30T07:36:00Z"
+    },
+    {
+     "title": "Abbadia Lariana, incidente in galleria sulla Statale 36: chiusa la corsia di sorpasso verso Milano",
+     "title_en": "Abbadia Lariana, accident in a tunnel on State Road 36: the overtaking lane toward Milan is closed",
+     "url": "https://www.varesenews.it/2026/12/statale-36-incidente-abbadia-lariana-galleria-borbino/2785471/",
+     "outlet": "VareseNews",
+     "lang": "it",
+     "published": "2026-12-31T00:28:00Z"
     }
    ]
   },
