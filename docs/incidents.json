@@ -1,6 +1,477 @@
 {
- "generated": "2027-01-01T11:25:28Z",
+ "generated": "2027-01-01T20:01:32Z",
  "incidents": [
+  {
+   "id": 421,
+   "date": "2027-01-01T10:15:00Z",
+   "last_update": "2027-01-01T10:15:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Otomobil Bolu Dağı Tünelinde alev aldı",
+   "headline_original": "Otomobil Bolu Dağı Tünelinde alev aldı",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Otomobil Bolu Dağı Tünelinde alev aldı",
+     "title_en": null,
+     "url": "http://www.haberport.com/haber/otomobil-bolu-dagi-tunelinde-alev-aldi/99096",
+     "outlet": "haberport.com",
+     "lang": "tr",
+     "published": "2027-01-01T10:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": 420,
+   "date": "2027-01-01T09:51:00Z",
+   "last_update": "2027-01-01T09:51:00Z",
+   "country": "Russia",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "В Праге столкновение пяти автомобилей привело к пожару и перекрытию туннеля",
+   "headline_original": "В Праге столкновение пяти автомобилей привело к пожару и перекрытию туннеля",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "ru"
+   ],
+   "sources": [
+    {
+     "title": "В Праге столкновение пяти автомобилей привело к пожару и перекрытию туннеля",
+     "title_en": null,
+     "url": "https://www.eurointegration.com.ua/rus/news/2027/01/1/7253152/",
+     "outlet": "Европейская правда",
+     "lang": "ru",
+     "published": "2027-01-01T09:51:00Z"
+    }
+   ]
+  },
+  {
+   "id": 419,
+   "date": "2027-01-01T09:00:00Z",
+   "last_update": "2027-01-01T09:00:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Automobiliste botst tegen vangrail door wateroverlast in tunnelbak Midden-Brabantweg",
+   "headline_original": "Automobiliste botst tegen vangrail door wateroverlast in tunnelbak Midden-Brabantweg",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Automobiliste botst tegen vangrail door wateroverlast in tunnelbak Midden-Brabantweg",
+     "title_en": null,
+     "url": "https://waalwijk.nieuws.nl/112/automobiliste-botst-tegen-vangrail-door-wateroverlast-in-tunnelbak-midden-brabantweg",
+     "outlet": "Waalwijk Nieuws",
+     "lang": "nl",
+     "published": "2027-01-01T09:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 418,
+   "date": "2027-01-01T08:26:00Z",
+   "last_update": "2027-01-01T08:26:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Laag water in tunnel: bestuurster verliest controle over stuur en botst op vangrail bij Waalwijk",
+   "headline_original": "Laag water in tunnel: bestuurster verliest controle over stuur en botst op vangrail bij Waalwijk",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Laag water in tunnel: bestuurster verliest controle over stuur en botst op vangrail bij Waalwijk",
+     "title_en": null,
+     "url": "https://www.bd.nl/112-nieuws-waalwijk/laag-water-in-tunnel-bestuurster-verliest-controle-over-stuur-en-botst-op-vangrail-bij-waalwijk~aef10e2a/",
+     "outlet": "Brabants Dagblad",
+     "lang": "nl",
+     "published": "2027-01-01T08:26:00Z"
+    }
+   ]
+  },
+  {
+   "id": 417,
+   "date": "2027-01-01T07:41:00Z",
+   "last_update": "2027-01-01T07:41:00Z",
+   "country": "Turkey",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Tünelde seyir halindeki otomobil alev aldı",
+   "headline_original": "Tünelde seyir halindeki otomobil alev aldı",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Tünelde seyir halindeki otomobil alev aldı",
+     "title_en": null,
+     "url": "https://www.vitrinhaber.com/tunelde-seyir-halindeki-otomobil-alev-aldi",
+     "outlet": "Vitrin Haber",
+     "lang": "tr",
+     "published": "2027-01-01T07:41:00Z"
+    }
+   ]
+  },
+  {
+   "id": 416,
+   "date": "2027-01-01T06:16:00Z",
+   "last_update": "2027-01-01T06:16:00Z",
+   "country": "Germany",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Bubenečský-Tunnel in Prag nach Unfall und Brand gesperrt",
+   "headline_original": "Bubenečský-Tunnel in Prag nach Unfall und Brand gesperrt",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Bubenečský-Tunnel in Prag nach Unfall und Brand gesperrt",
+     "title_en": null,
+     "url": "https://aroundprague.cz/de/news/prag-bubenecsky-tunnel-nach-unfall-mit-funf-autos-und-brand-gesperrt",
+     "outlet": "Around Prague",
+     "lang": "de",
+     "published": "2027-01-01T06:16:00Z"
+    }
+   ]
+  },
+  {
+   "id": 409,
+   "date": "2027-01-01T06:12:00Z",
+   "last_update": "2027-01-01T06:12:00Z",
+   "country": "Czech Republic",
+   "tunnel": "Bubenečský Tunnel",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Bubenečský Tunnel in Prague Closed After Five-Car Crash and Fire",
+   "headline_original": "Bubenečský Tunnel in Prague Closed After Five-Car Crash and Fire",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Bubenečský Tunnel in Prague Closed After Five-Car Crash and Fire",
+     "title_en": null,
+     "url": "https://aroundprague.cz/en/news/prague/bubenecsky-tunnel-in-prague-closed-after-five-car-crash-and-fire",
+     "outlet": "Around Prague",
+     "lang": "en",
+     "published": "2027-01-01T06:12:00Z"
+    }
+   ]
+  },
+  {
+   "id": 411,
+   "date": "2027-01-01T06:05:21Z",
+   "last_update": "2027-01-01T09:05:00Z",
+   "country": "Germany",
+   "tunnel": "Tiroler Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "1. Todes-Crash des Jahres in Tiroler Tunnel",
+   "headline_original": "1. Todes-Crash des Jahres in Tiroler Tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "1. Todes-Crash des Jahres in Tiroler Tunnel",
+     "title_en": null,
+     "url": "https://www.msn.com/de-at/nachrichten/other/1-todes-crash-des-jahres-in-tiroler-tunnel/ar-AA2kJsdR",
+     "outlet": "oe24.at via MSN",
+     "lang": "de",
+     "published": "2027-01-01T06:05:21Z"
+    },
+    {
+     "title": "Autofahrer bei Frontalunfall in Tiroler Tunnel getötet",
+     "title_en": null,
+     "url": "https://www.msn.com/de-de/auto/allgemein/autofahrer-bei-frontalunfall-in-tiroler-tunnel-get%C3%B6tet/ar-AA2kK3fA",
+     "outlet": "VOL.AT via MSN",
+     "lang": "de",
+     "published": "2027-01-01T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": 410,
+   "date": "2027-01-01T04:36:00Z",
+   "last_update": "2027-01-01T06:16:00Z",
+   "country": "Czech Republic",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Nehoda pěti aut plně uzavřela Bubenečský tunel",
+   "headline_original": "Nehoda pěti aut plně uzavřela Bubenečský tunel",
+   "translated": false,
+   "source_count": 3,
+   "languages": [
+    "cs"
+   ],
+   "sources": [
+    {
+     "title": "Bubenečský tunel v Praze uzavřela nehoda pěti aut s následným požárem",
+     "title_en": null,
+     "url": "https://www.ceskenoviny.cz/zpravy/2921599",
+     "outlet": "České noviny",
+     "lang": "cs",
+     "published": "2027-01-01T04:36:00Z"
+    },
+    {
+     "title": "Nehoda pěti aut plně uzavřela Bubenečský tunel",
+     "title_en": null,
+     "url": "https://m.echo24.cz/a/HggKV/domaci-zpravy-nehoda-peti-aut-plne-uzavrela-bubenecsky-tunel-",
+     "outlet": "echo24",
+     "lang": "cs",
+     "published": "2027-01-01T04:40:00Z"
+    },
+    {
+     "title": "Bubenečský tunel v Praze uzavřela nehoda pěti aut a požár",
+     "title_en": null,
+     "url": "https://aroundprague.cz/cs/zpravy/cesko/bubenecsky-tunel-v-praze-je-po-srazce-peti-aut-a-pozaru-uzavreny",
+     "outlet": "Around Prague",
+     "lang": "cs",
+     "published": "2027-01-01T06:16:00Z"
+    }
+   ]
+  },
+  {
+   "id": 415,
+   "date": "2027-01-01T04:16:00Z",
+   "last_update": "2027-01-01T04:16:00Z",
+   "country": "Czech Republic",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Po nehodě v Bubenečském tunelu v Praze hořelo jedno auto",
+   "headline_original": "Po nehodě v Bubenečském tunelu v Praze hořelo jedno auto",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "cs"
+   ],
+   "sources": [
+    {
+     "title": "Po nehodě v Bubenečském tunelu v Praze hořelo jedno auto",
+     "title_en": null,
+     "url": "https://www.pozary.cz/clanek/311995-po-nehode-v-bubenecskem-tunelu-v-praze-horelo-jedno-auto/",
+     "outlet": "pozary",
+     "lang": "cs",
+     "published": "2027-01-01T04:16:00Z"
+    }
+   ]
+  },
+  {
+   "id": 414,
+   "date": "2027-01-01T03:50:00Z",
+   "last_update": "2027-01-01T03:50:00Z",
+   "country": "Czech Republic",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Hromadná nehoda uzavřela Bubenečský tunel. Na místě hořela auta",
+   "headline_original": "Hromadná nehoda uzavřela Bubenečský tunel. Na místě hořela auta",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "cs"
+   ],
+   "sources": [
+    {
+     "title": "Hromadná nehoda uzavřela Bubenečský tunel. Na místě hořela auta",
+     "title_en": null,
+     "url": "https://www.prahain.cz/doprava/hromadna-nehoda-uzavrela-bubenecsky-tunel-na-miste-horela-auta-29871.html",
+     "outlet": "PrahaIN",
+     "lang": "cs",
+     "published": "2027-01-01T03:50:00Z"
+    }
+   ]
+  },
+  {
+   "id": 413,
+   "date": "2027-01-01T03:35:00Z",
+   "last_update": "2027-01-01T03:35:00Z",
+   "country": "Czech Republic",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Hromadná nehoda v pražském tunelu: Srazilo se tam pět aut, vypukl požár",
+   "headline_original": "Hromadná nehoda v pražském tunelu: Srazilo se tam pět aut, vypukl požár",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "cs"
+   ],
+   "sources": [
+    {
+     "title": "Hromadná nehoda v pražském tunelu: Srazilo se tam pět aut, vypukl požár",
+     "title_en": null,
+     "url": "https://tn.nova.cz/zpravodajstvi/clanek/664797-hromadna-nehoda-v-prazskem-tunelu-srazilo-se-tam-pet-aut-vypukl-pozar",
+     "outlet": "TN.cz",
+     "lang": "cs",
+     "published": "2027-01-01T03:35:00Z"
+    }
+   ]
+  },
+  {
+   "id": 408,
+   "date": "2027-01-01T03:34:00Z",
+   "last_update": "2027-01-01T05:08:00Z",
+   "country": "Czech Republic",
+   "tunnel": "Blanka Tunnel Complex",
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Foto: V Bubenečském tunelu v Praze se srazilo pět aut, dvě začala hořet",
+   "headline_original": "Foto: V Bubenečském tunelu v Praze se srazilo pět aut, dvě začala hořet",
+   "translated": false,
+   "source_count": 4,
+   "languages": [
+    "cs"
+   ],
+   "sources": [
+    {
+     "title": "Vážná nehoda pěti aut v tunelu Blanka: Jedno vozidlo začalo hořet, tunel je uzavřen",
+     "title_en": null,
+     "url": "https://www.cysnews.cz/top-clanky/vazna-nehoda-peti-aut-v-tunelu-blanka-jedno-vozidlo-zacalo-horet-tunel-je-uzavren/",
+     "outlet": "cysnews",
+     "lang": "cs",
+     "published": "2027-01-01T03:34:00Z"
+    },
+    {
+     "title": "V tunelu v Praze se srazilo pět aut, jedno začalo hořet",
+     "title_en": null,
+     "url": "https://www.idnes.cz/praha/zpravy/praha-bubenecsky-tunel-dopravni-nehoda-pozar-auta-uzavirka.A270101_123120_praha-zpravy_aya",
+     "outlet": "iDNES.cz",
+     "lang": "cs",
+     "published": "2027-01-01T04:46:00Z"
+    },
+    {
+     "title": "V Bubenečském tunelu se srazilo pět aut. Je plně uzavřen",
+     "title_en": null,
+     "url": "https://www.novinky.cz/clanek/krimi-nehoda-peti-aut-v-praze-40616359",
+     "outlet": "Novinky.cz",
+     "lang": "cs",
+     "published": "2027-01-01T04:47:00Z"
+    },
+    {
+     "title": "Foto: V Bubenečském tunelu v Praze se srazilo pět aut, dvě začala hořet",
+     "title_en": null,
+     "url": "https://crnehody.cz/nehody/foto-v-bubenecskem-tunelu-v-praze-se-srazilo-pet-aut-dve-zacala-horet/",
+     "outlet": "crnehody",
+     "lang": "cs",
+     "published": "2027-01-01T05:08:00Z"
+    }
+   ]
+  },
+  {
+   "id": 412,
+   "date": "2027-01-01T03:34:00Z",
+   "last_update": "2027-01-01T03:34:00Z",
+   "country": "Czech Republic",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
+   "headline_original": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "cs"
+   ],
+   "sources": [
+    {
+     "title": "Srážka pěti osobních aut a požár: Bubenečský tunel je opět otevřen",
+     "title_en": null,
+     "url": "https://prazsky.denik.cz/nehody/srazka-peti-osobnich-aut-a-pozar-bubenecsky-tunel-je-opet-otevren/",
+     "outlet": "Pražský deník",
+     "lang": "cs",
+     "published": "2027-01-01T03:34:00Z"
+    },
+    {
+     "title": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
+     "title_en": null,
+     "url": "https://prazsky.denik.cz/nehody/bubenecsky-tunel-je-uzavren-srazka-peti-osobnich-aut-a-pozar/",
+     "outlet": "Pražský deník",
+     "lang": "cs",
+     "published": "2027-01-01T03:34:00Z"
+    }
+   ]
+  },
   {
    "id": 405,
    "date": "2027-01-01T02:44:00Z",
@@ -91,7 +562,7 @@
   {
    "id": 401,
    "date": "2026-12-31T16:00:00Z",
-   "last_update": "2026-12-31T16:00:00Z",
+   "last_update": "2027-01-01T10:15:00Z",
    "country": "Netherlands",
    "tunnel": null,
    "types": [
@@ -102,7 +573,7 @@
    "headline": "Delivery van burned out in cycle tunnel under the N359 near Wommels",
    "headline_original": "Bestelbusje uitgebrand in fietstunnel onder N359 bij Wommels",
    "translated": true,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "nl"
    ],
@@ -114,6 +585,14 @@
      "outlet": "Algemeen Dagblad",
      "lang": "nl",
      "published": "2026-12-31T16:00:00Z"
+    },
+    {
+     "title": "Auto in brand in fietstunnel onder N359 bij Wommels",
+     "title_en": null,
+     "url": "https://112fryslan.nl/auto-in-brand-in-fietstunnel-onder-n359-bij-wommels/",
+     "outlet": "112fryslan.nl",
+     "lang": "nl",
+     "published": "2027-01-01T10:15:00Z"
     }
    ]
   },
@@ -208,7 +687,7 @@
   {
    "id": 402,
    "date": "2026-12-31T13:55:00Z",
-   "last_update": "2026-12-31T16:10:00Z",
+   "last_update": "2027-01-01T09:45:00Z",
    "country": "Turkey",
    "tunnel": "Bolu Mountain Tunnel",
    "types": [
@@ -219,7 +698,7 @@
    "headline": "Vehicle fire in Bolu Mountain Tunnel",
    "headline_original": "Bolu Dağı Tüneli'nde araç yangını",
    "translated": true,
-   "source_count": 8,
+   "source_count": 11,
    "languages": [
     "tr"
    ],
@@ -287,6 +766,38 @@
      "outlet": "brtv.com.tr",
      "lang": "tr",
      "published": "2026-12-31T16:10:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli'nde seyir halindeki otomobilde yangın söndürüldü, araç hasar gördü",
+     "title_en": null,
+     "url": "https://www.haberler.com/guncel/bolu-dagi-tuneli-nde-seyir-halindeki-otomobilde-20582296-haberi/",
+     "outlet": "Haberler.com",
+     "lang": "tr",
+     "published": "2027-01-01T03:54:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli'nde motor kısmından alev alan otomobil kullanılamaz hale geldi",
+     "title_en": null,
+     "url": "https://www.haberler.com/guncel/bolu-dagi-tuneli-nde-motor-kismindan-alev-alan-20582380-haberi/",
+     "outlet": "Haberler.com",
+     "lang": "tr",
+     "published": "2027-01-01T04:20:00Z"
+    },
+    {
+     "title": "Tünelde alev alan otomobil yandı",
+     "title_en": null,
+     "url": "https://www.milliyet.com.tr/yerel-haberler/bolu/merkez/tunelde-alev-alan-otomobil-yandi-7837625",
+     "outlet": "Milliyet",
+     "lang": "tr",
+     "published": "2027-01-01T07:21:00Z"
+    },
+    {
+     "title": "Tünelde alev alan otomobil yandı - Bolu Haberleri - Habertürk Yerel Haberler",
+     "title_en": null,
+     "url": "https://yerel-haberler.haberturk.com/bolu-haberleri/tunelde-alev-alan-otomobil-yandi-119568717",
+     "outlet": "yerel-haberler.haberturk.com",
+     "lang": "tr",
+     "published": "2027-01-01T09:45:00Z"
     }
    ]
   },
