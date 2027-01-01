@@ -1,6 +1,93 @@
 {
- "generated": "2027-01-01T02:07:58Z",
+ "generated": "2027-01-01T11:25:28Z",
  "incidents": [
+  {
+   "id": 405,
+   "date": "2027-01-01T02:44:00Z",
+   "last_update": "2027-01-01T02:44:00Z",
+   "country": "Switzerland",
+   "tunnel": "Galleria Risorgimento",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Ancona. Accident at the tunnel exit: two police officers in Torrette",
+   "headline_original": "Ancona. Incidente all’uscita della Galleria: due poliziotti a Torrette",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Ancona. Incidente all’uscita della Galleria: due poliziotti a Torrette",
+     "title_en": "Ancona. Accident at the tunnel exit: two police officers in Torrette",
+     "url": "https://etvmarche.it/01/01/2027/ancona-incidente-alluscita-della-galleria-due-poliziotti-a-torrette/",
+     "outlet": "etvmarche",
+     "lang": "it",
+     "published": "2027-01-01T02:44:00Z"
+    }
+   ]
+  },
+  {
+   "id": 407,
+   "date": "2027-01-01T01:01:00Z",
+   "last_update": "2027-01-01T01:01:00Z",
+   "country": "Switzerland",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Crash at the tunnel exit:",
+   "headline_original": "Schianto all’uscita della galleria:",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Schianto all’uscita della galleria:",
+     "title_en": "Crash at the tunnel exit:",
+     "url": "https://www.cronacheancona.it/2027/01/01/incidente-galleria-risorgimento-polizia-securepol-feriti-torrette/645631/",
+     "outlet": "cronacheancona",
+     "lang": "it",
+     "published": "2027-01-01T01:01:00Z"
+    }
+   ]
+  },
+  {
+   "id": 403,
+   "date": "2026-12-31T17:44:00Z",
+   "last_update": "2026-12-31T17:44:00Z",
+   "country": "United States",
+   "tunnel": "Carlin Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Carlin Tunnel on I-80 reopensed in both directions on December 12",
+   "headline_original": "Carlin Tunnel on I-80 reopensed in both directions on December 12",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Carlin Tunnel on I-80 reopensed in both directions on December 12",
+     "title_en": null,
+     "url": "https://www.2news.com/news/local/carlin-tunnel-on-i-80-reopensed-in-both-directions-on-december-12/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html",
+     "outlet": "2 News KTVN",
+     "lang": "en",
+     "published": "2026-12-31T17:44:00Z"
+    }
+   ]
+  },
   {
    "id": 401,
    "date": "2026-12-31T16:00:00Z",
@@ -26,6 +113,36 @@
      "url": "https://www.ad.nl/112-nieuws-sudwest-fryslan/bestelbusje-uitgebrand-in-fietstunnel-onder-n359-bij-wommels~acc44415/",
      "outlet": "Algemeen Dagblad",
      "lang": "nl",
+     "published": "2026-12-31T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 406,
+   "date": "2026-12-31T16:00:00Z",
+   "last_update": "2026-12-31T16:00:00Z",
+   "country": "Iran",
+   "tunnel": null,
+   "types": [
+    "fire",
+    "hazmat"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Iranian... 7 tankers catch fire after hitting landmines in Hormuz.",
+   "headline_original": "होर्मुज में बारूदी सुरंगों से टकराकर 7 टैंकरों में आग लगने का ईरानी ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "होर्मुज में बारूदी सुरंगों से टकराकर 7 टैंकरों में आग लगने का ईरानी ...",
+     "title_en": "Iranian... 7 tankers catch fire after hitting landmines in Hormuz.",
+     "url": "https://www.etvbharat.com/hi/international/iran-army-says-seven-violating-tankers-caught-fire-after-hitting-mines-in-hormuz-hin27010100613",
+     "outlet": "ETV Bharat",
+     "lang": "hi",
      "published": "2026-12-31T16:00:00Z"
     }
    ]
@@ -60,20 +177,135 @@
    ]
   },
   {
+   "id": 404,
+   "date": "2026-12-31T14:19:00Z",
+   "last_update": "2026-12-31T14:19:00Z",
+   "country": "India",
+   "tunnel": "Bolu Mountain Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The car that caught fire in the Bolu Mountain Tunnel became unusable after the fire",
+   "headline_original": "Bolu Dağı Tüneli'nde alev alan otomobil yangın sonrası kullanılamaz hale geldi",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Bolu Dağı Tüneli'nde alev alan otomobil yangın sonrası kullanılamaz hale geldi",
+     "title_en": "The car that caught fire in the Bolu Mountain Tunnel became unusable after the fire",
+     "url": "https://www.sondakika.com/guncel/haber-bolu-dagi-tuneli-nde-alev-alan-otomobil-yangin-20582381/",
+     "outlet": "Son Dakika",
+     "lang": "tr",
+     "published": "2026-12-31T14:19:00Z"
+    }
+   ]
+  },
+  {
+   "id": 402,
+   "date": "2026-12-31T13:55:00Z",
+   "last_update": "2026-12-31T16:10:00Z",
+   "country": "Turkey",
+   "tunnel": "Bolu Mountain Tunnel",
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Vehicle fire in Bolu Mountain Tunnel",
+   "headline_original": "Bolu Dağı Tüneli'nde araç yangını",
+   "translated": true,
+   "source_count": 8,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "Bolu Dağı Tüneli'nde alev alan otomobildeki yangın itfaiye ekiplerince söndürüldü",
+     "title_en": "The fire in the car that caught fire in the Bolu Mountain Tunnel was extinguished by firefighting crews.",
+     "url": "https://www.sondakika.com/guncel/haber-bolu-dagi-tuneli-nde-alev-alan-otomobildeki-yangin-20582297/",
+     "outlet": "Son Dakika",
+     "lang": "tr",
+     "published": "2026-12-31T13:55:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli'nde araç yangını",
+     "title_en": "Vehicle fire in Bolu Mountain Tunnel",
+     "url": "https://www.ntv.com.tr/gundem/bolu-dagi-tunelinde-arac-yangini-1758250",
+     "outlet": "NTV",
+     "lang": "tr",
+     "published": "2026-12-31T14:22:00Z"
+    },
+    {
+     "title": "BOLU DAĞI TÜNELİ'NDE SEYİR HALİNDEKİ OTOMOBİL ALEV ALDI",
+     "title_en": "CAR CAUGHT FIRE WHILE DRIVING THROUGH THE BOLU MOUNTAIN TUNNEL",
+     "url": "https://www.ozgurbolu.com/haber/52329/bolu-dagi-tunelinde-seyir-halindeki-otomobil-alev-aldi",
+     "outlet": "Özgür Bolu",
+     "lang": "tr",
+     "published": "2026-12-31T14:52:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli'nde Seyir Halindeki Otomobilde Yangın Çıktı",
+     "title_en": "Fire Breaks Out in a Moving Car in the Bolu Mountain Tunnel",
+     "url": "https://www.mersinhaber.com/haber-bolu-dagi-tunelinde-seyir-halindeki-otomobilde-yangin-cikti/884436",
+     "outlet": "Mersin Haber",
+     "lang": "tr",
+     "published": "2026-12-31T14:54:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli’nde alev alan otomobil emniyet şeridine çekildi",
+     "title_en": "Car that caught fire in Bolu Mountain Tunnel pulled over to the emergency lane",
+     "url": "https://www.aksiyon.com.tr/bolu-dagi-tuneli-nde-alev-alan-otomobil-emniyet-seridine-cekildi-424777",
+     "outlet": "Aksiyon.com.TR",
+     "lang": "tr",
+     "published": "2026-12-31T14:58:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli'nde Seyir Halindeki Otomobil Alev Topuna Döndü!",
+     "title_en": "A Car Traveling Through the Bolu Mountain Tunnel Turned Into a Ball of Flames!",
+     "url": "https://www.boluolay.com/haber/29435654/bolu-dagi-tunelinde-seyir-halindeki-otomobil-alev-topuna-dondu",
+     "outlet": "Bolu Olay",
+     "lang": "tr",
+     "published": "2026-12-31T15:16:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli'nde otomobil alev aldı",
+     "title_en": "A car caught fire in the Bolu Mountain Tunnel",
+     "url": "https://www.habererk.com/haber/bolu-dagi-tuneli-nde-otomobil-alev-aldi_369591/",
+     "outlet": "Habererk",
+     "lang": "tr",
+     "published": "2026-12-31T15:27:00Z"
+    },
+    {
+     "title": "Bolu Dağı Tüneli’nde Seyir Halindeki Otomobil Alev Aldı",
+     "title_en": "A Moving Car Caught Fire in the Bolu Mountain Tunnel",
+     "url": "https://www.brtv.com.tr/bolu-dagi-tunelinde-seyir-halindeki-otomobil-alev-aldi/",
+     "outlet": "brtv.com.tr",
+     "lang": "tr",
+     "published": "2026-12-31T16:10:00Z"
+    }
+   ]
+  },
+  {
    "id": 399,
    "date": "2026-12-31T13:42:00Z",
-   "last_update": "2026-12-31T20:15:00Z",
+   "last_update": "2027-01-01T01:20:00Z",
    "country": "Turkey",
    "tunnel": "SEKA Tunnel",
    "types": [
+    "fire",
     "crash"
    ],
    "dead": null,
    "injured": 1,
-   "headline": "One car overturned in a four-car accident in the SEKA Tunnel",
-   "headline_original": "SEKA Tünelinde dört otomobilli kazada bir araç takla attı",
+   "headline": "Fire panic in the tunnel: A car went up in flames",
+   "headline_original": "Tünelde yangın paniği: Otomobil alev alev yandı",
    "translated": true,
-   "source_count": 2,
+   "source_count": 4,
    "languages": [
     "tr"
    ],
@@ -87,12 +319,28 @@
      "published": "2026-12-31T13:42:00Z"
     },
     {
+     "title": "Tünelde yangın paniği: Otomobil alev alev yandı",
+     "title_en": "Fire panic in the tunnel: A car went up in flames",
+     "url": "https://www.olay.com.tr/tunelde-yangin-panigi-otomobil-alev-alev-yandi-1842814",
+     "outlet": "Olay Gazetesi",
+     "lang": "tr",
+     "published": "2026-12-31T14:50:00Z"
+    },
+    {
      "title": "SEKA Tünelinde dört otomobilli kazada bir araç takla attı",
      "title_en": "One car overturned in a four-car accident in the SEKA Tunnel",
      "url": "http://www.haberport.com/haber/seka-tunelinde-dort-otomobilli-kazada-bir-arac-takla-atti/98726",
      "outlet": "haberport.com",
      "lang": "tr",
      "published": "2026-12-31T20:15:00Z"
+    },
+    {
+     "title": "Tünelde alev alan otomobil kullanılamaz hale geldi",
+     "title_en": "The car that caught fire in the tunnel became unusable",
+     "url": "https://haberton.com/tunelde-alev-alan-otomobil-kullanilamaz-hale-geldi/",
+     "outlet": "haberton",
+     "lang": "tr",
+     "published": "2027-01-01T01:20:00Z"
     }
    ]
   },
@@ -338,7 +586,7 @@
   {
    "id": 392,
    "date": "2026-12-30T12:10:00Z",
-   "last_update": "2026-12-30T13:41:00Z",
+   "last_update": "2026-12-31T19:47:00Z",
    "country": "Taiwan",
    "tunnel": "Hongshan Road Tunnel",
    "types": [
@@ -350,7 +598,7 @@
    "headline": "A car caught fire in the Hongshan Road Tunnel in Nanjing",
    "headline_original": "南京红山路隧道内一辆轿车失火",
    "translated": true,
-   "source_count": 3,
+   "source_count": 4,
    "languages": [
     "zh"
    ],
@@ -378,6 +626,14 @@
      "outlet": "feng.ifeng.com",
      "lang": "zh",
      "published": "2026-12-30T13:41:00Z"
+    },
+    {
+     "title": "南京红山路隧道内有车辆起火 火情已扑灭无伤亡",
+     "title_en": "A vehicle caught fire in the Hongshan Road Tunnel in Nanjing. The fire has been extinguished, and there were no casualties.",
+     "url": "https://3g.china.com/act/news/10000169/20270101/50110806.html",
+     "outlet": "3g.china",
+     "lang": "zh",
+     "published": "2026-12-31T19:47:00Z"
     }
    ]
   },
@@ -6770,7 +7026,7 @@
   {
    "id": 216,
    "date": "2026-12-20T22:33:00Z",
-   "last_update": "2026-12-30T23:36:00Z",
+   "last_update": "2026-12-31T15:19:00Z",
    "country": "India",
    "tunnel": "Moment Explosion Rocked Chinakuri Tunnel",
    "types": [
@@ -6788,7 +7044,7 @@
    "headline": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "headline_original": "Car catches fire inside tunnel in Himachal Pradesh’s Mandi",
    "translated": false,
-   "source_count": 27,
+   "source_count": 28,
    "languages": [
     "en",
     "fr",
@@ -7052,6 +7308,14 @@
      "outlet": "प्रभात खबर",
      "lang": "hi",
      "published": "2026-12-30T23:36:00Z"
+    },
+    {
+     "title": "Bolu'da korku dolu anlar! Tüneli'ndeki araç bir anda alev aldı",
+     "title_en": "Frightening moments in Bolu! The vehicle in the tunnel suddenly caught fire",
+     "url": "https://www.bolugundem.com/haber/29435680/boluda-korku-dolu-anlar-tunelindeki-arac-bir-anda-alev-aldi",
+     "outlet": "Bolu Gündem",
+     "lang": "tr",
+     "published": "2026-12-31T15:19:00Z"
     }
    ]
   },
