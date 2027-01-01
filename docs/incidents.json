@@ -1,6 +1,101 @@
 {
- "generated": "2026-12-31T19:08:30Z",
+ "generated": "2027-01-01T02:07:58Z",
  "incidents": [
+  {
+   "id": 401,
+   "date": "2026-12-31T16:00:00Z",
+   "last_update": "2026-12-31T16:00:00Z",
+   "country": "Netherlands",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Delivery van burned out in cycle tunnel under the N359 near Wommels",
+   "headline_original": "Bestelbusje uitgebrand in fietstunnel onder N359 bij Wommels",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "nl"
+   ],
+   "sources": [
+    {
+     "title": "Bestelbusje uitgebrand in fietstunnel onder N359 bij Wommels",
+     "title_en": "Delivery van burned out in cycle tunnel under the N359 near Wommels",
+     "url": "https://www.ad.nl/112-nieuws-sudwest-fryslan/bestelbusje-uitgebrand-in-fietstunnel-onder-n359-bij-wommels~acc44415/",
+     "outlet": "Algemeen Dagblad",
+     "lang": "nl",
+     "published": "2026-12-31T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 400,
+   "date": "2026-12-31T15:05:00Z",
+   "last_update": "2026-12-31T15:05:00Z",
+   "country": "Italy",
+   "tunnel": null,
+   "types": [
+    "fire"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Firefighting services in the Tunnel: negotiations resume",
+   "headline_original": "Servizi antincendio nel Tunnel, riparte la trattativa",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Servizi antincendio nel Tunnel, riparte la trattativa",
+     "title_en": "Firefighting services in the Tunnel: negotiations resume",
+     "url": "https://www.lavalleenotizie.it/economia/servizi-antincendio-nel-tunnel-riparte-la-trattativa/",
+     "outlet": "lavalleenotizie",
+     "lang": "it",
+     "published": "2026-12-31T15:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": 399,
+   "date": "2026-12-31T13:42:00Z",
+   "last_update": "2026-12-31T20:15:00Z",
+   "country": "Turkey",
+   "tunnel": "SEKA Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": 1,
+   "headline": "One car overturned in a four-car accident in the SEKA Tunnel",
+   "headline_original": "SEKA Tünelinde dört otomobilli kazada bir araç takla attı",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "tr"
+   ],
+   "sources": [
+    {
+     "title": "SEKA Tüneli'nde dört otomobil zincirleme kaza yaptı, 1 yaralı",
+     "title_en": "Four cars involved in a pile-up in the SEKA Tunnel, 1 injured",
+     "url": "https://www.kocaelidenge.com/haber/29433131/seka-tunelinde-dort-otomobil-zincirleme-kaza-yapti-1-yarali",
+     "outlet": "Kocaeli Denge",
+     "lang": "tr",
+     "published": "2026-12-31T13:42:00Z"
+    },
+    {
+     "title": "SEKA Tünelinde dört otomobilli kazada bir araç takla attı",
+     "title_en": "One car overturned in a four-car accident in the SEKA Tunnel",
+     "url": "http://www.haberport.com/haber/seka-tunelinde-dort-otomobilli-kazada-bir-arac-takla-atti/98726",
+     "outlet": "haberport.com",
+     "lang": "tr",
+     "published": "2026-12-31T20:15:00Z"
+    }
+   ]
+  },
   {
    "id": 397,
    "date": "2026-12-31T03:51:28Z",
