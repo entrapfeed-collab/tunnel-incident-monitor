@@ -1,6 +1,117 @@
 {
- "generated": "2027-01-02T10:35:07Z",
+ "generated": "2027-01-02T18:34:51Z",
  "incidents": [
+  {
+   "id": 427,
+   "date": "2027-01-02T17:15:00Z",
+   "last_update": "2027-01-02T17:30:00Z",
+   "country": "Slovak Republic",
+   "tunnel": "Branisko Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The Branisko Tunnel was closed due to an accident. The police diverted drivers onto a detour.",
+   "headline_original": "Tunel Branisko bol uzavretý pre nehodu . Polícia odkláňla vodičov na obchádzku",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "sl"
+   ],
+   "sources": [
+    {
+     "title": "Tunel Branisko bol uzavretý pre nehodu . Polícia odkláňla vodičov na obchádzku",
+     "title_en": "The Branisko Tunnel was closed due to an accident. The police diverted drivers onto a detour.",
+     "url": "https://www.noviny.sk/slovensko/1308411-tunel-branisko-uzavrety-obchadzka-doprava-policia",
+     "outlet": "noviny.sk",
+     "lang": "sl",
+     "published": "2027-01-02T17:15:00Z"
+    },
+    {
+     "title": "Nehoda v sobotu popoludní uzavrela tunel Branisko . Vodiči už ním prejdú bez obmedzení",
+     "title_en": "An accident on Saturday afternoon closed the Branisko Tunnel. Drivers can now pass through it without restrictions.",
+     "url": "https://www.ta3.com/regiony/clanok/1091271/tunel-branisko-je-uzavrety-vodicov-caka-obchadzka-po-starej-ceste-policia-prosi-o-trpezlivost",
+     "outlet": "ta3.com",
+     "lang": "sl",
+     "published": "2027-01-02T17:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": 429,
+   "date": "2027-01-02T16:15:00Z",
+   "last_update": "2027-01-02T16:15:00Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "The secret network of tunnels under Havana, a possible escape route for the leaders of the Castro regime in the event of an all-out war with the U.S.",
+   "headline_original": "Rețeaua secretă de tuneluri de sub Havana , posibilă cale de evacuare pentru liderii regimului Castro în cazul unui război total cu SUA",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ro"
+   ],
+   "sources": [
+    {
+     "title": "Rețeaua secretă de tuneluri de sub Havana , posibilă cale de evacuare pentru liderii regimului Castro în cazul unui război total cu SUA",
+     "title_en": "The secret network of tunnels under Havana, a possible escape route for the leaders of the Castro regime in the event of an all-out war with the U.S.",
+     "url": "https://ziare.com/havana/cuba-atac-sua-retea-secreta-tuneluri-havana-2056969",
+     "outlet": "ziare.com",
+     "lang": "ro",
+     "published": "2027-01-02T16:15:00Z"
+    }
+   ]
+  },
+  {
+   "id": 426,
+   "date": "2027-01-02T05:44:00Z",
+   "last_update": "2027-01-02T07:55:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Spirito Santo",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Calabria, collision between a bus and a car in a tunnel: traffic at a standstill",
+   "headline_original": "Calabria, scontro tra bus e auto in galleria: traffico in tilt",
+   "translated": true,
+   "source_count": 3,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Reggio Calabria, incidente tra auto e pullman nella galleria Spirito Santo: code in direzione nord",
+     "title_en": "Reggio Calabria, car and bus collide in the Spirito Santo tunnel: tailbacks in the northbound direction",
+     "url": "https://www.reggiotv.it/notizie/cronaca/139944/reggio-calabria-incidente-tra-auto-e-pullman-nella-galleria-spirito-santo-code-in-direzione-nord",
+     "outlet": "ReggioTV",
+     "lang": "it",
+     "published": "2027-01-02T05:44:00Z"
+    },
+    {
+     "title": "Reggio Calabria, incidente nella galleria Spirito Santo: scontro tra autobus e auto, disagi al traffico",
+     "title_en": "Reggio Calabria, accident in the Spirito Santo tunnel: collision between a bus and a car, traffic disruption",
+     "url": "https://www.strettoweb.com/2027/01/reggio-calabria-incidente-nella-galleria-spirito-santo-scontro-tra-autobus-e-auto-disagi-al-traffico/2204267/",
+     "outlet": "StrettoWeb",
+     "lang": "it",
+     "published": "2027-01-02T05:57:00Z"
+    },
+    {
+     "title": "Calabria, scontro tra bus e auto in galleria: traffico in tilt",
+     "title_en": "Calabria, collision between a bus and a car in a tunnel: traffic at a standstill",
+     "url": "https://www.zoom24.it/news/465957719558/calabria-scontro-tra-bus-e-auto-in-galleria-traffico-in-tilt",
+     "outlet": "Zoom24",
+     "lang": "it",
+     "published": "2027-01-02T07:55:00Z"
+    }
+   ]
+  },
   {
    "id": 423,
    "date": "2027-01-02T00:00:00Z",
@@ -68,6 +179,51 @@
    ]
   },
   {
+   "id": 425,
+   "date": "2027-01-01T20:49:00Z",
+   "last_update": "2027-01-02T09:30:00Z",
+   "country": "Italy",
+   "tunnel": "Galleria Massenzano",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident in the Massenzano tunnel on Provincial Road 510",
+   "headline_original": "Incidente nella galleria Massenzano sulla Provinciale 510",
+   "translated": true,
+   "source_count": 3,
+   "languages": [
+    "it"
+   ],
+   "sources": [
+    {
+     "title": "Incidente nella galleria Massenzano sulla Provinciale 510",
+     "title_en": "Accident in the Massenzano tunnel on Provincial Road 510",
+     "url": "https://www.gazzettadellevalli.it/cronaca/incidente-nella-galleria-massenzano-sulla-provinci-532017",
+     "outlet": "gazzettadellevalli",
+     "lang": "it",
+     "published": "2027-01-01T20:49:00Z"
+    },
+    {
+     "title": "Marone, 5 auto coinvolte in un incidente nella galleria Massenzano",
+     "title_en": "Marone: 5 cars involved in an accident in the Massenzano tunnel",
+     "url": "https://www.quibrescia.it/provincia/sebino-e-franciacorta/2027/01/02/marone-5-auto-coinvolte-in-un-incidente-nella-galleria-massenzano/858239/",
+     "outlet": "QuiBrescia",
+     "lang": "it",
+     "published": "2027-01-02T08:20:00Z"
+    },
+    {
+     "title": "Incidente nella galleria Massenzano a Marone: diverse le auto coinvolte. Sp32 chiusa e traffico in tilt",
+     "title_en": "Accident in the Massenzano tunnel in Marone: several cars involved. SP32 closed and traffic at a standstill",
+     "url": "https://www.bresciaoggi.it/territorio-bresciano/sebino-franciacorta/incidente-nella-galleria-massenzano-a-marone-diverse-le-auto-coinvolte-sp32-chiusa-e-traffico-in-tilt-1.13227179",
+     "outlet": "Bresciaoggi",
+     "lang": "it",
+     "published": "2027-01-02T09:30:00Z"
+    }
+   ]
+  },
+  {
    "id": 424,
    "date": "2027-01-01T19:16:00Z",
    "last_update": "2027-01-01T19:16:00Z",
@@ -93,6 +249,35 @@
      "outlet": "Yahoo!ニュース",
      "lang": "ja",
      "published": "2027-01-01T19:16:00Z"
+    }
+   ]
+  },
+  {
+   "id": 428,
+   "date": "2027-01-01T16:00:00Z",
+   "last_update": "2027-01-01T16:00:00Z",
+   "country": "United States",
+   "tunnel": null,
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Two people injured in accident near Mekavac tunnel",
+   "headline_original": "Two people injured in accident near Mekavac tunnel",
+   "translated": false,
+   "source_count": 1,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Two people injured in accident near Mekavac tunnel",
+     "title_en": null,
+     "url": "https://en.vijesti.me/news-b/black-chronicle/844212/Two-people-injured-in-accident-near-Mekavac-tunnel",
+     "outlet": "Vijesti",
+     "lang": "en",
+     "published": "2027-01-01T16:00:00Z"
     }
    ]
   },
