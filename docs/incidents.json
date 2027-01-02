@@ -1,6 +1,101 @@
 {
- "generated": "2027-01-02T02:12:03Z",
+ "generated": "2027-01-02T10:35:07Z",
  "incidents": [
+  {
+   "id": 423,
+   "date": "2027-01-02T00:00:00Z",
+   "last_update": "2027-01-02T00:00:00Z",
+   "country": "France",
+   "tunnel": "Malraux Tunnel",
+   "types": [
+    "other"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Nice: €23 million in works to make the Malraux Tunnel safe by 2027",
+   "headline_original": "Nice : 23 millions d'euros de travaux pour sécuriser le tunnel Malraux en 2027",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    {
+     "title": "Nice : 23 millions d'euros de travaux pour sécuriser le tunnel Malraux en 2027",
+     "title_en": "Nice: €23 million in works to make the Malraux Tunnel safe by 2027",
+     "url": "https://www.nicemag.fr/article/8547/nice-23-millions-euros-travaux-securiser-tunnel-malraux-2027",
+     "outlet": "nicemag",
+     "lang": "fr",
+     "published": "2027-01-02T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": 422,
+   "date": "2027-01-01T21:30:00Z",
+   "last_update": "2027-01-02T00:42:00Z",
+   "country": "Japan",
+   "tunnel": "Shin-Tomei Fujikawa Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "A multiple-vehicle accident involving seven cars in the Shin-Tomei Fujikawa Tunnel. Three people sustained minor injuries (Shizuoka)",
+   "headline_original": "新東名・富士川トンネル内で車7台が絡む多重事故。3人が軽傷（静岡）",
+   "translated": true,
+   "source_count": 2,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "新東名・富士川トンネル内で車両7台が関連する多重事故 2人搬送も ...",
+     "title_en": "Multiple-vehicle accident involving seven vehicles in the Shin-Tomei Fujikawa Tunnel, two people also transported...",
+     "url": "https://www.at-s.com/snews/article/ats/2131915.html",
+     "outlet": "＠S[アットエス]",
+     "lang": "ja",
+     "published": "2027-01-01T21:30:00Z"
+    },
+    {
+     "title": "新東名・富士川トンネル内で車7台が絡む多重事故。3人が軽傷（静岡）",
+     "title_en": "A multiple-vehicle accident involving seven cars in the Shin-Tomei Fujikawa Tunnel. Three people sustained minor injuries (Shizuoka)",
+     "url": "https://news.yahoo.co.jp/articles/b6f0b9bb1a3e575f8dfd4256870b228c5f9f94cf",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2027-01-02T00:42:00Z"
+    }
+   ]
+  },
+  {
+   "id": 424,
+   "date": "2027-01-01T19:16:00Z",
+   "last_update": "2027-01-01T19:16:00Z",
+   "country": "Japan",
+   "tunnel": "Irino Tunnel",
+   "types": [
+    "crash"
+   ],
+   "dead": null,
+   "injured": null,
+   "headline": "Accident in the Irino Tunnel on the Sanyo Expressway (northbound). Speed restrictions and traffic congestion in the surrounding area...",
+   "headline_original": "山陽道（上り）入野トンネル内で事故 周辺では速度規制や渋滞が ...",
+   "translated": true,
+   "source_count": 1,
+   "languages": [
+    "ja"
+   ],
+   "sources": [
+    {
+     "title": "山陽道（上り）入野トンネル内で事故 周辺では速度規制や渋滞が ...",
+     "title_en": "Accident in the Irino Tunnel on the Sanyo Expressway (northbound). Speed restrictions and traffic congestion in the surrounding area...",
+     "url": "https://news.yahoo.co.jp/articles/e3580153517620af430a85123f4cc26bc26c1e6d",
+     "outlet": "Yahoo!ニュース",
+     "lang": "ja",
+     "published": "2027-01-01T19:16:00Z"
+    }
+   ]
+  },
   {
    "id": 421,
    "date": "2027-01-01T10:15:00Z",
