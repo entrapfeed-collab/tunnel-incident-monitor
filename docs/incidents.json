@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:01:32Z",
+ "generated": "2027-01-02T02:12:03Z",
  "incidents": [
   {
    "id": 421,
@@ -436,7 +436,7 @@
   },
   {
    "id": 412,
-   "date": "2027-01-01T03:34:00Z",
+   "date": "2027-01-01T03:22:00Z",
    "last_update": "2027-01-01T03:34:00Z",
    "country": "Czech Republic",
    "tunnel": null,
@@ -446,14 +446,22 @@
    ],
    "dead": null,
    "injured": null,
-   "headline": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
-   "headline_original": "Bubenečský tunel je uzavřen: Srážka pěti osobních aut a požár",
+   "headline": "Bubenečský tunel uzavřen: Srážka pěti aut!",
+   "headline_original": "Bubenečský tunel uzavřen: Srážka pěti aut!",
    "translated": false,
-   "source_count": 1,
+   "source_count": 2,
    "languages": [
     "cs"
    ],
    "sources": [
+    {
+     "title": "Bubenečský tunel uzavřen: Srážka pěti aut!",
+     "title_en": null,
+     "url": "https://www.blesk.cz/clanek/regiony-praha/855900/bubenecsky-tunel-uzavren-srazka-peti-aut.html",
+     "outlet": "Blesk.cz",
+     "lang": "cs",
+     "published": "2027-01-01T03:22:00Z"
+    },
     {
      "title": "Srážka pěti osobních aut a požár: Bubenečský tunel je opět otevřen",
      "title_en": null,
